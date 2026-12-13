@@ -22,6 +22,8 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          accept-android-sdk-licenses: true
 
       - name: Make gradlew executable
         run: chmod +x gradlew
@@ -34,4 +36,3 @@ jobs:
         with:
           name: FOCUS-debug-apk
           path: app/build/outputs/apk/debug/*.apk
-          
