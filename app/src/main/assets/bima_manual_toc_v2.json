@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "v2_toc_1",
+    "volumeId": "v2",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা ম্যানুয়াল (দ্বিতীয় খন্ড) — প্রচ্ছদ",
+    "subtitle": "দ্বিতীয় সংস্করণঃ ২০২৫ • বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ",
+    "page": 1
+  },
+  {
+    "id": "v2_toc_2",
+    "volumeId": "v2",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "দ্বিতীয় সংস্করণের ভূমিকা",
+    "subtitle": "তারিখঃ ৩১-১২-২০২৫ • চেয়ারম্যান, IDRA",
+    "page": 2
+  },
+  {
+    "id": "v2_toc_3",
+    "volumeId": "v2",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "মূল সূচীপত্র (বইয়ের শুরু)",
+    "subtitle": "পৃষ্ঠা ৩ থেকে ৬",
+    "page": 3
+  },
+  {
+    "id": "v2_toc_4",
+    "volumeId": "v2",
+    "part": "DOS & DON'TS",
+    "level": 0,
+    "parentId": null,
+    "title": "DOS & DON'TS FOR INSURERS",
+    "subtitle": "বীমাকারীদের করণীয় ও বর্জনীয় নির্দেশিকা",
+    "page": 7
+  },
+  {
+    "id": "v2_toc_5",
+    "volumeId": "v2",
+    "part": "DOS & DON'TS",
+    "level": 1,
+    "parentId": "v2_toc_4",
+    "title": "DOS FOR LIFE (লাইফ বীমাকারীদের করণীয়)",
+    "subtitle": "",
+    "page": 8
+  },
+  {
+    "id": "v2_toc_6",
+    "volumeId": "v2",
+    "part": "DOS & DON'TS",
+    "level": 1,
+    "parentId": "v2_toc_4",
+    "title": "DON'TS FOR NON-LIFE (নন-লাইফ বীমাকারীদের বর্জনীয়)",
+    "subtitle": "",
+    "page": 26
+  },
+  {
+    "id": "v2_toc_7",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 0,
+    "parentId": null,
+    "title": "সার্কুলার সমূহ (২০১১–২০২০)",
+    "subtitle": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষের সার্কুলার ও নির্দেশনা",
+    "page": 32
+  },
+  {
+    "id": "v2_toc_8",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১১ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 33
+  },
+  {
+    "id": "v2_toc_9",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "বীমা আইন, ২০১০ এর আওতায় কর ব্যতিত সকল ফি কর্তৃপক্ষের নামে চেকের মাধ্যমে পরিশোধ (৭/২/১১)",
+    "subtitle": "",
+    "page": 33
+  },
+  {
+    "id": "v2_toc_10",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "বীমা আইন, ২০১০ এর আওতায় কর ব্যতিত সকল ফি কর্তৃপক্ষের নামে চেকের মাধ্যমে পরিশোধ (২৮/২/১১)",
+    "subtitle": "",
+    "page": 34
+  },
+  {
+    "id": "v2_toc_11",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Prohibition for writing the business of the Chairman, Directors & their families (১১/৯/১১)",
+    "subtitle": "",
+    "page": 35
+  },
+  {
+    "id": "v2_toc_12",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Prohibition for writing the business of the Chairman, Directors & their families (১৫/৯/১১)",
+    "subtitle": "",
+    "page": 36
+  },
+  {
+    "id": "v2_toc_13",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Bank Accounts (১১/৯/১১)",
+    "subtitle": "",
+    "page": 37
+  },
+  {
+    "id": "v2_toc_14",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "যুগপৎভাবে একই শ্রেণীর একাধিক বীমাকারী বা ব্যাংক/আর্থিক প্রতিষ্ঠানের পরিচালক হওয়ার ক্ষেত্রে বিধি-নিষেধ (২/১০/১১)",
+    "subtitle": "",
+    "page": 41
+  },
+  {
+    "id": "v2_toc_15",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "মহামান্য সুপ্রীম কোর্টের হাইকোর্ট ডিভিশন রীট পিটিশন নং ৮১৭৩ of 2011 সংক্রান্ত (১৬/১০/১১)",
+    "subtitle": "",
+    "page": 42
+  },
+  {
+    "id": "v2_toc_16",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Corrigendum to Circular No. 27 (৯/১০/১১)",
+    "subtitle": "",
+    "page": 42
+  },
+  {
+    "id": "v2_toc_17",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Corrigendum to Circular No. Gen-28/2011 dated 09 October 2011 (১৬/১০/১১)",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "v2_toc_18",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "বীমা ব্যবসায়ের নিবন্ধন নবায়ন প্রসঙ্গে (১৯/১০/১১)",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "v2_toc_19",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Regarding Circular No. 25 & 26 (৩১/১০/১১)",
+    "subtitle": "",
+    "page": 44
+  },
+  {
+    "id": "v2_toc_20",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Premium above Tk. 5,000/- be received by DD/PO etc, Refund Premium, Claim must be paid by A/C payee cheque (২৪/১১/১১)",
+    "subtitle": "",
+    "page": 45
+  },
+  {
+    "id": "v2_toc_21",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "Prohibition for writing the business of the Chairman, Directors & their families (৩০/১১/১১)",
+    "subtitle": "",
+    "page": 46
+  },
+  {
+    "id": "v2_toc_22",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_8",
+    "title": "সকল বীমা প্রতিষ্ঠানের ৩১ ডিসেম্বর ২০১১ পর্যন্ত ব্যবসার হিসাব সমাপ্ত করে প্রতিবেদন দাখিল প্রসঙ্গে (৫/১২/১১)",
+    "subtitle": "",
+    "page": 48
+  },
+  {
+    "id": "v2_toc_23",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১২ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "v2_toc_24",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "দুই স্তরের Employer of Agent, একচুয়ারিয়াল বিভাগ, কমিশন সমন্বয়, A/C payee cheque এর মাধ্যমে প্রদান (১১/১/১২)",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "v2_toc_25",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "Commission Adjustment, Bank Statement, all registers (১৫/১/১২)",
+    "subtitle": "",
+    "page": 50
+  },
+  {
+    "id": "v2_toc_26",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "যুগপৎভাবে একই শ্রেণীর একাধিক বীমাকারী বা ব্যাংক/আর্থিক প্রতিষ্ঠানের পরিচালক হওয়ার বিধি-নিষেধ (২৬/১/১২)",
+    "subtitle": "",
+    "page": 51
+  },
+  {
+    "id": "v2_toc_27",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "FA, UM, BM এবং তাদের সুযোগ সুবিধার শর্ত (৩১/১/১২)",
+    "subtitle": "",
+    "page": 52
+  },
+  {
+    "id": "v2_toc_28",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "Re-insurance Statement (৬/৩/১২)",
+    "subtitle": "",
+    "page": 54
+  },
+  {
+    "id": "v2_toc_29",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "Commission Schedule (১৫/৩/১২)",
+    "subtitle": "",
+    "page": 55
+  },
+  {
+    "id": "v2_toc_30",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "নন-লাইফ বীমাকারীর জন্য কমিশন ব্যয়ের সীমা (১/৪/১২)",
+    "subtitle": "",
+    "page": 59
+  },
+  {
+    "id": "v2_toc_31",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "বীমা এজেন্ট লাইসেন্স প্রাপ্তির আবেদনের সাথে ব্যাংক একাউন্ট, জাতীয় পরিচয়পত্র ও টিন নম্বর দাখিল প্রসঙ্গে (১২/৪/১২)",
+    "subtitle": "",
+    "page": 60
+  },
+  {
+    "id": "v2_toc_32",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "নন-লাইফ বীমাকারীর জন্য কমিশন ব্যয়ের সীমা (১২/৪/১২)",
+    "subtitle": "",
+    "page": 61
+  },
+  {
+    "id": "v2_toc_33",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "১৬০ ধারার আলোকে বীমা আইন, ১৯৩৮ এর বিধি বা প্রবিধান বলবৎ থাকা এবং Accounting Guidelines (১১/৬/১২)",
+    "subtitle": "",
+    "page": 62
+  },
+  {
+    "id": "v2_toc_34",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "কোম্পানীতে নিয়োজিত উপদেষ্টাদের তালিকা কর্তৃপক্ষের নিকট প্রেরণ প্রসঙ্গে (১৫/৭/১২)",
+    "subtitle": "",
+    "page": 67
+  },
+  {
+    "id": "v2_toc_35",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "কর্তৃপক্ষের অনুমতি ব্যতিত কোন দালান/ভূমি ক্রয়/আহরণ/নির্মাণ না করা প্রসঙ্গে (২৪/৭/১২)",
+    "subtitle": "",
+    "page": 68
+  },
+  {
+    "id": "v2_toc_36",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "নন-লাইফ বীমাসমূহের ২০১০, ২০১১ ও ২০১২ (৩০ জুন পর্যন্ত) তালিকাভুক্ত সার্ভেয়ার কোম্পানীর তথ্যাদি প্রদান (২২/৮/১২)",
+    "subtitle": "",
+    "page": 69
+  },
+  {
+    "id": "v2_toc_37",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "কর্তৃপক্ষের পূর্বানুমতি ব্যতিত জমি, দালানসহ স্থাবর সম্পত্তি বিক্রয়/হস্তান্তর/দান না করা প্রসঙ্গে (২৭/৯/১২)",
+    "subtitle": "",
+    "page": 71
+  },
+  {
+    "id": "v2_toc_38",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "জরিপ মাশুল ও অন্যান্য খরচাদি পুনঃনির্ধারণ প্রসঙ্গে (২৪/১০/১২)",
+    "subtitle": "",
+    "page": 72
+  },
+  {
+    "id": "v2_toc_39",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_23",
+    "title": "লাইফ ইন্স্যুরেন্স কোম্পানীর বীমা পরিকল্পনা চালু করা প্রসঙ্গে (২৩/১১/১২)",
+    "subtitle": "",
+    "page": 75
+  },
+  {
+    "id": "v2_toc_40",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১৪ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 76
+  },
+  {
+    "id": "v2_toc_41",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বীমা পলিসির আওতায় উত্থাপিত দাবীসমূহ দ্রুত নিষ্পত্তি প্রসঙ্গে (R&SD) (৯/১/১৪)",
+    "subtitle": "",
+    "page": 76
+  },
+  {
+    "id": "v2_toc_42",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বাংলাদেশ ইন্স্যুরেন্স এসোসিয়েশনের সদস্য পদ প্রসঙ্গে (৬/২/১৪)",
+    "subtitle": "",
+    "page": 77
+  },
+  {
+    "id": "v2_toc_43",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বীমা শিল্পে কর্মরত সকল কর্মকর্তা/কর্মচারীর নিয়োগ ও অব্যাহতি প্রসঙ্গে (৬/২/১৪)",
+    "subtitle": "",
+    "page": 78
+  },
+  {
+    "id": "v2_toc_44",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বিলাসবহুল যানবাহনে উচ্চ ব্যয় পরিহার প্রসঙ্গে (২৪/৪/১৪)",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "v2_toc_45",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "সার্কুলার (৩১/৮/১৪)",
+    "subtitle": "",
+    "page": 80
+  },
+  {
+    "id": "v2_toc_46",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বীমা শিল্পের মানব সম্পদ গড়ার লক্ষ্যে বীমা এজেন্টদের প্রশিক্ষণ প্রদান প্রসঙ্গে (৭/১২/১৪)",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "v2_toc_47",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বীমা শিল্পের মানব সম্পদ গড়ার লক্ষ্যে বীমা এজেন্টদের প্রশিক্ষণ প্রদান প্রসঙ্গে (২৯/১২/১৪)",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "v2_toc_48",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_40",
+    "title": "বীমা আইন, ২০১০ এর ৫(৪) ধারার প্রতি সকল লাইফ ইন্স্যুরেন্স বীমাকারীর দৃষ্টি আকর্ষণ প্রসঙ্গে (৩১/১২/১৪)",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "v2_toc_49",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১৫ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 83
+  },
+  {
+    "id": "v2_toc_50",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_49",
+    "title": "বীমা কোম্পানীসমূহের মুখ্য নির্বাহী কর্মকর্তা নিয়োগ/নবায়ন/অপসারণ প্রসঙ্গে (১৫/২/১৫)",
+    "subtitle": "",
+    "page": 83
+  },
+  {
+    "id": "v2_toc_51",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_49",
+    "title": "বীমা পলিসির আওতায় সম্পদ ও যানবাহনের ঝুঁকি গ্রহণ প্রসঙ্গে (R&SD) (১৬/৩/১৫)",
+    "subtitle": "",
+    "page": 84
+  },
+  {
+    "id": "v2_toc_52",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১৬–২০১৭ সালের সার্কুলার ও অফিস আদেশ",
+    "subtitle": "",
+    "page": 85
+  },
+  {
+    "id": "v2_toc_53",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_52",
+    "title": "সকল বীমা কোম্পানী/কর্পোরেশন এর চেয়ারম্যান, উপদেষ্টা, কনসালটেন্ট ও কর্মকর্তাদের বিদেশ ভ্রমণ সংক্রান্ত তথ্যাদি প্রেরণ (১৪/৬/১৬)",
+    "subtitle": "",
+    "page": 85
+  },
+  {
+    "id": "v2_toc_54",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_52",
+    "title": "অফিস আদেশ (২৭/৯/১৭)",
+    "subtitle": "",
+    "page": 87
+  },
+  {
+    "id": "v2_toc_55",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_52",
+    "title": "আর্থিক প্রতিষ্ঠান বিভাগের ওয়েবসাইট এর পরিবর্তন (৯/৭/১৭)",
+    "subtitle": "",
+    "page": 87
+  },
+  {
+    "id": "v2_toc_56",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১৮ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 88
+  },
+  {
+    "id": "v2_toc_57",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_56",
+    "title": "বেসরকারি কোম্পানীসমূহের বীমা পরিচালনা পর্ষদ/বোর্ড সভায় যোগদানের সম্মানী ভাতার সর্বোচ্চ সীমা পুনঃনির্ধারণ (৩১/৫/১৮)",
+    "subtitle": "",
+    "page": 88
+  },
+  {
+    "id": "v2_toc_58",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০১৯ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "v2_toc_59",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষের ঠিকানাসহ প্রয়োজনীয় তথ্যাদি সম্বলিত ইনবোর্ড প্রতিটি শাখা কার্যালয়ের সামনে স্থাপন (২২/৫/১৯)",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "v2_toc_60",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "নন-লাইফ বীমা কোম্পানীসমূহের আর্থিক ব্যবস্থাপনা প্রসঙ্গে (২/৭/১৯)",
+    "subtitle": "",
+    "page": 90
+  },
+  {
+    "id": "v2_toc_61",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "নন-লাইফ বীমা কোম্পানীসমূহের পলিসির স্ট্যাম্প শুল্ক আদায় প্রসঙ্গে (৪/৭/১৯)",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "v2_toc_62",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "বীমাকারীর কার্যালয়ে কলসেন্টার স্থাপন প্রসঙ্গে (১৮/৭/১৯)",
+    "subtitle": "",
+    "page": 92
+  },
+  {
+    "id": "v2_toc_63",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "বীমা শিল্পে দক্ষ মানবসম্পদ গড়ার লক্ষ্যে বীমা এজেন্টদের প্রশিক্ষণ সংক্রান্ত নীতিমালা প্রদান প্রসঙ্গে (২১/৭/১৯)",
+    "subtitle": "",
+    "page": 93
+  },
+  {
+    "id": "v2_toc_64",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "বীমা প্রতিষ্ঠানের ব্যবস্থাপনা পরিচালক/মুখ্য নির্বাহী কর্মকর্তার ছুটির বিষয়টি কর্তৃপক্ষকে অবহিতকরণ সংক্রান্ত (২১/৭/১৯)",
+    "subtitle": "",
+    "page": 93
+  },
+  {
+    "id": "v2_toc_65",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "৩১ জুলাই ২০১৯ তারিখের ইস্যুকৃত সর্বশেষ কভার নোট/পলিসি নম্বর/সার্টিফিকেট/এনডোর্সমেন্ট/এডেন্ডাম প্রেরণ (২৪/৭/১৯)",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "v2_toc_66",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "নন-লাইফ বীমা কোম্পানীর আর্থিক ব্যবস্থাপনা প্রসঙ্গে (৮/৯/১৯)",
+    "subtitle": "",
+    "page": 97
+  },
+  {
+    "id": "v2_toc_67",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_58",
+    "title": "Open Cover Note স্থগিত প্রসঙ্গে (৮/৯/১৯)",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "v2_toc_68",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 1,
+    "parentId": "v2_toc_7",
+    "title": "২০২০ সালের সার্কুলার",
+    "subtitle": "",
+    "page": 99
+  },
+  {
+    "id": "v2_toc_69",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 2,
+    "parentId": "v2_toc_68",
+    "title": "ডেভলাপমেন্ট অফিসারদেরকে এজেন্ট হিসেবে পদায়ন বেতন-ভাতার সীমা (১০/২/২০)",
+    "subtitle": "",
+    "page": 99
+  },
+  {
+    "id": "v2_toc_70",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 0,
+    "parentId": null,
+    "title": "পত্র মারফত নির্দেশনা",
+    "subtitle": "পৃষ্ঠা ১০০ থেকে ২৫৩",
+    "page": 100
+  },
+  {
+    "id": "v2_toc_71",
+    "volumeId": "v2",
+    "part": "সার্কুলার",
+    "level": 0,
+    "parentId": null,
+    "title": "CRC সংক্রান্ত সার্কুলার",
+    "subtitle": "সেন্ট্রাল রেটিং কমিটি সংক্রান্ত সার্কুলার (পৃষ্ঠা ২৫৪–৫২২)",
+    "page": 254
+  },
+  {
+    "id": "v2_toc_72",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 0,
+    "parentId": null,
+    "title": "জাতীয় বীমা নীতি ২০১৪",
+    "subtitle": "পৃষ্ঠা ৫২৩ থেকে ৫৫৪",
+    "page": 523
+  },
+  {
+    "id": "v2_toc_73",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.১ ভূমিকা",
+    "subtitle": "",
+    "page": 525
+  },
+  {
+    "id": "v2_toc_74",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "প্রথম অংশঃ নীতি প্রণয়নের পটভূমি",
+    "subtitle": "",
+    "page": 525
+  },
+  {
+    "id": "v2_toc_75",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৩ সামগ্রিক অর্থনীতি ও বীমা",
+    "subtitle": "",
+    "page": 526
+  },
+  {
+    "id": "v2_toc_76",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.২ বাংলাদেশের প্রেক্ষাপটে বীমা মার্কেট",
+    "subtitle": "",
+    "page": 526
+  },
+  {
+    "id": "v2_toc_77",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৪ বাংলাদেশের বীমা শিল্পে চিহ্নিত সমস্যাসমূহ",
+    "subtitle": "",
+    "page": 527
+  },
+  {
+    "id": "v2_toc_78",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৫.১ বীমা সংক্রান্ত আইনসমূহ",
+    "subtitle": "",
+    "page": 530
+  },
+  {
+    "id": "v2_toc_79",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৫ বাংলাদেশের বিভিন্ন আইন ও দলিলে বীমা",
+    "subtitle": "",
+    "page": 530
+  },
+  {
+    "id": "v2_toc_80",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.২ মিশন (Mission)",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_81",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.১ রূপকল্প (Vision)",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_82",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "দ্বিতীয় অংশঃ প্রধান নীতি বিবরণীসমূহ",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_83",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৫.৪ জাতীয় বাজেটে বীমার প্রতিফলন",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_84",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৫.৩ বিভিন্ন বিষয়ে জাতীয় নীতি, পরিকল্পনা বা কৌশলপত্রে বীমার প্রতিফলন",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_85",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "১.৫.২ বাংলাদেশে প্রচলিত অন্যান্য আইনে বীমা সংক্রান্ত বিধান",
+    "subtitle": "",
+    "page": 531
+  },
+  {
+    "id": "v2_toc_86",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৩ জাতীয় বীমা নীতির উদ্দেশ্য",
+    "subtitle": "",
+    "page": 532
+  },
+  {
+    "id": "v2_toc_87",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪ মূলনীতি",
+    "subtitle": "",
+    "page": 532
+  },
+  {
+    "id": "v2_toc_88",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.১ বীমা ও জীবন",
+    "subtitle": "",
+    "page": 532
+  },
+  {
+    "id": "v2_toc_89",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.২ বীমা ও গোষ্ঠি জীবন",
+    "subtitle": "",
+    "page": 532
+  },
+  {
+    "id": "v2_toc_90",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৪ বীমা ও প্রাকৃতিক দুর্যোগ",
+    "subtitle": "",
+    "page": 533
+  },
+  {
+    "id": "v2_toc_91",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৩ বীমা ও সম্পদ",
+    "subtitle": "",
+    "page": 533
+  },
+  {
+    "id": "v2_toc_92",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৫ বীমা ও স্বাস্থ্য",
+    "subtitle": "",
+    "page": 534
+  },
+  {
+    "id": "v2_toc_93",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৬ বীমা এবং কৃষি, মৎস ও প্রাণিসম্পদ",
+    "subtitle": "",
+    "page": 534
+  },
+  {
+    "id": "v2_toc_94",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৭ বীমা ও দায়",
+    "subtitle": "",
+    "page": 534
+  },
+  {
+    "id": "v2_toc_95",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৮ বীমা ও নারী",
+    "subtitle": "",
+    "page": 535
+  },
+  {
+    "id": "v2_toc_96",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.৯ বীমা ও সামাজিক নিরাপত্তা",
+    "subtitle": "",
+    "page": 535
+  },
+  {
+    "id": "v2_toc_97",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৪.১০ বীমা ও শিক্ষা",
+    "subtitle": "",
+    "page": 536
+  },
+  {
+    "id": "v2_toc_98",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "২.৫ প্রধান প্রতিপালনীয় বিষয়সমূহ",
+    "subtitle": "",
+    "page": 536
+  },
+  {
+    "id": "v2_toc_99",
+    "volumeId": "v2",
+    "part": "জাতীয় বীমা নীতি",
+    "level": 1,
+    "parentId": "v2_toc_72",
+    "title": "তৃতীয় অংশঃ বাস্তবায়ন কর্মপরিকল্পনা",
+    "subtitle": "",
+    "page": 538
+  },
+  {
+    "id": "v2_toc_100",
+    "volumeId": "v2",
+    "part": "নির্ঘণ্ট",
+    "level": 0,
+    "parentId": null,
+    "title": "নির্ঘণ্ট (বর্ণানুক্রমিক বিষয়সূচি)",
+    "subtitle": "পৃষ্ঠা ৫৫৫ থেকে ৫৫৭",
+    "page": 555
+  }
+]

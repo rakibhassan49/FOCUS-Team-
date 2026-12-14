@@ -1,0 +1,6680 @@
+[
+  {
+    "id": "toc_1",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা ম্যানুয়াল (প্রথম খন্ড) — প্রচ্ছদ",
+    "subtitle": "দ্বিতীয় সংস্করণঃ ২০২৫ • বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ",
+    "page": 1
+  },
+  {
+    "id": "toc_2",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "দ্বিতীয় সংস্করণের ভূমিকা",
+    "subtitle": "তারিখঃ ৩১-১২-২০২৫ • চেয়ারম্যান, IDRA",
+    "page": 2
+  },
+  {
+    "id": "toc_3",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "মূল সূচীপত্র (বইয়ের শুরু)",
+    "subtitle": "পৃষ্ঠা ৩ থেকে ২৩",
+    "page": 3
+  },
+  {
+    "id": "toc_4",
+    "part": "আইন",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা আইন ২০১০ (বাংলা)",
+    "subtitle": "প্রকাশের তারিখঃ ১৮-০৩-২০১০ • ধারা ১–১৬০",
+    "page": 24
+  },
+  {
+    "id": "toc_5",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "প্রথম অধ্যায়ঃ প্রারম্ভিক",
+    "subtitle": "",
+    "page": 25
+  },
+  {
+    "id": "toc_6",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_5",
+    "title": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 25
+  },
+  {
+    "id": "toc_7",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_5",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 25
+  },
+  {
+    "id": "toc_8",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "দ্বিতীয় অধ্যায়ঃ বীমাকারীর জন্য প্রযোজ্য বিধানাবলী",
+    "subtitle": "",
+    "page": 29
+  },
+  {
+    "id": "toc_9",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_8",
+    "title": "৩। দায়যুক্ত বীমাকারীর ক্ষেত্রে আইনের প্রযোজ্যতা",
+    "subtitle": "",
+    "page": 29
+  },
+  {
+    "id": "toc_10",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_8",
+    "title": "৪। বীমা বা পুনঃবীমা ব্যবসা করার ক্ষেত্রে বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 29
+  },
+  {
+    "id": "toc_11",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_8",
+    "title": "৫। বীমা ব্যবসার শ্রেণীবিন্যাস",
+    "subtitle": "",
+    "page": 29
+  },
+  {
+    "id": "toc_12",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_8",
+    "title": "৬। গ্রামীণ বা সামাজিক খাতে বীমা ব্যবসা",
+    "subtitle": "",
+    "page": 30
+  },
+  {
+    "id": "toc_13",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_8",
+    "title": "৭। ইসলামী বীমা ব্যবসা",
+    "subtitle": "",
+    "page": 30
+  },
+  {
+    "id": "toc_14",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "বীমাকারীর নিবন্ধন (ধারা ৮–১৫)",
+    "subtitle": "",
+    "page": 31
+  },
+  {
+    "id": "toc_15",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "৮। নিবন্ধন সনদ, ইত্যাদি",
+    "subtitle": "",
+    "page": 31
+  },
+  {
+    "id": "toc_16",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "৯। নিবন্ধন সনদ প্রদান",
+    "subtitle": "",
+    "page": 33
+  },
+  {
+    "id": "toc_17",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১০। নিবন্ধন স্থগিত বা বাতিলকরণ",
+    "subtitle": "",
+    "page": 33
+  },
+  {
+    "id": "toc_18",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১১। নিবন্ধন সনদের নবায়ন",
+    "subtitle": "",
+    "page": 36
+  },
+  {
+    "id": "toc_19",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১২। নিবন্ধনের আবেদনের সাথে দাখিলকৃত তথ্যের পরিবর্তন অবহিতকরণ",
+    "subtitle": "",
+    "page": 36
+  },
+  {
+    "id": "toc_20",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১৩। একই বীমাকারী কর্তৃক লাইফ ইন্স্যুরেন্স ও নন-লাইফ ইন্স্যুরেন্স ব্যবসার নিবন্ধনে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 36
+  },
+  {
+    "id": "toc_21",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১৪। বীমাকারীর শাখা ও কার্যালয় স্থাপনে লাইসেন্স প্রদান",
+    "subtitle": "",
+    "page": 37
+  },
+  {
+    "id": "toc_22",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_14",
+    "title": "১৫। বীমাকারীর নাম সম্পর্কিত বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 37
+  },
+  {
+    "id": "toc_23",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "প্রিমিয়াম, বীমা এবং পুনঃবীমা (ধারা ১৬–২০)",
+    "subtitle": "",
+    "page": 38
+  },
+  {
+    "id": "toc_24",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_23",
+    "title": "১৬। লাইফ ইন্স্যুরেন্স এর জন্য প্রিমিয়াম হারের যথার্থতা",
+    "subtitle": "",
+    "page": 38
+  },
+  {
+    "id": "toc_25",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_23",
+    "title": "১৭। নন-লাইফ ইন্স্যুরেন্স এর জন্য প্রিমিয়াম হার নির্ধারণ",
+    "subtitle": "",
+    "page": 39
+  },
+  {
+    "id": "toc_26",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_23",
+    "title": "১৮। প্রিমিয়াম সংগ্রহ সংক্রান্ত বিধানাবলী",
+    "subtitle": "",
+    "page": 39
+  },
+  {
+    "id": "toc_27",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_23",
+    "title": "১৯। বিদেশে বীমা সংক্রান্ত বিধানাবলী",
+    "subtitle": "",
+    "page": 40
+  },
+  {
+    "id": "toc_28",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_23",
+    "title": "২০। বিদেশে পুনঃবীমা সংক্রান্ত বিধানাবলী",
+    "subtitle": "",
+    "page": 40
+  },
+  {
+    "id": "toc_29",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "মূলধন এবং জমা (ধারা ২১–২৫)",
+    "subtitle": "",
+    "page": 41
+  },
+  {
+    "id": "toc_30",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_29",
+    "title": "২১। মূলধন ও শেয়ারধারণ সম্পর্কিত পূরণীয় শর্ত",
+    "subtitle": "",
+    "page": 41
+  },
+  {
+    "id": "toc_31",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_29",
+    "title": "২২। বিদেশী উদ্যোক্তার শেয়ার",
+    "subtitle": "",
+    "page": 41
+  },
+  {
+    "id": "toc_32",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_29",
+    "title": "২৩। জামানত (Deposit)",
+    "subtitle": "",
+    "page": 41
+  },
+  {
+    "id": "toc_33",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_29",
+    "title": "২৪। জামানত সংরক্ষণ",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "toc_34",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_29",
+    "title": "২৫। জামানত ফেরৎ প্রদান",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "toc_35",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "হিসাব, নিরীক্ষা, একচ্যুয়ারী প্রতিবেদন ও বিবরণী (ধারা ২৬–৪২)",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "toc_36",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "২৬। পৃথক হিসাব এবং তহবিল",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "toc_37",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "২৭। হিসাব স্থিতিপত্র, ইত্যাদি",
+    "subtitle": "",
+    "page": 44
+  },
+  {
+    "id": "toc_38",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "২৮। নিরীক্ষা",
+    "subtitle": "",
+    "page": 44
+  },
+  {
+    "id": "toc_39",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "২৯। বিশেষ নিরীক্ষা",
+    "subtitle": "",
+    "page": 45
+  },
+  {
+    "id": "toc_40",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩০। একচ্যুয়ারি প্রতিবেদন ও সংক্ষিপ্তসার",
+    "subtitle": "",
+    "page": 45
+  },
+  {
+    "id": "toc_41",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩১। পলিসি ও দাবীর রেজিস্টার",
+    "subtitle": "",
+    "page": 46
+  },
+  {
+    "id": "toc_42",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩২। বিবরণী দাখিলকরণ",
+    "subtitle": "",
+    "page": 46
+  },
+  {
+    "id": "toc_43",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৩। কোম্পানী আইন এর কতিপয় বিধান হইতে অব্যাহতি",
+    "subtitle": "",
+    "page": 47
+  },
+  {
+    "id": "toc_44",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৪। প্রতিবেদন দাখিল",
+    "subtitle": "",
+    "page": 48
+  },
+  {
+    "id": "toc_45",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৫। বার্ষিক সাধারণ সভার কার্যধারার সংক্ষিপ্তসার",
+    "subtitle": "",
+    "page": 48
+  },
+  {
+    "id": "toc_46",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৬। দলিলাদির সংরক্ষণ ও পরিদর্শন এবং অনুলিপি সরবরাহ",
+    "subtitle": "",
+    "page": 48
+  },
+  {
+    "id": "toc_47",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৭। রিটার্ন প্রসংগে কর্তৃপক্ষের ক্ষমতা",
+    "subtitle": "",
+    "page": 48
+  },
+  {
+    "id": "toc_48",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৮। পুনঃমূল্যায়নের নির্দেশ প্রদানে কর্তৃপক্ষের ক্ষমতা",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "toc_49",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৩৯। দলিলাদির প্রমাণ",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "toc_50",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৪০। রিটার্নসমূহ সংবিধিবদ্ধ ছকে প্রকাশ",
+    "subtitle": "",
+    "page": 50
+  },
+  {
+    "id": "toc_51",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৪১। সম্পদ বিনিয়োগ",
+    "subtitle": "",
+    "page": 50
+  },
+  {
+    "id": "toc_52",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_35",
+    "title": "৪২। সাবসিডিয়ারী কোম্পানী",
+    "subtitle": "",
+    "page": 51
+  },
+  {
+    "id": "toc_53",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "সলভেন্সি মার্জিন, ঋণ ও ব্যবস্থাপনা (ধারা ৪৩–৪৭)",
+    "subtitle": "",
+    "page": 51
+  },
+  {
+    "id": "toc_54",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_53",
+    "title": "৪৩। সলভেন্সি মার্জিন বিষয়ে পূরণীয় শর্তাবলী",
+    "subtitle": "",
+    "page": 51
+  },
+  {
+    "id": "toc_55",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_53",
+    "title": "৪৪। ঋণ, অগ্রিম ও আর্থিক সুবিধা প্রদানে বিধি নিষেধ",
+    "subtitle": "",
+    "page": 52
+  },
+  {
+    "id": "toc_56",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_53",
+    "title": "৪৫। ক্ষতির জন্য পরিচালক ও অন্যান্যদের দায়",
+    "subtitle": "",
+    "page": 54
+  },
+  {
+    "id": "toc_57",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_53",
+    "title": "৪৬। বীমাকারীর সম্পদ সংরক্ষণের পদ্ধতি",
+    "subtitle": "",
+    "page": 54
+  },
+  {
+    "id": "toc_58",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_53",
+    "title": "৪৭। ম্যানেজিং এজেন্ট নিয়োগে বিধি নিষেধ",
+    "subtitle": "",
+    "page": 55
+  },
+  {
+    "id": "toc_59",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "তদন্ত, নির্দেশনা, ইত্যাদি (ধারা ৪৮–৫১)",
+    "subtitle": "",
+    "page": 55
+  },
+  {
+    "id": "toc_60",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_59",
+    "title": "৪৮। বীমাকারীর কার্যক্রম তদন্ত",
+    "subtitle": "",
+    "page": 55
+  },
+  {
+    "id": "toc_61",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_59",
+    "title": "৪৯। কর্তৃপক্ষ কর্তৃক পরিদর্শন ও তথ্য চাহিবার ক্ষমতা, ইত্যাদি",
+    "subtitle": "",
+    "page": 57
+  },
+  {
+    "id": "toc_62",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_59",
+    "title": "৫০। বীমাকারীকে নির্দেশ প্রদানে কর্তৃপক্ষের ক্ষমতা",
+    "subtitle": "",
+    "page": 58
+  },
+  {
+    "id": "toc_63",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_59",
+    "title": "৫১। বীমাকারীর পরিচালকদের সভা আহ্বান করার নির্দেশ প্রদানে কর্তৃপক্ষের ক্ষমতা, ইত্যাদি",
+    "subtitle": "",
+    "page": 59
+  },
+  {
+    "id": "toc_64",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "বীমা ব্যবসা একত্রীকরণ ও হস্তান্তর (ধারা ৫২–৫৫)",
+    "subtitle": "",
+    "page": 59
+  },
+  {
+    "id": "toc_65",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_64",
+    "title": "৫২। লাইফ ইন্স্যুরেন্স ব্যবসা একত্রীকরণ ও হস্তান্তর",
+    "subtitle": "",
+    "page": 59
+  },
+  {
+    "id": "toc_66",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_64",
+    "title": "৫৩। একত্রীকরণ এবং হস্তান্তরের ক্ষেত্রে কর্তৃপক্ষের অনুমোদন",
+    "subtitle": "",
+    "page": 61
+  },
+  {
+    "id": "toc_67",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_64",
+    "title": "৫৪। একত্রীকরণ ও হস্তান্তরাত্তর আবশ্যকীয় বিবরণী",
+    "subtitle": "",
+    "page": 61
+  },
+  {
+    "id": "toc_68",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_64",
+    "title": "৫৫। নন-লাইফ একত্রীকরণ পরিকল্পনা প্রস্তুতকরণে কর্তৃপক্ষের ক্ষমতা",
+    "subtitle": "",
+    "page": 62
+  },
+  {
+    "id": "toc_69",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "পলিসির স্বত্ব প্রদান বা হস্তান্তর এবং মনোনয়ন (ধারা ৫৬–৫৭)",
+    "subtitle": "",
+    "page": 65
+  },
+  {
+    "id": "toc_70",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_69",
+    "title": "৫৬। লাইফ ইন্স্যুরেন্স পলিসির স্বত্ব প্রদান ও হস্তান্তর",
+    "subtitle": "",
+    "page": 65
+  },
+  {
+    "id": "toc_71",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_69",
+    "title": "৫৭। বীমা পলিসি গ্রাহক কর্তৃক মনোনয়ন",
+    "subtitle": "",
+    "page": 66
+  },
+  {
+    "id": "toc_72",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "কমিশন, রেয়াত ও ব্যবস্থাপনা ব্যয় (ধারা ৫৮–৭৩)",
+    "subtitle": "",
+    "page": 67
+  },
+  {
+    "id": "toc_73",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৫৮। ব্যবসা সংগ্রহের উদ্দেশ্যে কমিশন কিংবা অন্য কোন প্রকার পারিশ্রমিক পরিশোধে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 67
+  },
+  {
+    "id": "toc_74",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৫৯। কমিশন ব্যয়ের সীমা",
+    "subtitle": "",
+    "page": 69
+  },
+  {
+    "id": "toc_75",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬০। রেয়াত প্রদানে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 69
+  },
+  {
+    "id": "toc_76",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬১। কমিশন পরিশোধ অবসানে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 70
+  },
+  {
+    "id": "toc_77",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬২। লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সীমা",
+    "subtitle": "",
+    "page": 71
+  },
+  {
+    "id": "toc_78",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৩। নন-লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সীমা",
+    "subtitle": "",
+    "page": 72
+  },
+  {
+    "id": "toc_79",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৪। পারিশ্রমিক",
+    "subtitle": "",
+    "page": 73
+  },
+  {
+    "id": "toc_80",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৫। অতিরিক্ত পারিশ্রমিক পরিশোধ সীমিত করণের ক্ষমতা",
+    "subtitle": "",
+    "page": 73
+  },
+  {
+    "id": "toc_81",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৬। ব্যবস্থাপক ও অন্যান্য বিধানাবলী",
+    "subtitle": "",
+    "page": 73
+  },
+  {
+    "id": "toc_82",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৭। একচ্যুয়ারির নিযুক্তি",
+    "subtitle": "",
+    "page": 74
+  },
+  {
+    "id": "toc_83",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৮। দুই বৎসর উত্তর পলিসি অসত্য তথ্য প্রদানের কারণে প্রশ্নসাপেক্ষ না করা",
+    "subtitle": "",
+    "page": 75
+  },
+  {
+    "id": "toc_84",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৬৯। বাংলাদেশে ইস্যুকৃত পলিসির ক্ষেত্রে বাংলাদেশের আইনের প্রযোজ্যতা",
+    "subtitle": "",
+    "page": 75
+  },
+  {
+    "id": "toc_85",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৭০। আদালতে অর্থ পরিশোধ",
+    "subtitle": "",
+    "page": 76
+  },
+  {
+    "id": "toc_86",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৭১। স্বল্প অংকের লাইফ ইন্স্যুরেন্স ও নন-লাইফ ইন্স্যুরেন্স দাবী সংশ্লিষ্ট বিরোধ",
+    "subtitle": "",
+    "page": 77
+  },
+  {
+    "id": "toc_87",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৭২। বিলম্বে দাবী পরিশোধের সুদ",
+    "subtitle": "",
+    "page": 77
+  },
+  {
+    "id": "toc_88",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_72",
+    "title": "৭৩। বিরোধ নিষ্পত্তি কমিটি",
+    "subtitle": "",
+    "page": 78
+  },
+  {
+    "id": "toc_89",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "বীমা কোম্পানীর পরিচালনা এবং ব্যবস্থাপনা (ধারা ৭৪–৮১)",
+    "subtitle": "",
+    "page": 78
+  },
+  {
+    "id": "toc_90",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৪। বীমা এজেন্ট, এজেন্ট নিয়োগকারী, জরিপকারী এবং বীমা ব্রোকারদের বীমা কোম্পানীর পরিচালক হওয়ার ক্ষেত্রে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 78
+  },
+  {
+    "id": "toc_91",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৫। যুগপৎভাবে একই শ্রেণীর একাধিক বীমাকারীর বা বীমাকারী ও ব্যাংক-কোম্পানীর বা আর্থিক প্রতিষ্ঠানের পরিচালক হওয়ার ক্ষেত্রে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 78
+  },
+  {
+    "id": "toc_92",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৬। বীমাকারীর পরিচালনা পর্ষদ",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "toc_93",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৭। মনোনীত পরিচালক মনোনয়নে বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "toc_94",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৮। পরিচালক কর্তৃক চাকুরী করার ক্ষেত্রে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "toc_95",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৭৯। পরিচালক পর্ষদের সভাপতি ও সহ-সভাপতি নির্বাচন",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "toc_96",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৮০। মুখ্য নির্বাহী কর্মকর্তা নিয়োগ ও অপসারণ",
+    "subtitle": "",
+    "page": 79
+  },
+  {
+    "id": "toc_97",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_89",
+    "title": "৮১। উপদেষ্টা নিয়োগ",
+    "subtitle": "",
+    "page": 80
+  },
+  {
+    "id": "toc_98",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "লাইফ ইন্স্যুরেন্সঃ লভ্যাংশ, বোনাস, মুনাফা, বিতরণ ইত্যাদি (ধারা ৮২–৮৬)",
+    "subtitle": "",
+    "page": 80
+  },
+  {
+    "id": "toc_99",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_98",
+    "title": "৮২। লভ্যাংশ, বোনাস প্রদানে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 80
+  },
+  {
+    "id": "toc_100",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_98",
+    "title": "৮৩। লাইফ ইন্স্যুরেন্স ব্যবসায় বীমা গ্রহীতাদের মধ্যে মুনাফা বণ্টন",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "toc_101",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_98",
+    "title": "৮৪। অন্তর্বর্তীকালীন বোনাস ঘোষণা",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "toc_102",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_98",
+    "title": "৮৫। পলিসি তামাদির ক্ষেত্রে বীমাকৃতের প্রাপ্তব্য সুবিধাদি সম্পর্কে নোটিশ প্রদান",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "toc_103",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_98",
+    "title": "৮৬। গোষ্ঠি লাইফ ইন্স্যুরেন্স পলিসির অধীন মনোনয়ন",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "toc_104",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "কতিপয় লাইফ ইন্স্যুরেন্স পলিসির প্রত্যর্পণ, তামাদি, বাজেয়াপ্তকরণ (ধারা ৮৭–৯৪)",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "toc_105",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৮৭। প্রাসংগিক পলিসির বিশেষ সংজ্ঞায়ন ও ব্যাখ্যা",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "toc_106",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৮৮। প্রত্যর্পণ মূল্য অর্জন",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "toc_107",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৮৯। বীমা পলিসি গ্রাহকের ইচ্ছানুসারে পলিসি প্রত্যর্পণ",
+    "subtitle": "",
+    "page": 82
+  },
+  {
+    "id": "toc_108",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৯০। বীমাকারীর ইচ্ছানুসারে পলিসি প্রত্যর্পণ",
+    "subtitle": "",
+    "page": 83
+  },
+  {
+    "id": "toc_109",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৯১। পলিসি গ্রাহকের ইচ্ছানুসারে পলিসি পরিশোধ",
+    "subtitle": "",
+    "page": 84
+  },
+  {
+    "id": "toc_110",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৯২। বাজেয়াপ্তকরণ",
+    "subtitle": "",
+    "page": 84
+  },
+  {
+    "id": "toc_111",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৯৩। প্রস্তাব পত্র এবং মেডিক্যাল রিপোর্টের অনুলিপি সরবরাহকরণ",
+    "subtitle": "",
+    "page": 86
+  },
+  {
+    "id": "toc_112",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_104",
+    "title": "৯৪। বিভাজন নীতিতে ব্যবসায়ে বিধিনিষেধ",
+    "subtitle": "",
+    "page": 86
+  },
+  {
+    "id": "toc_113",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "প্রশাসক কর্তৃক ব্যবস্থাপনা ও অবলুপ্তি (ধারা ৯৫–১১২)",
+    "subtitle": "",
+    "page": 86
+  },
+  {
+    "id": "toc_114",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "৯৫। বীমা ব্যবসা ব্যবস্থাপনায় প্রশাসক নিয়োগ",
+    "subtitle": "",
+    "page": 86
+  },
+  {
+    "id": "toc_115",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "৯৬। প্রশাসকের ক্ষমতা ও দায়িত্বাবলী",
+    "subtitle": "",
+    "page": 87
+  },
+  {
+    "id": "toc_116",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "৯৭। ক্রোকযোগ্য সম্পত্তির ক্ষেত্রে প্রশাসকের ক্ষমতা",
+    "subtitle": "",
+    "page": 87
+  },
+  {
+    "id": "toc_117",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "৯৮। চুক্তি বাতিল করণ",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "toc_118",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "৯৯। প্রশাসক নিয়োগের অবসান",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "toc_119",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০০। প্রশাসক নিয়োগ এবং নিয়োগ আদেশ বাতিল সংক্রান্ত চূড়ান্ত সিদ্ধান্ত",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "toc_120",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০১। দলিলাদি বা সম্পত্তি প্রশাসকের অগোচরে রাখার শাস্তি",
+    "subtitle": "",
+    "page": 89
+  },
+  {
+    "id": "toc_121",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০২। ধারা ৯৫ হইতে ৯৯ এর অধীনে গৃহীত ব্যবস্থাদির সংরক্ষণ",
+    "subtitle": "",
+    "page": 90
+  },
+  {
+    "id": "toc_122",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৩। আদালত দ্বারা অবলুপ্তি",
+    "subtitle": "",
+    "page": 90
+  },
+  {
+    "id": "toc_123",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৪। অপরিশোধিত শেয়ার মূলধন",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "toc_124",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৫। স্বেচ্ছায় অবলুপ্তি",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "toc_125",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৬। দায়সমূহের মূল্যায়ন",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "toc_126",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৭। অবসায়ন বা দেউলিয়াত্বের ক্ষেত্রে লাইফ ইন্স্যুরেন্স তহবিলের উদ্বৃত্ত সম্পদের প্রয়োগ",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "toc_127",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৮। সাবসিডিয়ারী কোম্পানীসমূহের অবলুপ্তি",
+    "subtitle": "",
+    "page": 92
+  },
+  {
+    "id": "toc_128",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১০৯। বীমাকারীর আংশিক অবলুপ্তির পরিকল্পনা",
+    "subtitle": "",
+    "page": 93
+  },
+  {
+    "id": "toc_129",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১১০। জামানত ফেরত",
+    "subtitle": "",
+    "page": 94
+  },
+  {
+    "id": "toc_130",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১১১। পলিসি মূল্যের নোটিশ",
+    "subtitle": "",
+    "page": 94
+  },
+  {
+    "id": "toc_131",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_113",
+    "title": "১১২। বীমা চুক্তি হ্রাসে আদালতের ক্ষমতা",
+    "subtitle": "",
+    "page": 94
+  },
+  {
+    "id": "toc_132",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "বহিঃকোম্পানীসমূহ সম্পর্কিত বিশেষ বিধানাবলী (ধারা ১১৩–১১৫)",
+    "subtitle": "",
+    "page": 95
+  },
+  {
+    "id": "toc_133",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_132",
+    "title": "১১৩। অ-বাংলাদেশী কোম্পানীসমূহের উপর পারস্পরিক অক্ষমতা আরোপে সরকারের ক্ষমতা",
+    "subtitle": "",
+    "page": 95
+  },
+  {
+    "id": "toc_134",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_132",
+    "title": "১১৪। বাংলাদেশের বাহিরে স্থাপিত বীমাকারী কর্তৃক দাখিলযোগ্য তথ্যাদি",
+    "subtitle": "",
+    "page": 95
+  },
+  {
+    "id": "toc_135",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_132",
+    "title": "১১৫। বাংলাদেশের বাহিরে স্থাপিত বীমাকারী কর্তৃক রক্ষিতব্য বইসমূহ",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_136",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "তৃতীয় অধ্যায়ঃ মিউচুয়াল বীমা কোম্পানী ও সমবায় বীমা সমিতি (ধারা ১১৬–১২৩)",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_137",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১১৬। সংজ্ঞা",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_138",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১১৭। মিউচুয়াল বীমা কোম্পানী ও সমবায় বীমা সমিতির ক্ষেত্রে আইনের প্রয়োগ",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_139",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১১৮। মিউচুয়াল বীমা কোম্পানী ও সমবায় বীমা সমিতির চলতি মূলধন",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_140",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১১৯। মিউচুয়াল বীমা কোম্পানী এবং সমবায় বীমা সমিতি কর্তৃক রক্ষিতব্য জামানত",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "toc_141",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১২০। ঋণ সম্পর্কিত বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 97
+  },
+  {
+    "id": "toc_142",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১২১। পলিসি হস্তান্তরভোগী ও স্বত্বনিয়োগী সদস্য হইতে পরিবেন না",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "toc_143",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১২২। মিউচুয়াল বীমা কোম্পানী ও সমবায় বীমা সমিতির নোটিশ ও দলিলাদি প্রকাশ",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "toc_144",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_136",
+    "title": "১২৩। সদস্যগণকে দলিলাদি সরবরাহকরণ",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "toc_145",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "চতুর্থ অধ্যায়ঃ মধ্যস্থতাকারী (ধারা ১২৪–১২৯)",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "toc_146",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৪। বীমা এজেন্ট নিয়োগ",
+    "subtitle": "",
+    "page": 98
+  },
+  {
+    "id": "toc_147",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৫। বীমা এজেন্ট নিয়োগকারী নিয়োগ",
+    "subtitle": "",
+    "page": 99
+  },
+  {
+    "id": "toc_148",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৬। বীমা ব্রোকার লাইসেন্সধারী হইবে",
+    "subtitle": "",
+    "page": 99
+  },
+  {
+    "id": "toc_149",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৭। বীমা জরিপকারীদের লাইসেন্স প্রদান",
+    "subtitle": "",
+    "page": 99
+  },
+  {
+    "id": "toc_150",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৮। দ্বিতীয় জরিপ",
+    "subtitle": "",
+    "page": 101
+  },
+  {
+    "id": "toc_151",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_145",
+    "title": "১২৯। কতিপয় বিধান পরিপালন নিশ্চিত করণের ক্ষমতা",
+    "subtitle": "",
+    "page": 102
+  },
+  {
+    "id": "toc_152",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "পঞ্চম অধ্যায়ঃ অপরাধ ও দণ্ড (ধারা ১৩০–১৪২)",
+    "subtitle": "",
+    "page": 102
+  },
+  {
+    "id": "toc_153",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩০। এই আইন পরিপালনে ব্যর্থতা কিংবা লংঘনজনিত কর্মকাণ্ডের জন্য জরিমানা আরোপ",
+    "subtitle": "",
+    "page": 102
+  },
+  {
+    "id": "toc_154",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩১। দলিল, বিবরণী, হিসাব, রিটার্ন ইত্যাদিতে মিথ্যা তথ্য প্রদানের শাস্তি",
+    "subtitle": "",
+    "page": 103
+  },
+  {
+    "id": "toc_155",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩২। কতিপয় ধারা লংঘনপূর্বক বীমা ব্যবসা পরিচালনার দণ্ড",
+    "subtitle": "",
+    "page": 103
+  },
+  {
+    "id": "toc_156",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৩। বীমাচুক্তি সম্পাদনে প্রলুব্ধ করার জন্য বিভ্রান্তিকর বিবরণী, আশ্বাস বা পূর্বাভাস",
+    "subtitle": "",
+    "page": 103
+  },
+  {
+    "id": "toc_157",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৪। আইনের বিধান পালনে ব্যর্থতা কিংবা লংঘনজনিত কর্মকাণ্ডের ক্ষেত্রে ব্যক্তিগত জরিমানা",
+    "subtitle": "",
+    "page": 103
+  },
+  {
+    "id": "toc_158",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৫। অবৈধভাবে সম্পত্তি অর্জন ও ধারণ",
+    "subtitle": "",
+    "page": 103
+  },
+  {
+    "id": "toc_159",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৬। কতিপয় ক্ষেত্রে বীমাকারীর সম্পত্তি পুনরুদ্ধার বা ক্ষতিপূরণ দানের আদেশ প্রদানে আদালতের ক্ষমতা",
+    "subtitle": "",
+    "page": 104
+  },
+  {
+    "id": "toc_160",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৭। কর্তৃপক্ষকে নোটিশ প্রদান এবং শুনানী",
+    "subtitle": "",
+    "page": 106
+  },
+  {
+    "id": "toc_161",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৮। কার্যধারা দায়ের করিবার ক্ষেত্রে অ্যাটর্নি জেনারেল এর পূর্বানুমোদন",
+    "subtitle": "",
+    "page": 107
+  },
+  {
+    "id": "toc_162",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৩৯। প্রতিকার মঞ্জুর করিবার ক্ষেত্রে আদালতের ক্ষমতা",
+    "subtitle": "",
+    "page": 107
+  },
+  {
+    "id": "toc_163",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৪০। অপরাধ বিচারার্থ গ্রহণ ও বিচার",
+    "subtitle": "",
+    "page": 107
+  },
+  {
+    "id": "toc_164",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৪১। অপরাধের আমলযোগ্যতা ও জামিন যোগ্যতা",
+    "subtitle": "",
+    "page": 107
+  },
+  {
+    "id": "toc_165",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_152",
+    "title": "১৪২। আপীল",
+    "subtitle": "",
+    "page": 107
+  },
+  {
+    "id": "toc_166",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "ষষ্ঠ অধ্যায়ঃ বিবিধ (ধারা ১৪৩–১৫৯)",
+    "subtitle": "",
+    "page": 108
+  },
+  {
+    "id": "toc_167",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৩। কর্তৃপক্ষের ক্ষমতা ও কর্তব্য অর্পণ",
+    "subtitle": "",
+    "page": 108
+  },
+  {
+    "id": "toc_168",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৪। দলিলাদি স্বাক্ষর",
+    "subtitle": "",
+    "page": 108
+  },
+  {
+    "id": "toc_169",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৫। নোটিশ জারী",
+    "subtitle": "",
+    "page": 108
+  },
+  {
+    "id": "toc_170",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৬। বিধি প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "toc_171",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৭। তফসিল সংশোধনে সরকারের ক্ষমতা",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "toc_172",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৮। প্রবিধান প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "toc_173",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৪৯। রিটার্নের সারাংশ প্রকাশকরণ",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "toc_174",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫০। অনুমোদিত এজেন্টের জ্ঞাত বিষয় ও বিবৃতি বীমাকারী বা ব্রোকার বা এজেন্ট নিয়োগকারীর জ্ঞাত বিষয় ও বিবৃতি হিসেবে গণ্য",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "toc_175",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫১। কোম্পানী আইন এর বিধানসমূহের সংরক্ষণ",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_176",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫২। প্রকাশিত প্রসপেক্টাস ইত্যাদি পরিদর্শন এবং অনুলিপি সরবরাহ",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_177",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৩। এই আইনের অধীন জমাকৃত সিকিউরিটিজের বাজার মূল্য নির্ধারণ",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_178",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৪। উপদেষ্টা কমিটি",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_179",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৫। নীট প্রিমিয়াম আয়ের উপর কর ধার্যকরণ",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_180",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৬। বীমা পলিসি গ্রাহকদের নিরাপত্তা তহবিল, ইত্যাদি",
+    "subtitle": "",
+    "page": 110
+  },
+  {
+    "id": "toc_181",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৭। পরিসংখ্যান",
+    "subtitle": "",
+    "page": 111
+  },
+  {
+    "id": "toc_182",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৮। গোপনীয়তা",
+    "subtitle": "",
+    "page": 111
+  },
+  {
+    "id": "toc_183",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_166",
+    "title": "১৫৯। আইনের ইংরেজী অনুবাদ প্রকাশ",
+    "subtitle": "",
+    "page": 111
+  },
+  {
+    "id": "toc_184",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_4",
+    "title": "সপ্তম অধ্যায়ঃ রহিতকরণ ও হেফাজত (ধারা ১৬০)",
+    "subtitle": "",
+    "page": 111
+  },
+  {
+    "id": "toc_185",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_184",
+    "title": "১৬০। রহিতকরণ ও হেফাজত",
+    "subtitle": "",
+    "page": 111
+  },
+  {
+    "id": "toc_186",
+    "part": "আইন",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা আইন ২০১০ (ইংরেজি) — Insurance Act 2010",
+    "subtitle": "প্রকাশের তারিখঃ ১৪-০৬-২০১৮ • Chapters I–VII",
+    "page": 113
+  },
+  {
+    "id": "toc_187",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER-I: PRELIMINARY",
+    "subtitle": "",
+    "page": 114
+  },
+  {
+    "id": "toc_188",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_187",
+    "title": "1. Short title and commencement",
+    "subtitle": "",
+    "page": 115
+  },
+  {
+    "id": "toc_189",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_187",
+    "title": "2. Definitions",
+    "subtitle": "",
+    "page": 115
+  },
+  {
+    "id": "toc_190",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER-II: PROVISIONS APPLICABLE TO INSURERS",
+    "subtitle": "",
+    "page": 117
+  },
+  {
+    "id": "toc_191",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_190",
+    "title": "3. Act applicable to the insurers while liabilities remain unsatisfied",
+    "subtitle": "",
+    "page": 117
+  },
+  {
+    "id": "toc_192",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_190",
+    "title": "4. Restriction on transaction of insurance and re-insurance business",
+    "subtitle": "",
+    "page": 117
+  },
+  {
+    "id": "toc_193",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_190",
+    "title": "5. Classification of insurance business",
+    "subtitle": "",
+    "page": 117
+  },
+  {
+    "id": "toc_194",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_190",
+    "title": "6. Insurance business in rural or social sector",
+    "subtitle": "",
+    "page": 118
+  },
+  {
+    "id": "toc_195",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_190",
+    "title": "7. Islamic insurance business",
+    "subtitle": "",
+    "page": 118
+  },
+  {
+    "id": "toc_196",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "REGISTRATION OF INSURERS",
+    "subtitle": "",
+    "page": 118
+  },
+  {
+    "id": "toc_197",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "8. Registration certificate, etc",
+    "subtitle": "",
+    "page": 118
+  },
+  {
+    "id": "toc_198",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "9. Issuance of registration certificate",
+    "subtitle": "",
+    "page": 119
+  },
+  {
+    "id": "toc_199",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "10. Suspension or cancellation of registration",
+    "subtitle": "",
+    "page": 120
+  },
+  {
+    "id": "toc_200",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "11. Renewal of registration certificate",
+    "subtitle": "",
+    "page": 121
+  },
+  {
+    "id": "toc_201",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "12. Alterations in the particulars furnished with application for registration to be reported",
+    "subtitle": "",
+    "page": 122
+  },
+  {
+    "id": "toc_202",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "13. Restrictions on registration of same insurer to transact both life and non-life insurance business",
+    "subtitle": "",
+    "page": 122
+  },
+  {
+    "id": "toc_203",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "14. Licensing for establishing branch and office of insurer",
+    "subtitle": "",
+    "page": 122
+  },
+  {
+    "id": "toc_204",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_196",
+    "title": "15. Restriction on name of insurer",
+    "subtitle": "",
+    "page": 122
+  },
+  {
+    "id": "toc_205",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "PREMIUM, INSURANCE AND RE-INSURANCE",
+    "subtitle": "",
+    "page": 123
+  },
+  {
+    "id": "toc_206",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_205",
+    "title": "16. Soundness of premium rates for life insurance",
+    "subtitle": "",
+    "page": 123
+  },
+  {
+    "id": "toc_207",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_205",
+    "title": "17. Determination of premium rates for non-life insurance",
+    "subtitle": "",
+    "page": 123
+  },
+  {
+    "id": "toc_208",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_205",
+    "title": "18. Provisions relating to collection of premiums",
+    "subtitle": "",
+    "page": 124
+  },
+  {
+    "id": "toc_209",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_205",
+    "title": "19. Provisions relating to insurance abroad",
+    "subtitle": "",
+    "page": 124
+  },
+  {
+    "id": "toc_210",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_205",
+    "title": "20. Provisions relating to re-insurance abroad",
+    "subtitle": "",
+    "page": 124
+  },
+  {
+    "id": "toc_211",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CAPITAL AND DEPOSITS",
+    "subtitle": "",
+    "page": 124
+  },
+  {
+    "id": "toc_212",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_211",
+    "title": "21. Requirement as to capital and share holdings",
+    "subtitle": "",
+    "page": 124
+  },
+  {
+    "id": "toc_213",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_211",
+    "title": "22.‍Foreign‍sponsor’s‍share",
+    "subtitle": "",
+    "page": 125
+  },
+  {
+    "id": "toc_214",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_211",
+    "title": "23. Deposit",
+    "subtitle": "",
+    "page": 125
+  },
+  {
+    "id": "toc_215",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_211",
+    "title": "24. Reservation of deposits",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "toc_216",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_211",
+    "title": "25. Refund of deposits",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "toc_217",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "ACCOUNTS, AUDIT, ACTUARIAY REPORT AND RETURNS",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "toc_218",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "26. Separate accounts and funds",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "toc_219",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "27. Account, balance-sheet, etc",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "toc_220",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "28. Audit",
+    "subtitle": "",
+    "page": 127
+  },
+  {
+    "id": "toc_221",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "29. Special audit",
+    "subtitle": "",
+    "page": 127
+  },
+  {
+    "id": "toc_222",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "30. Actuary report and abstract",
+    "subtitle": "",
+    "page": 127
+  },
+  {
+    "id": "toc_223",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "31. Register of policies and claims",
+    "subtitle": "",
+    "page": 128
+  },
+  {
+    "id": "toc_224",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "32. Submission of returns",
+    "subtitle": "",
+    "page": 128
+  },
+  {
+    "id": "toc_225",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "33. Exemption from certain provisions of the Company Act",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "toc_226",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "34. Furnishing reports",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "toc_227",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "35. Abstract of proceedings of Annual General Meetings",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "toc_228",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "36. Custody and inspection of documents and supply of copies",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "toc_229",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "37. Powers of the Authority regarding returns",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "toc_230",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "38. Power of the Authority to order revaluation",
+    "subtitle": "",
+    "page": 130
+  },
+  {
+    "id": "toc_231",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "39. Evidence of documents",
+    "subtitle": "",
+    "page": 130
+  },
+  {
+    "id": "toc_232",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "40. Returns to be published in statutory forms",
+    "subtitle": "",
+    "page": 130
+  },
+  {
+    "id": "toc_233",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "41. Investment of assets",
+    "subtitle": "",
+    "page": 130
+  },
+  {
+    "id": "toc_234",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_217",
+    "title": "42. Subsidiary Companies",
+    "subtitle": "",
+    "page": 131
+  },
+  {
+    "id": "toc_235",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "SOLVENCY MARGIN, LOANS AND MANAGEMENT",
+    "subtitle": "",
+    "page": 131
+  },
+  {
+    "id": "toc_236",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_235",
+    "title": "43. Solyency margin requirements",
+    "subtitle": "",
+    "page": 131
+  },
+  {
+    "id": "toc_237",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_235",
+    "title": "44. Restrictions on grant of loan, advance and financing facility",
+    "subtitle": "",
+    "page": 131
+  },
+  {
+    "id": "toc_238",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_235",
+    "title": "45. Liability of directors and others for loss",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "toc_239",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_235",
+    "title": "46. Assets of insurer how to be kept",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "toc_240",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_235",
+    "title": "47. Restrictions on the appointment of managing agent",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "toc_241",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "INVESTIGATION, DIRECTIVES, ETC",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "toc_242",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_241",
+    "title": "48. Investigation of affairs of an insurer",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "toc_243",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_241",
+    "title": "49. Power of inspection and call for information, etc",
+    "subtitle": "",
+    "page": 135
+  },
+  {
+    "id": "toc_244",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_241",
+    "title": "50. Power of the Authority to give directions to the insurer",
+    "subtitle": "",
+    "page": 135
+  },
+  {
+    "id": "toc_245",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_241",
+    "title": "51. Power of the Authority to require an insurer to call the meeting of its directors etc",
+    "subtitle": "",
+    "page": 136
+  },
+  {
+    "id": "toc_246",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "AMALGAMATION AND TRANSFER OF INSURANCE BUSINESS",
+    "subtitle": "",
+    "page": 136
+  },
+  {
+    "id": "toc_247",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_246",
+    "title": "52. Amalgamatiom and transfer of life insurance business",
+    "subtitle": "",
+    "page": 136
+  },
+  {
+    "id": "toc_248",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_246",
+    "title": "53. Approval of amalgamation and transfer by the Authority",
+    "subtitle": "",
+    "page": 137
+  },
+  {
+    "id": "toc_249",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_246",
+    "title": "54. Statements required after amalgamation and transfer",
+    "subtitle": "",
+    "page": 138
+  },
+  {
+    "id": "toc_250",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_246",
+    "title": "55. Power of the Authority to prepare scheme for non-life amalgamation",
+    "subtitle": "",
+    "page": 138
+  },
+  {
+    "id": "toc_251",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "ASSIGNMENT OR TRANSFER OF POLICIES AND NOMINATIONS",
+    "subtitle": "",
+    "page": 141
+  },
+  {
+    "id": "toc_252",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_251",
+    "title": "56. Assignment and transfer of life insurance policies",
+    "subtitle": "",
+    "page": 141
+  },
+  {
+    "id": "toc_253",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_251",
+    "title": "57. Nomination by policy-holder",
+    "subtitle": "",
+    "page": 141
+  },
+  {
+    "id": "toc_254",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "COMMISSION, REBATES AND EXPENSES OF MANAGEMENT",
+    "subtitle": "",
+    "page": 142
+  },
+  {
+    "id": "toc_255",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "58. Restriction on payment by way of commission or otherwise for procuring business",
+    "subtitle": "",
+    "page": 142
+  },
+  {
+    "id": "toc_256",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "59. Limitation of expenditure on commission",
+    "subtitle": "",
+    "page": 143
+  },
+  {
+    "id": "toc_257",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "60. Restriction of rebates",
+    "subtitle": "",
+    "page": 144
+  },
+  {
+    "id": "toc_258",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "61. Restriction on cessation of payment of commission",
+    "subtitle": "",
+    "page": 144
+  },
+  {
+    "id": "toc_259",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "62. Limitation of expenses of management in life insurance business",
+    "subtitle": "",
+    "page": 145
+  },
+  {
+    "id": "toc_260",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "63. Limitation of expenses of management in non-life insurance business",
+    "subtitle": "",
+    "page": 145
+  },
+  {
+    "id": "toc_261",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "64. Remuneration",
+    "subtitle": "",
+    "page": 146
+  },
+  {
+    "id": "toc_262",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "65. Power to restrict payment of excessive remuneration",
+    "subtitle": "",
+    "page": 146
+  },
+  {
+    "id": "toc_263",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "66. Provisions relating to managers, etc",
+    "subtitle": "",
+    "page": 146
+  },
+  {
+    "id": "toc_264",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "67. Appointment of actuary",
+    "subtitle": "",
+    "page": 147
+  },
+  {
+    "id": "toc_265",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "68. Policy not to be called in question on ground of misstatement after two years",
+    "subtitle": "",
+    "page": 147
+  },
+  {
+    "id": "toc_266",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "69. Application of laws of Bangladesh to ploicy issued in Bangladesh",
+    "subtitle": "",
+    "page": 148
+  },
+  {
+    "id": "toc_267",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "70. Payment of money into Court",
+    "subtitle": "",
+    "page": 148
+  },
+  {
+    "id": "toc_268",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "71. Dispute over claims under life and non-life policies of small amount",
+    "subtitle": "",
+    "page": 149
+  },
+  {
+    "id": "toc_269",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "72. Interest on late settlement of claims",
+    "subtitle": "",
+    "page": 149
+  },
+  {
+    "id": "toc_270",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_254",
+    "title": "73. Disputes Resolution Committees",
+    "subtitle": "",
+    "page": 149
+  },
+  {
+    "id": "toc_271",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "DIRECTORSHIP AND MANAGEMENT OF INSURANCE COMPANIES",
+    "subtitle": "",
+    "page": 149
+  },
+  {
+    "id": "toc_272",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "74. Restriction on the insurance agents, employer of agents, surveyor and insurance brokers becoming directors of insurance companies",
+    "subtitle": "",
+    "page": 149
+  },
+  {
+    "id": "toc_273",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "75. Restriction on becomirg directiors simultaneously of more than one insurer or insurer and bank-company or financial institution",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_274",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "76. Board of Directors of insurer",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_275",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "77. Restriction on nomination of nominated Directors",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_276",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "78. Restriction on the employment of Directors",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_277",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "79. Election of Chairman and Vice-Chairman of the Board of Directors",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_278",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "80. Appointment and removal of the Chief Executive Officer",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "toc_279",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_271",
+    "title": "81. Appointment of the Advisers",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_280",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "LIFE INSURANCE: DIVIDEND, BONUS, PROFIT DISTRIBUTION ETC",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_281",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_280",
+    "title": "82. Restriction on payment of dividends and bonuses",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_282",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_280",
+    "title": "83. Distribution of profits on life insurace business among policy-holders",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_283",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_280",
+    "title": "84. Distribution of Interim Bonuses",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_284",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_280",
+    "title": "85. Notice of options available to the assured on the lapsing of a policy",
+    "subtitle": "",
+    "page": 151
+  },
+  {
+    "id": "toc_285",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_280",
+    "title": "86. Nomination under group life insurance policies",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "toc_286",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "SEVERAL RESTORATION, LIMITATION, FORFEITURE OF SEVERAL LIFE INSURANCE POLICY",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "toc_287",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "87. Special definitions and interpretation for relevant policy",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "toc_288",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "88. Acquisition of surrender value",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "toc_289",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "89. Surrender of policy at policy-holder’s‍option",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "toc_290",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "90.‍Surrender‍of‍policy‍at‍insurer’s‍option",
+    "subtitle": "",
+    "page": 153
+  },
+  {
+    "id": "toc_291",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "91. Payment of policy at policy-holder’s‍option",
+    "subtitle": "",
+    "page": 153
+  },
+  {
+    "id": "toc_292",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "92. Forfeiture",
+    "subtitle": "",
+    "page": 154
+  },
+  {
+    "id": "toc_293",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "93. Supply of copies of proposals and medical reports",
+    "subtitle": "",
+    "page": 155
+  },
+  {
+    "id": "toc_294",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_286",
+    "title": "94. Restriction on business on dividing principle",
+    "subtitle": "",
+    "page": 155
+  },
+  {
+    "id": "toc_295",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "MANAGEMENT BY ADMINISTRATOR",
+    "subtitle": "",
+    "page": 155
+  },
+  {
+    "id": "toc_296",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "95. Appointment of Administrator for management of insurance business",
+    "subtitle": "",
+    "page": 155
+  },
+  {
+    "id": "toc_297",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "96. Powers and duties of the Administrator",
+    "subtitle": "",
+    "page": 155
+  },
+  {
+    "id": "toc_298",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "97. Powers of Administrator respecting property liable to attachment",
+    "subtitle": "",
+    "page": 156
+  },
+  {
+    "id": "toc_299",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "98. Cancellation of contracts and agreement",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_300",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "99. Termination of appointment of Administrator",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_301",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "100. Finality of decision of appointing and canceling appointment order of Administrator",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_302",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "101. Penalty for withholding document or property from Administrator",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_303",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "102. Protection of action taken under sections 95 to 99",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_304",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "103. Winding up by the Court",
+    "subtitle": "",
+    "page": 157
+  },
+  {
+    "id": "toc_305",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "104. Unpaid up share capital",
+    "subtitle": "",
+    "page": 158
+  },
+  {
+    "id": "toc_306",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "105. Voluntary winding up",
+    "subtitle": "",
+    "page": 158
+  },
+  {
+    "id": "toc_307",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "106. Valuation of liabilities",
+    "subtitle": "",
+    "page": 158
+  },
+  {
+    "id": "toc_308",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "107. Application of surplus assets of life insurance fund in liquidation or insolvency",
+    "subtitle": "",
+    "page": 158
+  },
+  {
+    "id": "toc_309",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "108. Winding up subsidiary companies",
+    "subtitle": "",
+    "page": 159
+  },
+  {
+    "id": "toc_310",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "109. Scheme for partial winding up of insurer",
+    "subtitle": "",
+    "page": 160
+  },
+  {
+    "id": "toc_311",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "110. Return of deposits",
+    "subtitle": "",
+    "page": 160
+  },
+  {
+    "id": "toc_312",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "111. Notice of policy values",
+    "subtitle": "",
+    "page": 160
+  },
+  {
+    "id": "toc_313",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_295",
+    "title": "112. Power of Court to reduce contracts of insurance",
+    "subtitle": "",
+    "page": 160
+  },
+  {
+    "id": "toc_314",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "SPECIAL PROVISIONS FOR EXTERNAL COMPANIES",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_315",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_314",
+    "title": "113. Power of Government to impose reciprocal disabilities on non-Bangladeshi companies",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_316",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_314",
+    "title": "114. Particulars to be filed by insurers established outside Bangladesh",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_317",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_314",
+    "title": "115. Books to be kept by insurer established outside Bangladesh",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_318",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER III: MUTUAL INSURANCE COMPANIES AND CO-OPERATIVE INSURANCE SOCIETIES",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_319",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "116. Definitions",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_320",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "117. Application of this Act to mutual insurance companies and co-operative insurance societies",
+    "subtitle": "",
+    "page": 161
+  },
+  {
+    "id": "toc_321",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "118. Working capital of Mutual Insurance Companies and Co-operative Insurance Societies",
+    "subtitle": "",
+    "page": 162
+  },
+  {
+    "id": "toc_322",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "119. Deposits to be made by Mutual Insurance Company and Co-operative Insurance Societies",
+    "subtitle": "",
+    "page": 162
+  },
+  {
+    "id": "toc_323",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "120. Restriction on loans",
+    "subtitle": "",
+    "page": 162
+  },
+  {
+    "id": "toc_324",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "121. Transferees and assignees of policies not to become members",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_325",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "122. Publication of notice and documents of mutual insurance companies and co-operative insurance societies",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_326",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_318",
+    "title": "123. Supply of documents to members",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_327",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER IV: IINTERMEDIARIES",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_328",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "124. Appointment of Insurance Agents",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_329",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "125. Appointment of employer of agents",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_330",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "126. Insurance broker to be licensed",
+    "subtitle": "",
+    "page": 163
+  },
+  {
+    "id": "toc_331",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "127. Licensing of insurance surveyors",
+    "subtitle": "",
+    "page": 164
+  },
+  {
+    "id": "toc_332",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "128. Second Survey",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_333",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_327",
+    "title": "129. Powers to ensure compliance with certain provisions",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_334",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER- V: OFFENCES AND PENALTIES",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_335",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "130. imposition of fine for default in complying with, or act in contravention of this Act",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_336",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "131. Penalty for providing false information in document, statement, account, return etc",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_337",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "132. Penalty for carrying on insurance business in contravention of certain sections",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_338",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "133. Misleading statement, promise of forecast for the purpose of inducing to enter into contract of insurance",
+    "subtitle": "",
+    "page": 165
+  },
+  {
+    "id": "toc_339",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "134. Personal fine for default in complying with, or act in contravention of this act",
+    "subtitle": "",
+    "page": 166
+  },
+  {
+    "id": "toc_340",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "135. Wrongfully obtaining of withholding property",
+    "subtitle": "",
+    "page": 166
+  },
+  {
+    "id": "toc_341",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "136. Power of court to order restoration of property of insurer of compensation in certain cases",
+    "subtitle": "",
+    "page": 166
+  },
+  {
+    "id": "toc_342",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "137. Notice to and hearing of the Authority",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_343",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "138. Previous sanction of Attorney General for institution of proceedings",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_344",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "139. Power of Court to grant relief",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_345",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "140. Cognizance of offence and trial",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_346",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "141. Offence to be non-cognizable and bailable",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_347",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_334",
+    "title": "142. Appeal",
+    "subtitle": "",
+    "page": 168
+  },
+  {
+    "id": "toc_348",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER-VI: MISCELLANEOUS",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_349",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "143. Delegation of powers and duties of the Authority",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_350",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "144. Signature of document",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_351",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "145. Service of notice",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_352",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "146. Power to make rules",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_353",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "147. Power of the Government to amend Schedules",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_354",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "148. Power to make regulations",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_355",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "149. Summary of returns to be published",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_356",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "150. Knowledge of and statement by authorized agent to be deemed knowledge and statement by insurer or broker or employer of agents",
+    "subtitle": "",
+    "page": 169
+  },
+  {
+    "id": "toc_357",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "151. Saving of Provisions of Company Act",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_358",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "152. Inspection and supply of copies of published prospectus etc",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_359",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "153. Determination of market value of securities deposited under this Act",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_360",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "154. Advisory Committee",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_361",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "155. To levy tax on net premium income",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_362",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "156. Policy-holders Protection Fund etc",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_363",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "157. Statistics",
+    "subtitle": "",
+    "page": 170
+  },
+  {
+    "id": "toc_364",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "158. Secrecy",
+    "subtitle": "",
+    "page": 171
+  },
+  {
+    "id": "toc_365",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_348",
+    "title": "159. Publication of English translation of this Act",
+    "subtitle": "",
+    "page": 171
+  },
+  {
+    "id": "toc_366",
+    "part": "আইন",
+    "level": 1,
+    "parentId": "toc_186",
+    "title": "CHAPTER-VII: REPEAL AND SAVINGS",
+    "subtitle": "",
+    "page": 171
+  },
+  {
+    "id": "toc_367",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_366",
+    "title": "160. Repeal and savings",
+    "subtitle": "",
+    "page": 171
+  },
+  {
+    "id": "toc_368",
+    "part": "আইন",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ আইন ২০১০ (বাংলা)",
+    "subtitle": "প্রকাশের তারিখঃ ১৮-০৩-২০১০ • ধারা ১–৩৪",
+    "page": 174
+  },
+  {
+    "id": "toc_369",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 175
+  },
+  {
+    "id": "toc_370",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 175
+  },
+  {
+    "id": "toc_371",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩। কর্তৃপক্ষ প্রতিষ্ঠা",
+    "subtitle": "",
+    "page": 176
+  },
+  {
+    "id": "toc_372",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৪। কর্তৃপক্ষের প্রধান কার্যালয়, ইত্যাদি",
+    "subtitle": "",
+    "page": 176
+  },
+  {
+    "id": "toc_373",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৫। কর্তৃপক্ষের গঠন, ইত্যাদি",
+    "subtitle": "",
+    "page": 176
+  },
+  {
+    "id": "toc_374",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৬। চেয়ারম্যান ও অন্যান্য সদস্যদের কার্যকাল, ইত্যাদি",
+    "subtitle": "",
+    "page": 176
+  },
+  {
+    "id": "toc_375",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৭। চেয়ারম্যান ও সদস্যের যোগ্যতা, অযোগ্যতা, ইত্যাদি",
+    "subtitle": "",
+    "page": 176
+  },
+  {
+    "id": "toc_376",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৮। প্রধান নির্বাহী",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_377",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৯। ভবিষ্যৎ চাকুরীতে নিয়োগে বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_378",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১০। কর্তৃপক্ষের কর্মকর্তা-কর্মচারী নিয়োগ",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_379",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১১। উপদেষ্টা ও পরামর্শক নিয়োগ",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_380",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১২। চেয়ারম্যান ও সদস্যগণের পারিশ্রমিক, ভাতা, ইত্যাদি",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_381",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৩। কর্তৃপক্ষের সভা",
+    "subtitle": "",
+    "page": 177
+  },
+  {
+    "id": "toc_382",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৪। অপসারণ",
+    "subtitle": "",
+    "page": 178
+  },
+  {
+    "id": "toc_383",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৫। কর্তৃপক্ষের কার্যাবলী ও দায়িত্ব",
+    "subtitle": "",
+    "page": 178
+  },
+  {
+    "id": "toc_384",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৬। কর্তৃপক্ষের তহবিল",
+    "subtitle": "",
+    "page": 179
+  },
+  {
+    "id": "toc_385",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৭। বার্ষিক বাজেট বিবরণী",
+    "subtitle": "",
+    "page": 180
+  },
+  {
+    "id": "toc_386",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৮। ঋণ গ্রহণের ক্ষমতা",
+    "subtitle": "",
+    "page": 180
+  },
+  {
+    "id": "toc_387",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "১৯। হিসাব রক্ষণ ও নিরীক্ষা",
+    "subtitle": "",
+    "page": 180
+  },
+  {
+    "id": "toc_388",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২০। প্রতিবেদন, ইত্যাদি",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_389",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২১। কমিটি",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_390",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২২। ক্ষমতা অর্পণ",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_391",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৩। তথ্যাবলীর গোপনীয়তা",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_392",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৪। অপরাধ বিচারার্থ গ্রহণ ও বিচার",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_393",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৫। অপরাধের আমলযোগ্যতা ও জামিনযোগ্যতা",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_394",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৬। কর্তৃপক্ষের পাওনা আদায়",
+    "subtitle": "",
+    "page": 181
+  },
+  {
+    "id": "toc_395",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৭। স্বার্থের বিরোধ",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_396",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৮। অসুবিধা দূরীকরণে সরকারের ক্ষমতা",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_397",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "২৯। বিধি প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_398",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩০। প্রবিধান প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_399",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩১। নির্দেশ প্রদানে সরকারের ক্ষমতা",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_400",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩২। রিভিউ",
+    "subtitle": "",
+    "page": 182
+  },
+  {
+    "id": "toc_401",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩৩। আইনের ইংরেজী অনুবাদ প্রকাশ",
+    "subtitle": "",
+    "page": 183
+  },
+  {
+    "id": "toc_402",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_368",
+    "title": "৩৪। বীমা অধিদপ্তর বিলোপ, ইত্যাদি",
+    "subtitle": "",
+    "page": 183
+  },
+  {
+    "id": "toc_403",
+    "part": "আইন",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ আইন, ২০১০ (ইংরেজি)",
+    "subtitle": "প্রকাশের তারিখঃ ১-১০-২০১৩ • Sections 1–34",
+    "page": 184
+  },
+  {
+    "id": "toc_404",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "1. Short title and commencement",
+    "subtitle": "",
+    "page": 186
+  },
+  {
+    "id": "toc_405",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "2. Definitions",
+    "subtitle": "",
+    "page": 186
+  },
+  {
+    "id": "toc_406",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "3. Establishment of Authority",
+    "subtitle": "",
+    "page": 187
+  },
+  {
+    "id": "toc_407",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "4. Head office of the Authority, etc",
+    "subtitle": "",
+    "page": 187
+  },
+  {
+    "id": "toc_408",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "5. Composition of Authority, etc",
+    "subtitle": "",
+    "page": 187
+  },
+  {
+    "id": "toc_409",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "6. Tenure of office of Chairman and other Members etc",
+    "subtitle": "",
+    "page": 188
+  },
+  {
+    "id": "toc_410",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "7. Qualification and Disqualification etc. of Chairman and Member",
+    "subtitle": "",
+    "page": 188
+  },
+  {
+    "id": "toc_411",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "8. Chief Executive",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_412",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "9. Restrictions on employment in future services",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_413",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "10. Appointment of officers and employees of Authority",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_414",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "11. Appointment of advisers and consultants",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_415",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "12. Remuneration and allowances etc. of the Chairman and the Members",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_416",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "13. Meeting of the Authority",
+    "subtitle": "",
+    "page": 189
+  },
+  {
+    "id": "toc_417",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "14. Removal",
+    "subtitle": "",
+    "page": 190
+  },
+  {
+    "id": "toc_418",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "15. Functions and duties of the Authority",
+    "subtitle": "",
+    "page": 191
+  },
+  {
+    "id": "toc_419",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "16. Fund of Authority",
+    "subtitle": "",
+    "page": 193
+  },
+  {
+    "id": "toc_420",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "17. Annual Budget Statement",
+    "subtitle": "",
+    "page": 195
+  },
+  {
+    "id": "toc_421",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "18. Power to receive loan",
+    "subtitle": "",
+    "page": 195
+  },
+  {
+    "id": "toc_422",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "19. Maintainance of accounts and audit",
+    "subtitle": "",
+    "page": 195
+  },
+  {
+    "id": "toc_423",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "20. Reports, etc",
+    "subtitle": "",
+    "page": 195
+  },
+  {
+    "id": "toc_424",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "21. Committee",
+    "subtitle": "",
+    "page": 196
+  },
+  {
+    "id": "toc_425",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "22. Delegation of power",
+    "subtitle": "",
+    "page": 196
+  },
+  {
+    "id": "toc_426",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "23. Confidentiality of information",
+    "subtitle": "",
+    "page": 196
+  },
+  {
+    "id": "toc_427",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "24. Cognizance of offence and trial",
+    "subtitle": "",
+    "page": 196
+  },
+  {
+    "id": "toc_428",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "25. Cognizability and bailability of offences",
+    "subtitle": "",
+    "page": 197
+  },
+  {
+    "id": "toc_429",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "26. Recovery of Dues",
+    "subtitle": "",
+    "page": 197
+  },
+  {
+    "id": "toc_430",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "27. Conflict of Interest",
+    "subtitle": "",
+    "page": 197
+  },
+  {
+    "id": "toc_431",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "28. Power of the Government in removing difficulties",
+    "subtitle": "",
+    "page": 197
+  },
+  {
+    "id": "toc_432",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "29. Power to make rules",
+    "subtitle": "",
+    "page": 197
+  },
+  {
+    "id": "toc_433",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "30. Power to make regulations",
+    "subtitle": "",
+    "page": 198
+  },
+  {
+    "id": "toc_434",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "31. Power of the Government to issue directions",
+    "subtitle": "",
+    "page": 198
+  },
+  {
+    "id": "toc_435",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "32. Review",
+    "subtitle": "",
+    "page": 198
+  },
+  {
+    "id": "toc_436",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "33. Publication of English translation of this Act",
+    "subtitle": "",
+    "page": 198
+  },
+  {
+    "id": "toc_437",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_403",
+    "title": "34. Abolition of Department of Insurance, etc",
+    "subtitle": "",
+    "page": 199
+  },
+  {
+    "id": "toc_438",
+    "part": "আইন",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা কর্পোরেশন আইন ২০১৯",
+    "subtitle": "প্রকাশের তারিখঃ ০৯-০৫-২০১৯ • ধারা ১–৩৪",
+    "page": 201
+  },
+  {
+    "id": "toc_439",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 202
+  },
+  {
+    "id": "toc_440",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 202
+  },
+  {
+    "id": "toc_441",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩। অন্যান্য আইনের প্রযোজ্যতা",
+    "subtitle": "",
+    "page": 203
+  },
+  {
+    "id": "toc_442",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৪। কর্পোরেশন প্রতিষ্ঠা",
+    "subtitle": "",
+    "page": 203
+  },
+  {
+    "id": "toc_443",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৫। মূলধন",
+    "subtitle": "",
+    "page": 203
+  },
+  {
+    "id": "toc_444",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৬। কর্পোরেশনের কার্যালয়",
+    "subtitle": "",
+    "page": 204
+  },
+  {
+    "id": "toc_445",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৭। কর্পোরেশনের ক্ষমতা ও কার্যাবলি",
+    "subtitle": "",
+    "page": 204
+  },
+  {
+    "id": "toc_446",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৮। কর্পোরেশনের সাধারণ নির্দেশনা",
+    "subtitle": "",
+    "page": 204
+  },
+  {
+    "id": "toc_447",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৯। পরিচালনা বোর্ড",
+    "subtitle": "",
+    "page": 204
+  },
+  {
+    "id": "toc_448",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১০। বোর্ডের সভা",
+    "subtitle": "",
+    "page": 205
+  },
+  {
+    "id": "toc_449",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১১। পরিচালকগণের যোগ্যতা ও অযোগ্যতা",
+    "subtitle": "",
+    "page": 206
+  },
+  {
+    "id": "toc_450",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১২। বোর্ড বাতিল",
+    "subtitle": "",
+    "page": 206
+  },
+  {
+    "id": "toc_451",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৩। ব্যবস্থাপনা পরিচালক",
+    "subtitle": "",
+    "page": 206
+  },
+  {
+    "id": "toc_452",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৪। বিনিয়োগ",
+    "subtitle": "",
+    "page": 207
+  },
+  {
+    "id": "toc_453",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৫। সংক্ষিপ্ত তহবিল গঠন, উদ্বৃত্ত, ইত্যাদি",
+    "subtitle": "",
+    "page": 207
+  },
+  {
+    "id": "toc_454",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৬। সরকারি সম্পত্তি বীমাকরণ",
+    "subtitle": "",
+    "page": 207
+  },
+  {
+    "id": "toc_455",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৭। পুনঃবীমা",
+    "subtitle": "",
+    "page": 208
+  },
+  {
+    "id": "toc_456",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৮। প্রশাসনিক জরিমানা আরোপ",
+    "subtitle": "",
+    "page": 208
+  },
+  {
+    "id": "toc_457",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "১৯। কর্পোরেশনের অবসায়ন",
+    "subtitle": "",
+    "page": 208
+  },
+  {
+    "id": "toc_458",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২০। ঋণ গ্রহণ ও অনুদান প্রদানের ক্ষমতা",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_459",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২১। কমিটি",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_460",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২২। কর্পোরেশনের কর্মচারী নিয়োগ",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_461",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৩। ক্ষমতা অর্পণ",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_462",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৪। অ্যাকচুয়ারিয়াল মূল্যায়ন ও প্রতিবেদন",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_463",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৫। বাজেট",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_464",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৬। হিসাব পরিচালনা",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_465",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৭। আর্থিক বিবরণী, ইত্যাদি",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "toc_466",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৮। হিসাবরক্ষণ ও নিরীক্ষা",
+    "subtitle": "",
+    "page": 210
+  },
+  {
+    "id": "toc_467",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "২৯। অসুবিধা দূরীকরণ",
+    "subtitle": "",
+    "page": 211
+  },
+  {
+    "id": "toc_468",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩০। চুক্তি",
+    "subtitle": "",
+    "page": 211
+  },
+  {
+    "id": "toc_469",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩১। বিধি প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 211
+  },
+  {
+    "id": "toc_470",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩২। প্রবিধান প্রণয়নের ক্ষমতা",
+    "subtitle": "",
+    "page": 211
+  },
+  {
+    "id": "toc_471",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩৩। রহিতকরণ ও হেফাজত",
+    "subtitle": "",
+    "page": 211
+  },
+  {
+    "id": "toc_472",
+    "part": "আইন",
+    "level": 2,
+    "parentId": "toc_438",
+    "title": "৩৪। ইংরেজিতে অনূদিত পাঠ প্রকাশ",
+    "subtitle": "",
+    "page": 212
+  },
+  {
+    "id": "toc_473",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "বিধিমালা সূচনা পাতা",
+    "subtitle": "পৃষ্ঠা ২১৩ থেকে ৩৭০",
+    "page": 213
+  },
+  {
+    "id": "toc_474",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১. বীমা বিধিমালা ১৯৫৮ (বাংলা)",
+    "subtitle": "বিধি ১–৬৮",
+    "page": 214
+  },
+  {
+    "id": "toc_475",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১: সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 215
+  },
+  {
+    "id": "toc_476",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২: সংজ্ঞা",
+    "subtitle": "",
+    "page": 215
+  },
+  {
+    "id": "toc_477",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩: বীমা হিসাবনবিশদের যোগ্যতা",
+    "subtitle": "",
+    "page": 215
+  },
+  {
+    "id": "toc_478",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪: অতিরিক্ত শ্রেণীর পারস্পরিক বীমা কোম্পানী সমূহের রেজিস্ট্রেশনের শর্ত-সমূহ",
+    "subtitle": "",
+    "page": 216
+  },
+  {
+    "id": "toc_479",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪কঃ বীমা কোম্পানীর পরিশোধিত মূলধন এবং শেয়ার ধারণ",
+    "subtitle": "",
+    "page": 216
+  },
+  {
+    "id": "toc_480",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫: ব্যাংকে রক্ষিত আমানত-সমূহ",
+    "subtitle": "",
+    "page": 217
+  },
+  {
+    "id": "toc_481",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬: আমানতে পরিবর্তন",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_482",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৭: আমানতের পরিপক্কতা",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_483",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৮: আমানতের উপর সুদ এবং লভ্যাংশ",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_484",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৯: আমানতসমূহ হইতে উত্তোলন প্রভৃতি",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_485",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১০: আমানতসমূহ সংক্রান্ত তথ্যাবলী",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_486",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১০কঃ উদ্বৃত্ত সম্পদের বিনিয়োগ",
+    "subtitle": "",
+    "page": 218
+  },
+  {
+    "id": "toc_487",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১১: সিডিউলকৃত ব্যাংকসমূহে জমা হওয়া সম্পদের নিরাপদ হেফাজত",
+    "subtitle": "",
+    "page": 221
+  },
+  {
+    "id": "toc_488",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১২: সিডিউলকৃত ব্যাংকসমূহ মারফত নির্দিষ্ট মেয়াদ অন্তর সম্পদ বিবরণী দাখিল",
+    "subtitle": "",
+    "page": 222
+  },
+  {
+    "id": "toc_489",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৩: বীমা কোম্পানীসমূহের নির্বাচিত ডাইরেক্টরসমূহের যোগ্যতাবলী",
+    "subtitle": "",
+    "page": 222
+  },
+  {
+    "id": "toc_490",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৪: ধারা ৪৮ এর অধীন ডাইরেক্টর সমূহের নির্বাচন",
+    "subtitle": "",
+    "page": 222
+  },
+  {
+    "id": "toc_491",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৫: ডাইরেক্টরসমূহের মেয়াদকাল, এবং শূন্য পদ পূরণ",
+    "subtitle": "",
+    "page": 225
+  },
+  {
+    "id": "toc_492",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৫কঃ বীমা কোম্পানীসমূহের সাধারণ শেয়ার ক্রেতাগণের ডাইরেক্টর-বৃন্দের যোগ্যতা",
+    "subtitle": "",
+    "page": 225
+  },
+  {
+    "id": "toc_493",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৫খঃ ভোটারগণ প্রভৃতি",
+    "subtitle": "",
+    "page": 226
+  },
+  {
+    "id": "toc_494",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৬: প্রসপেক্টাস এবং টেবিল-সমূহ",
+    "subtitle": "",
+    "page": 226
+  },
+  {
+    "id": "toc_495",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৭: প্রস্তাব সংক্রান্ত ফরম-সমূহ",
+    "subtitle": "",
+    "page": 226
+  },
+  {
+    "id": "toc_496",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮: জীবন বীমা এজেন্টের অস্থায়ী লাইসেন্স",
+    "subtitle": "",
+    "page": 226
+  },
+  {
+    "id": "toc_497",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮কঃ জীবন বীমা এজেন্টের রিনিউ হওয়ার যোগ্য লাইসেন্স",
+    "subtitle": "",
+    "page": 227
+  },
+  {
+    "id": "toc_498",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮খঃ পরীক্ষা",
+    "subtitle": "",
+    "page": 227
+  },
+  {
+    "id": "toc_499",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮গঃ সাধারণ বীমা এজেন্টের লাইসেন্স",
+    "subtitle": "",
+    "page": 227
+  },
+  {
+    "id": "toc_500",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮ঘঃ অনুজ্ঞাপত্রের ফি",
+    "subtitle": "",
+    "page": 227
+  },
+  {
+    "id": "toc_501",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৮ঙঃ লাইসেন্স মঞ্জুর",
+    "subtitle": "",
+    "page": 227
+  },
+  {
+    "id": "toc_502",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৯: লাইসেন্স রিনিউকরণ",
+    "subtitle": "",
+    "page": 228
+  },
+  {
+    "id": "toc_503",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-১৯কঃ অনুজ্ঞাপত্রের রিনিউ মঞ্জুর",
+    "subtitle": "",
+    "page": 228
+  },
+  {
+    "id": "toc_504",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২০: জীবন বীমা এজেন্ট নিয়োগ কর্তাদের অস্থায়ী সার্টিফিকেট",
+    "subtitle": "",
+    "page": 228
+  },
+  {
+    "id": "toc_505",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২১: জীবন বীমার এজেন্ট নিয়োগকর্তার রিনিউ হওয়ার যোগ্য সার্টিফিকেট",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_506",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২১কঃ সাধারণ বীমা এজেন্টগণের নিয়োগকর্তার সার্টিফিকেট",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_507",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২১খঃ সার্টিফিকেটের ফি",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_508",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২১গঃ সার্টিফিকেট রিনিউ",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_509",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২২: সার্টিফিকেট মঞ্জুর",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_510",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২২কঃ সার্টিফিকেট নবায়ন মঞ্জুর",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "toc_511",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৩: এজেন্টদের নিয়োগকর্তার সার্টিফিকেট রিনিউ করাইতে প্রয়োজন",
+    "subtitle": "",
+    "page": 230
+  },
+  {
+    "id": "toc_512",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৪: বীমা জরিপকারীগণের শ্রেণী-সমূহ",
+    "subtitle": "",
+    "page": 230
+  },
+  {
+    "id": "toc_513",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৫: বীমা জরিপকারীর সার্টিফিকেট মঞ্জুরের প্রয়োজনীয় শর্তসমূহ",
+    "subtitle": "",
+    "page": 230
+  },
+  {
+    "id": "toc_514",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৬: বীমা সার্ভেয়ারদের সার্টিফিকেট ইস্যু",
+    "subtitle": "",
+    "page": 232
+  },
+  {
+    "id": "toc_515",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৬কঃ বীমাকারক এবং সার্ভেয়ারের দায়িত্ব",
+    "subtitle": "",
+    "page": 232
+  },
+  {
+    "id": "toc_516",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৭: একজন বীমা সার্ভেয়ারের সার্টিফিকেট নবায়ন",
+    "subtitle": "",
+    "page": 233
+  },
+  {
+    "id": "toc_517",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৮: যে ব্যক্তি কিংবা ক্ষতির ক্ষেত্রে ৪৪ক (১) ধারা প্রযোজ্য হইবে না",
+    "subtitle": "",
+    "page": 234
+  },
+  {
+    "id": "toc_518",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-২৯: লাইসেন্স কিংবা সার্টিফিকেট বাতিলকরণ",
+    "subtitle": "",
+    "page": 234
+  },
+  {
+    "id": "toc_519",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩০: লাইসেন্স এবং সার্টিফিকেটের প্রতিলিপি ইস্যু",
+    "subtitle": "",
+    "page": 234
+  },
+  {
+    "id": "toc_520",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩১: বীমা এজেন্ট এবং এজেন্ট নিয়োগকারীকে অতিরিক্ত কমিশন পরিশোধ করার শর্তসমূহ",
+    "subtitle": "",
+    "page": 234
+  },
+  {
+    "id": "toc_521",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩২: সঠিক প্রমাণ ছাড়া অতিরিক্ত কমিশন পরিশোধে বাধা-নিষেধ",
+    "subtitle": "",
+    "page": 235
+  },
+  {
+    "id": "toc_522",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৩: বোনাফাইড জীবন বীমা এজেন্টবৃন্দ",
+    "subtitle": "",
+    "page": 235
+  },
+  {
+    "id": "toc_523",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৪: রেজিস্ট্রেশন ইত্যাদির নিমিত্তে ফি",
+    "subtitle": "",
+    "page": 235
+  },
+  {
+    "id": "toc_524",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৫: বিধি ৩৪ এর আওতাধীনে বিধি নির্ধারিত পরিশোধযোগ্য ফি আদায়ের উপায়",
+    "subtitle": "",
+    "page": 236
+  },
+  {
+    "id": "toc_525",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৬: সার্ভেয়ার সার্টিফিকেটের নিমিত্তে প্রদেয় ফি",
+    "subtitle": "",
+    "page": 236
+  },
+  {
+    "id": "toc_526",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৭: ফি উত্তল করিবার উপায়",
+    "subtitle": "",
+    "page": 236
+  },
+  {
+    "id": "toc_527",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৮: অতিরিক্ত পরিশোধিত ফি ফেরত প্রদান",
+    "subtitle": "",
+    "page": 237
+  },
+  {
+    "id": "toc_528",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৩৯: জীবন বীমা ব্যবসায়ের ব্যবস্থাপনা ব্যয়ের পরিসীমা",
+    "subtitle": "",
+    "page": 237
+  },
+  {
+    "id": "toc_529",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪০: সাধারণ বীমা ব্যবসায় ব্যবস্থাপনা ব্যয়ের পরিসীমা",
+    "subtitle": "",
+    "page": 237
+  },
+  {
+    "id": "toc_530",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪১: প্রিন্সিপাল অফিসের ব্যয়",
+    "subtitle": "",
+    "page": 238
+  },
+  {
+    "id": "toc_531",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪২: বিশেষ অডিটের অনুসন্ধানের পরিধি",
+    "subtitle": "",
+    "page": 238
+  },
+  {
+    "id": "toc_532",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৩: বিশেষ অডিটের নিমিত্তে অডিটরের ফি",
+    "subtitle": "",
+    "page": 239
+  },
+  {
+    "id": "toc_533",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৪: প্রিমিয়াম আগাম নির্ণয়ের ক্ষেত্রে সংগ্রহ",
+    "subtitle": "",
+    "page": 239
+  },
+  {
+    "id": "toc_534",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৫: প্রিন্সিপাল অফিসকে অবহিত করা ব্যতীত যেক্ষেত্রে প্রিমিয়াম নির্ণয় অসম্ভব",
+    "subtitle": "",
+    "page": 240
+  },
+  {
+    "id": "toc_535",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৬: ঘোষিত পলিসির ক্ষেত্রে আদায়",
+    "subtitle": "",
+    "page": 240
+  },
+  {
+    "id": "toc_536",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৭: সমন্বয়যোগ্য প্রিমিয়াম এর ক্ষেত্রে সংগ্রহ",
+    "subtitle": "",
+    "page": 240
+  },
+  {
+    "id": "toc_537",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৮: তফসিলভুক্ত এবং অনুবর্তী ক্ষতি পলিসির বেলায় আদায়করণ",
+    "subtitle": "",
+    "page": 240
+  },
+  {
+    "id": "toc_538",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৪৯: কতিপয় নৌ পলিসির ক্ষেত্রে আদায়করণ",
+    "subtitle": "",
+    "page": 240
+  },
+  {
+    "id": "toc_539",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫০: এক বছরের অধিক মেয়াদী পলিসির বেলায় সংগ্রহ",
+    "subtitle": "",
+    "page": 241
+  },
+  {
+    "id": "toc_540",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫১: প্রিমিয়ামসমূহ সমন্বয় ও বিবিধ বিধানাবলী",
+    "subtitle": "",
+    "page": 241
+  },
+  {
+    "id": "toc_541",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫২: বিধিমালা ৪০ থেকে ৫১ পর্যন্ত অব্যাহতি",
+    "subtitle": "",
+    "page": 241
+  },
+  {
+    "id": "toc_542",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৩: বন্ড বিনিয়োগ ব্যবসার লেনদেন",
+    "subtitle": "",
+    "page": 242
+  },
+  {
+    "id": "toc_543",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৪: ভবিষ্য সংঘসূহের বিধিসমূহ",
+    "subtitle": "",
+    "page": 242
+  },
+  {
+    "id": "toc_544",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৫: প্রতিটি ভবিষ্য সংঘ বাংলাদেশে অবস্থিত",
+    "subtitle": "",
+    "page": 242
+  },
+  {
+    "id": "toc_545",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৬: হিসাব ও বিবরণগুলোর ফরমসমূহ",
+    "subtitle": "",
+    "page": 243
+  },
+  {
+    "id": "toc_546",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৭: বীমা গাণনিক প্রতিবেদন সমূহ",
+    "subtitle": "",
+    "page": 243
+  },
+  {
+    "id": "toc_547",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৮: ভবিষ্য সংঘগুলো দ্বারা পেশকৃত রিটার্নসমূহ স্বাক্ষর",
+    "subtitle": "",
+    "page": 244
+  },
+  {
+    "id": "toc_548",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৫৯: ধারা-৯২(৬) এর আওতাধীনে বিজ্ঞপ্তিসমূহ",
+    "subtitle": "",
+    "page": 244
+  },
+  {
+    "id": "toc_549",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬০: বীমা গাণনিক দ্বারা প্রদেয় অতিরিক্ত বিবরণসমূহ",
+    "subtitle": "",
+    "page": 244
+  },
+  {
+    "id": "toc_550",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬১: বিভাজন বীমা ব্যবসার বেলায় রিটার্নসমূহ",
+    "subtitle": "",
+    "page": 244
+  },
+  {
+    "id": "toc_551",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬২: নানাবিধ বীমা ব্যবসায়ের শ্রেণীবিভাগ",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_552",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৩",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_553",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৪: সাময়িক অগ্রিম সম্বন্ধীয় বিবৃতি",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_554",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৫: পারিশ্রমিকের বিবৃতি",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_555",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৬: নমিনি যেক্ষেত্রে নাবালক সেক্ষেত্রে পরিশোধ",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_556",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৬কঃ পুনঃবীমা সম্পর্কিত বিবৃতি",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_557",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৭: ব্যবসায়িক আদান-প্রদান যখন বাংলাদেশে সম্পন্ন হইবে বলিয়া বিবেচনা করা হয়",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "toc_558",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_474",
+    "title": "বিধি-৬৮",
+    "subtitle": "",
+    "page": 246
+  },
+  {
+    "id": "toc_559",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২. বীমা বিধিমালা ১৯৫৮ (ইংরেজি) — Insurance Rules 1958",
+    "subtitle": "Rules 1–68",
+    "page": 247
+  },
+  {
+    "id": "toc_560",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-1: Short Title and Commencement",
+    "subtitle": "",
+    "page": 248
+  },
+  {
+    "id": "toc_561",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-2: Definitions",
+    "subtitle": "",
+    "page": 248
+  },
+  {
+    "id": "toc_562",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-3: Qualifications of Actuaries",
+    "subtitle": "",
+    "page": 248
+  },
+  {
+    "id": "toc_563",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-4: Conditions for registration of Mutual Insurance Companies For Additional Cl-asses",
+    "subtitle": "",
+    "page": 249
+  },
+  {
+    "id": "toc_564",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-4A: Paid-up capital of an insurance company and share holding",
+    "subtitle": "",
+    "page": 249
+  },
+  {
+    "id": "toc_565",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-5: Deposits With the Bank",
+    "subtitle": "",
+    "page": 250
+  },
+  {
+    "id": "toc_566",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-6: Changes in Deposit",
+    "subtitle": "",
+    "page": 250
+  },
+  {
+    "id": "toc_567",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-7: Maturing of Deposits",
+    "subtitle": "",
+    "page": 251
+  },
+  {
+    "id": "toc_568",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-8: Interest and Dividends on Deposits",
+    "subtitle": "",
+    "page": 251
+  },
+  {
+    "id": "toc_569",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-9: Withdraws, Etc., of Deposits",
+    "subtitle": "",
+    "page": 251
+  },
+  {
+    "id": "toc_570",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-10: Information as Regards Deposits",
+    "subtitle": "",
+    "page": 251
+  },
+  {
+    "id": "toc_571",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-10A: Investment of balance Assets",
+    "subtitle": "",
+    "page": 251
+  },
+  {
+    "id": "toc_572",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-11: Deposit of Assets With Scheduled Banks for Safe Custody",
+    "subtitle": "",
+    "page": 254
+  },
+  {
+    "id": "toc_573",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-12: Periodical Submission of Statements of Assets by Scheduled Banks",
+    "subtitle": "",
+    "page": 255
+  },
+  {
+    "id": "toc_574",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-13: Qualifications of Elected Directors of Insurance Companies",
+    "subtitle": "",
+    "page": 255
+  },
+  {
+    "id": "toc_575",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-14: Election of Direc-tors Under Section 48",
+    "subtitle": "",
+    "page": 255
+  },
+  {
+    "id": "toc_576",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-15: Period of Office of Directors, And Filling of Vacancies",
+    "subtitle": "",
+    "page": 258
+  },
+  {
+    "id": "toc_577",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-15A: Qualification of Public Subscriber Directors of Insurance Companies",
+    "subtitle": "",
+    "page": 259
+  },
+  {
+    "id": "toc_578",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-15B: Voters etc",
+    "subtitle": "",
+    "page": 259
+  },
+  {
+    "id": "toc_579",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-16: Prospectuses and Tables",
+    "subtitle": "",
+    "page": 259
+  },
+  {
+    "id": "toc_580",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-17: Proposal Forms",
+    "subtitle": "",
+    "page": 259
+  },
+  {
+    "id": "toc_581",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-18A: Renewable Licence of Life Insurance Agent",
+    "subtitle": "",
+    "page": 260
+  },
+  {
+    "id": "toc_582",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-18B: Examination",
+    "subtitle": "",
+    "page": 260
+  },
+  {
+    "id": "toc_583",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-18C: Licence of General Insurance Agent",
+    "subtitle": "",
+    "page": 260
+  },
+  {
+    "id": "toc_584",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-18D: Fees for Licence",
+    "subtitle": "",
+    "page": 260
+  },
+  {
+    "id": "toc_585",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-19: Renewal of Licence",
+    "subtitle": "",
+    "page": 261
+  },
+  {
+    "id": "toc_586",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-19A: Grant of Renewal of Liccence",
+    "subtitle": "",
+    "page": 261
+  },
+  {
+    "id": "toc_587",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-20: Temporary Certificate of Employer of Agents of Life Insurance",
+    "subtitle": "",
+    "page": 261
+  },
+  {
+    "id": "toc_588",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-21: Renewable Certificate of Employer of Agents of Life Insurance",
+    "subtitle": "",
+    "page": 262
+  },
+  {
+    "id": "toc_589",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-21A: Certificate for Employer of Agents of General Insurance",
+    "subtitle": "",
+    "page": 262
+  },
+  {
+    "id": "toc_590",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-21B: Fees for Certificates",
+    "subtitle": "",
+    "page": 262
+  },
+  {
+    "id": "toc_591",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-21C: Renewal of Certif-icates",
+    "subtitle": "",
+    "page": 262
+  },
+  {
+    "id": "toc_592",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-22: Grant of Certificates",
+    "subtitle": "",
+    "page": 263
+  },
+  {
+    "id": "toc_593",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-22A: Grant of Renewal of Certificate",
+    "subtitle": "",
+    "page": 263
+  },
+  {
+    "id": "toc_594",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-23: Requirements for Renewal of the Certificates of Employer of Agents",
+    "subtitle": "",
+    "page": 263
+  },
+  {
+    "id": "toc_595",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-24: Classes of Insurance Surveyors",
+    "subtitle": "",
+    "page": 264
+  },
+  {
+    "id": "toc_596",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-25: Requirements For Grant of Certificate of Insurance Surveyor",
+    "subtitle": "",
+    "page": 264
+  },
+  {
+    "id": "toc_597",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-26: Issue of Certificate to Insurance Surveyors",
+    "subtitle": "",
+    "page": 265
+  },
+  {
+    "id": "toc_598",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-26A: Responsibility of Insurer and Surveyor",
+    "subtitle": "",
+    "page": 266
+  },
+  {
+    "id": "toc_599",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-27: Renewal of Certificate of an Insurance Surveyor",
+    "subtitle": "",
+    "page": 266
+  },
+  {
+    "id": "toc_600",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-28: Person and Losses to Which Section 44A (1) Shall Not Apply",
+    "subtitle": "",
+    "page": 267
+  },
+  {
+    "id": "toc_601",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-29: Cancellation of Licences or Certificates",
+    "subtitle": "",
+    "page": 268
+  },
+  {
+    "id": "toc_602",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-30: Issue of Duplicate Licences and Certif-icates",
+    "subtitle": "",
+    "page": 268
+  },
+  {
+    "id": "toc_603",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-32: Prohibition of Payment of Additional Commission Without Proper Proof",
+    "subtitle": "",
+    "page": 268
+  },
+  {
+    "id": "toc_604",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-33: Bonafide Life Insurance Agents",
+    "subtitle": "",
+    "page": 269
+  },
+  {
+    "id": "toc_605",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-34: Fess Payable for Registration, etc",
+    "subtitle": "",
+    "page": 269
+  },
+  {
+    "id": "toc_606",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-36: Fees Payable for Surveyor Certificate",
+    "subtitle": "",
+    "page": 270
+  },
+  {
+    "id": "toc_607",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-37: Manner of Collection of Fees",
+    "subtitle": "",
+    "page": 270
+  },
+  {
+    "id": "toc_608",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-38: Refund of Fees Paid in Excess",
+    "subtitle": "",
+    "page": 270
+  },
+  {
+    "id": "toc_609",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-39: Limitation of Expenses of Management in Life insurance Business",
+    "subtitle": "",
+    "page": 271
+  },
+  {
+    "id": "toc_610",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-40: Limitation of Expenses of Management in General Insurance Business",
+    "subtitle": "",
+    "page": 272
+  },
+  {
+    "id": "toc_611",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-41: Head Office Expenses",
+    "subtitle": "",
+    "page": 273
+  },
+  {
+    "id": "toc_612",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-42: Scope of Investigation of Special Audit",
+    "subtitle": "",
+    "page": 273
+  },
+  {
+    "id": "toc_613",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-43: Fees of Auditors for Special Audit",
+    "subtitle": "",
+    "page": 274
+  },
+  {
+    "id": "toc_614",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-44: Collection where premium can be ascertained in advance",
+    "subtitle": "",
+    "page": 274
+  },
+  {
+    "id": "toc_615",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-45: Collection Where Premium Cannot be Determined Without Reference to Principal Office",
+    "subtitle": "",
+    "page": 274
+  },
+  {
+    "id": "toc_616",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-46: Collection in the Case of Declaration Policies",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "toc_617",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-47: Collection in the Case of Adjustable Premiums",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "toc_618",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-48: Collection in the Case of Schedule and Consequential Loss Policies",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "toc_619",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-49: Collection in the Case of Certain Marine Policies",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "toc_620",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-50: Collection in the Case of policies for a Period of More Than one Year",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "toc_621",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-51: Adjustment of Premiums and Miscellaneous Provisions",
+    "subtitle": "",
+    "page": 276
+  },
+  {
+    "id": "toc_622",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-52: Exemption From Rules 44 to 51",
+    "subtitle": "",
+    "page": 276
+  },
+  {
+    "id": "toc_623",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-53: Transaction of bond Investment Business",
+    "subtitle": "",
+    "page": 276
+  },
+  {
+    "id": "toc_624",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-54: Rules of Provident Societies",
+    "subtitle": "",
+    "page": 277
+  },
+  {
+    "id": "toc_625",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_559",
+    "title": "Rule.-55: Every provident society shall maintain at its principal office",
+    "subtitle": "",
+    "page": 277
+  },
+  {
+    "id": "toc_626",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩. বীমা বিধিমালা, ১৯৫৮ - FORM",
+    "subtitle": "",
+    "page": 282
+  },
+  {
+    "id": "toc_627",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৪. বীমা ব্যবসা নিবন্ধন ফি বিধিমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ৩০-১২-২০১২",
+    "page": 320
+  },
+  {
+    "id": "toc_628",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৫. বীমাকারীর শাখা ও কার্যালয় স্থাপনের জন্য লাইসেন্স ফি বিধিমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ৩০-১২-২০১২",
+    "page": 323
+  },
+  {
+    "id": "toc_629",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৬. বিদেশী উদ্যোক্তা কর্তৃক শেয়ার ক্রয় বা ধারণ (শর্তাদি নির্ধারণ) বিধিমালা ২০১৩",
+    "subtitle": "প্রকাশের তারিখঃ ২৬-০২-২০১৩",
+    "page": 325
+  },
+  {
+    "id": "toc_630",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৭. দলিলাদি পরিদর্শন ও অনুলিপি সরবরাহ ফি বিধিমালা ২০১৪",
+    "subtitle": "প্রকাশের তারিখঃ ০১-০১-২০১৫",
+    "page": 328
+  },
+  {
+    "id": "toc_631",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৮. বীমাকারীর মূলধন ও শেয়ার ধারণ বিধিমালা ২০১৬",
+    "subtitle": "প্রকাশের তারিখঃ ২৫-০৯-২০১৬",
+    "page": 331
+  },
+  {
+    "id": "toc_632",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৯. বীমা ব্যবসা নিবন্ধন ফি বিধিমালা এর প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ১১-০৬-২০১৮",
+    "page": 335
+  },
+  {
+    "id": "toc_633",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১০. স্বল্প অংকের বীমাদাবির (পরিমাণ নির্ধারণ) বিধিমালা, ২০১৮",
+    "subtitle": "প্রকাশের তারিখঃ ৩০-০৫-২০১৮",
+    "page": 337
+  },
+  {
+    "id": "toc_634",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১১. নন-লাইফ বীমা জরিপকারী (লাইসেন্সিং) বিধিমালা, ২০১৮",
+    "subtitle": "প্রকাশের তারিখঃ ২৮-১০-২০১৮",
+    "page": 340
+  },
+  {
+    "id": "toc_635",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১২. নন-লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সর্বোচ্চ সীমা নির্ধারণী বিধিমালা, ২০১৮",
+    "subtitle": "প্রকাশের তারিখঃ ০৩-০২-২০১৯",
+    "page": 352
+  },
+  {
+    "id": "toc_636",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৩. লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সর্বোচ্চ সীমা নির্ধারণী বিধিমালা, ২০২০",
+    "subtitle": "প্রকাশের তারিখঃ ০৯-০১-২০২০",
+    "page": 355
+  },
+  {
+    "id": "toc_637",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_636",
+    "title": "১. শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 356
+  },
+  {
+    "id": "toc_638",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_636",
+    "title": "২. সংজ্ঞা",
+    "subtitle": "",
+    "page": 356
+  },
+  {
+    "id": "toc_639",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_636",
+    "title": "৩. লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সর্বোচ্চ সীমা",
+    "subtitle": "",
+    "page": 356
+  },
+  {
+    "id": "toc_640",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৪. রেয়াত প্রদানে বিধিনিষেধ লঙ্ঘনের জন্য জরিমানা নির্ধারণ বিধিমালা, ২০২৩",
+    "subtitle": "প্রকাশের তারিখঃ ১৮-৭-২০২৩",
+    "page": 359
+  },
+  {
+    "id": "toc_641",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৫. স্বল্প অংকের বীমাদাবির (পরিমাণ নির্ধারণ) বিধিমালা, ২০১৮ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ২৫-৯-২০২৩",
+    "page": 362
+  },
+  {
+    "id": "toc_642",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৬. বীমাকারীর পরিচালক নির্বাচন বিধিমালা ২০২৪",
+    "subtitle": "প্রকাশের তারিখঃ ২৯-৬-২০২৪",
+    "page": 364
+  },
+  {
+    "id": "toc_643",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "১। শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_644",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_645",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৩। উদ্যোক্তা পরিচালক নির্বাচন",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_646",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৪। জনগণের অংশেয় শেয়ার গ্রহীতা পরিচালক নির্বাচন",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_647",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৫। কর্তৃপক্ষের পূর্বানুমোদন গ্রহণ",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_648",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৬। নিরপেক্ষ পরিচালক মনোনয়ন",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_649",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৭। তফসিল ঘোষণা, ইত্যাদি",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_650",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৮। নির্বাচন পরিচালনা কমিটি",
+    "subtitle": "",
+    "page": 366
+  },
+  {
+    "id": "toc_651",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "৯। বাছাই কমিটি",
+    "subtitle": "",
+    "page": 367
+  },
+  {
+    "id": "toc_652",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "১০। আপিল কমিটি",
+    "subtitle": "",
+    "page": 367
+  },
+  {
+    "id": "toc_653",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "১১। ভোটার",
+    "subtitle": "",
+    "page": 367
+  },
+  {
+    "id": "toc_654",
+    "part": "বিধিমালা",
+    "level": 2,
+    "parentId": "toc_642",
+    "title": "১২। নির্বাচন পদ্ধতি",
+    "subtitle": "",
+    "page": 367
+  },
+  {
+    "id": "toc_655",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৭. লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সর্বোচ্চ সীমা নির্ধারণী বিধিমালা, ২০২০ এর প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ১৩-০১-২০২৬",
+    "page": 369
+  },
+  {
+    "id": "toc_656",
+    "part": "বিধিমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৮. বীমা ব্যবসা নিবন্ধন ফি বিধিমালা ২০১২ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ০৪-০২-২০২৬",
+    "page": 370
+  },
+  {
+    "id": "toc_657",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (তহবিল ব্যবস্থাপনা) প্রবিধানমালা ২০১১",
+    "subtitle": "প্রকাশের তারিখঃ ২০-১০-২০১১ • ধারা ১–৩১",
+    "page": 371
+  },
+  {
+    "id": "toc_658",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 372
+  },
+  {
+    "id": "toc_659",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 372
+  },
+  {
+    "id": "toc_660",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৩। ক্ষমতার প্রয়োগ",
+    "subtitle": "",
+    "page": 372
+  },
+  {
+    "id": "toc_661",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৪। হিসাবের প্রকৃতি ও পরিপালন",
+    "subtitle": "",
+    "page": 373
+  },
+  {
+    "id": "toc_662",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৫। ডেড স্টক (Dead Stock) হিসাব অবসায়ন",
+    "subtitle": "",
+    "page": 373
+  },
+  {
+    "id": "toc_663",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৭। বেতনাদি",
+    "subtitle": "",
+    "page": 373
+  },
+  {
+    "id": "toc_664",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৮। অতিরিক্ত সময় কাজের ভাতা",
+    "subtitle": "",
+    "page": 373
+  },
+  {
+    "id": "toc_665",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৯। ভবিষ্যত তহবিল ও অবসরভাতার তহবিল",
+    "subtitle": "",
+    "page": 373
+  },
+  {
+    "id": "toc_666",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১০। গ্র্যাচুয়িটিস ও কমপেনসিয়েট (Gratuities and Compassionate) ভাতা",
+    "subtitle": "",
+    "page": 374
+  },
+  {
+    "id": "toc_667",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১১। অস্থায়ী কর্মচারী",
+    "subtitle": "",
+    "page": 374
+  },
+  {
+    "id": "toc_668",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১২। ভাড়া, খাজনা, করাদি ও দলগত বীমার প্রিমিয়াম",
+    "subtitle": "",
+    "page": 374
+  },
+  {
+    "id": "toc_669",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৩। কর্তৃপক্ষ কর্তৃক জারীকৃত নির্দেশনা মোতাবেক, বীমা",
+    "subtitle": "",
+    "page": 374
+  },
+  {
+    "id": "toc_670",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৪। বিদ্যুৎ খরচ",
+    "subtitle": "",
+    "page": 374
+  },
+  {
+    "id": "toc_671",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৫। কর্তৃপক্ষের নিরাপত্তা রক্ষী",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_672",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৬। সম্পত্তির অবচয়ন (Depreciation)",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_673",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৭। আইন প্রয়োগ",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_674",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৮। ডাকমাসুল ও তার",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_675",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "১৯। মনোহারি",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_676",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২০। নিরীক্ষকদের ফিস",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_677",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২১। পুস্তক ও সংবাদপত্র",
+    "subtitle": "",
+    "page": 375
+  },
+  {
+    "id": "toc_678",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২২। বিজ্ঞাপন",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_679",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৩। ভ্রমণ খরচ ও অবস্থান ভাতা",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_680",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৪। টেলিফোন",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_681",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৫। চিকিৎসা খরচ",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_682",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৬। ছুটি, ভ্রমণ ইত্যাদি",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_683",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৭। পোষাক",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_684",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৮। প্রশিক্ষণ বা পড়াশুনা",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_685",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "২৯। বিবিধ খরচ",
+    "subtitle": "",
+    "page": 376
+  },
+  {
+    "id": "toc_686",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৩০। তহবিল বিনিয়োগ",
+    "subtitle": "",
+    "page": 377
+  },
+  {
+    "id": "toc_687",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_657",
+    "title": "৩১। সরকারের কোষাগারে জমা",
+    "subtitle": "",
+    "page": 377
+  },
+  {
+    "id": "toc_688",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (উপদেষ্টা পরিষদ) প্রবিধানমালা ২০১১",
+    "subtitle": "প্রকাশের তারিখঃ ২০-১০-২০১১",
+    "page": 378
+  },
+  {
+    "id": "toc_689",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "১। সংক্ষিপ্ত শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 378
+  },
+  {
+    "id": "toc_690",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 378
+  },
+  {
+    "id": "toc_691",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "৩। উপদেষ্টা পরিষদ গঠন",
+    "subtitle": "",
+    "page": 378
+  },
+  {
+    "id": "toc_692",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "৪। উপদেষ্টা পরিষদের সভার কার্যক্রম",
+    "subtitle": "",
+    "page": 379
+  },
+  {
+    "id": "toc_693",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "৬। সভার কার্যবিবরণী",
+    "subtitle": "",
+    "page": 380
+  },
+  {
+    "id": "toc_694",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_688",
+    "title": "৭। বিবিধ শর্তাবলী",
+    "subtitle": "",
+    "page": 380
+  },
+  {
+    "id": "toc_695",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (সেন্ট্রাল রেটিং কমিটি) প্রবিধানমালা ২০১২",
+    "subtitle": "",
+    "page": 381
+  },
+  {
+    "id": "toc_696",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_695",
+    "title": "১। শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 381
+  },
+  {
+    "id": "toc_697",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_695",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 381
+  },
+  {
+    "id": "toc_698",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_695",
+    "title": "৩। সেন্ট্রাল রেটিং কমিটি গঠন",
+    "subtitle": "",
+    "page": 381
+  },
+  {
+    "id": "toc_699",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_695",
+    "title": "৪। সেন্ট্রাল রেটিং কমিটির ক্ষমতা ও কার্যাবলী",
+    "subtitle": "",
+    "page": 382
+  },
+  {
+    "id": "toc_700",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৪. বীমাকারীর শাখা ও কার্যালয় স্থাপন (লাইসেন্স প্রাপ্তির আবেদন) প্রবিধানমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ০২-০১-২০১৩",
+    "page": 383
+  },
+  {
+    "id": "toc_701",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৫. গ্রামীণ বা সামাজিক খাতে বীমাকারীর দায়বদ্ধতা প্রবিধানমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ০২-০১-২০১৩",
+    "page": 387
+  },
+  {
+    "id": "toc_702",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৬. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (বিরোধ নিষ্পত্তি কমিটি) প্রবিধানমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ০২-০১-২০১৩",
+    "page": 389
+  },
+  {
+    "id": "toc_703",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৭. মুখ্য নির্বাহী কর্মকর্তা নিয়োগ ও অপসারণ প্রবিধানমালা ২০১২",
+    "subtitle": "প্রকাশের তারিখঃ ০৩-০১-২০১৩",
+    "page": 393
+  },
+  {
+    "id": "toc_704",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৮. বীমাকারীর নিবন্ধন প্রবিধানমালা ২০১৩",
+    "subtitle": "প্রকাশের তারিখঃ ১০-০২-২০১৩",
+    "page": 398
+  },
+  {
+    "id": "toc_705",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৯. রিভিউ এর (সময়, ফরম ও ফি) প্রবিধানমালা, ২০১৫",
+    "subtitle": "প্রকাশের তারিখঃ ২৫-০৮-২০১৫",
+    "page": 420
+  },
+  {
+    "id": "toc_706",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১০. লাইফ ইন্স্যুরেন্স পুনঃবীমা (শর্তাদি নির্ধারণ) প্রবিধানমালা ২০১৫",
+    "subtitle": "প্রকাশের তারিখঃ ১৬-০৩-২০১৬",
+    "page": 423
+  },
+  {
+    "id": "toc_707",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১১. লাইফ ইন্স্যুরেন্স গ্রাহক নিরাপত্তা তহবিল প্রবিধানমালা ২০১৬",
+    "subtitle": "প্রকাশের তারিখঃ ০২-০৪-২০১৭",
+    "page": 425
+  },
+  {
+    "id": "toc_708",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "১। শিরোনাম ও প্রবর্তন",
+    "subtitle": "",
+    "page": 426
+  },
+  {
+    "id": "toc_709",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "২। সংজ্ঞা",
+    "subtitle": "",
+    "page": 426
+  },
+  {
+    "id": "toc_710",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৩। তহবিল গঠন ও পরিচালনা",
+    "subtitle": "",
+    "page": 426
+  },
+  {
+    "id": "toc_711",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৪। লাইফ বীমাকারীর নিকট হইতে আদায়যোগ্য লেভি",
+    "subtitle": "",
+    "page": 426
+  },
+  {
+    "id": "toc_712",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৫। লেভি আদায়ে বিরতি",
+    "subtitle": "",
+    "page": 427
+  },
+  {
+    "id": "toc_713",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৬। তহবিল ব্যবহার",
+    "subtitle": "",
+    "page": 427
+  },
+  {
+    "id": "toc_714",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৭। তহবিল ব্যবহারে বিধি-নিষেধ",
+    "subtitle": "",
+    "page": 427
+  },
+  {
+    "id": "toc_715",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৮। তহবিল হইতে অর্থ প্রাপ্তির আবেদন",
+    "subtitle": "",
+    "page": 427
+  },
+  {
+    "id": "toc_716",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "৯। পরিশোধযোগ্য দাবির পরিমাণ নির্ধারণ",
+    "subtitle": "",
+    "page": 428
+  },
+  {
+    "id": "toc_717",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "১০। দাবী পরিশোধ",
+    "subtitle": "",
+    "page": 428
+  },
+  {
+    "id": "toc_718",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "১১। কমিটি গঠন",
+    "subtitle": "",
+    "page": 428
+  },
+  {
+    "id": "toc_719",
+    "part": "প্রবিধানমালা",
+    "level": 2,
+    "parentId": "toc_707",
+    "title": "১২। হিসাব ও নিরীক্ষা",
+    "subtitle": "",
+    "page": 429
+  },
+  {
+    "id": "toc_720",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১২. বীমাকারীর রেজিস্টার (পলিসি ও দাবী) সংরক্ষণ প্রবিধানমালা, ২০১৭",
+    "subtitle": "প্রকাশের তারিখঃ ১৬-০৪-২০১৮",
+    "page": 431
+  },
+  {
+    "id": "toc_721",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৩. নন-লাইফ ইন্স্যুরেন্স ব্যবসায় ব্যবস্থাপনা ব্যয়ের সর্বোচ্চ সীমা প্রবিধানমালা ২০১৬ রহিতকরণ প্রজ্ঞাপন ২০১৮",
+    "subtitle": "প্রকাশের তারিখঃ ০৮-১১-২০১৮",
+    "page": 434
+  },
+  {
+    "id": "toc_722",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৪. নন-লাইফ বীমাকারীর সম্পদ বিনিয়োগ ও সংরক্ষণ প্রবিধানমালা, ২০১৯",
+    "subtitle": "প্রকাশের তারিখঃ ১৪-১১-২০১৯",
+    "page": 435
+  },
+  {
+    "id": "toc_723",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৫. লাইফ বীমাকারীর সম্পদ বিনিয়োগ প্রবিধানমালা, ২০১৯",
+    "subtitle": "প্রকাশের তারিখঃ ১৯-১১-২০১৯",
+    "page": 444
+  },
+  {
+    "id": "toc_724",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৬. লাইফ ইন্স্যুরেন্সের গ্রাহক নিরাপত্তা তহবিল প্রবিধানমালা, ২০১৬ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ০৪-০৮-২০২০",
+    "page": 455
+  },
+  {
+    "id": "toc_725",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৭. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ কর্মচারী চাকরি প্রবিধানমালা, ২০২১",
+    "subtitle": "প্রকাশের তারিখঃ ১২-০৪-২০২১",
+    "page": 457
+  },
+  {
+    "id": "toc_726",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৮. বীমা এজেন্ট (নিয়োগ, নিবন্ধন ও লাইসেন্স) প্রবিধানমালা, ২০২১",
+    "subtitle": "প্রকাশের তারিখঃ ১৪-১১-২০২১",
+    "page": 487
+  },
+  {
+    "id": "toc_727",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "১৯. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (বিরোধ নিষ্পত্তি কমিটি) প্রবিধানমালা ২০১২ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ০৯-০১-২০২২",
+    "page": 507
+  },
+  {
+    "id": "toc_728",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২০. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (পরিদর্শন ও তথ্য সংগ্রহ) প্রবিধানমালা, ২০২৩",
+    "subtitle": "প্রকাশের তারিখঃ ১৭-০৪-২০২৩",
+    "page": 508
+  },
+  {
+    "id": "toc_729",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২১. রিভিউ এর (সময়, ফরম ও ফি) প্রবিধানমালা, ২০১৫ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ১৪-০৬-২০২৩",
+    "page": 512
+  },
+  {
+    "id": "toc_730",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২২. বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ (পরামর্শক বা উপদেষ্টা নিয়োগ) প্রবিধানমালা, ২০২৩",
+    "subtitle": "প্রকাশের তারিখঃ ১৫-০৬-২০২৩",
+    "page": 513
+  },
+  {
+    "id": "toc_731",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৩. একচ্যুয়ারির যোগ্যতা ও দায়িত্ব প্রবিধানমালা, ২০২৩",
+    "subtitle": "প্রকাশের তারিখঃ ৩০-১১-২০২৩",
+    "page": 516
+  },
+  {
+    "id": "toc_732",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৪. বীমাকারীর গোষ্ঠী লাইফ ইন্স্যুরেন্স পলিসির অধীন নিশ্চিতকৃত অর্থ গ্রহণের জন্য মনোনয়ন প্রবিধানমালা, ২০২৩",
+    "subtitle": "প্রকাশের তারিখঃ ১৭-১২-২০২৩",
+    "page": 518
+  },
+  {
+    "id": "toc_733",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৫. বীমা কোম্পানি (মুখ্য নির্বাহী কর্মকর্তা নিয়োগ ও অপসারণ) প্রবিধানমালা এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ২৪-১২-২০২৩",
+    "page": 521
+  },
+  {
+    "id": "toc_734",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৬. পরিসংখ্যান প্রবিধানমালা, ২০২৪ (মুদ্রণে ২৭.)",
+    "subtitle": "প্রকাশের তারিখঃ ১৭-০৮-২০২৪",
+    "page": 524
+  },
+  {
+    "id": "toc_735",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৭. নন-লাইফ বীমাকারীর সলভেন্সি মার্জিন প্রবিধানমালা, ২০২৪",
+    "subtitle": "প্রকাশের তারিখঃ ১৫-১০-২০২৪",
+    "page": 528
+  },
+  {
+    "id": "toc_736",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৮. লাইফ বীমাকারীর সলভেন্সি মার্জিন প্রবিধানমালা, ২০২৪ (মুদ্রণে ২৭.)",
+    "subtitle": "প্রকাশের তারিখঃ ২৩-১০-২০২৪",
+    "page": 541
+  },
+  {
+    "id": "toc_737",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "২৯. বীমা এজেন্ট (নিয়োগ, নিবন্ধন ও লাইসেন্স) প্রবিধানমালা, ২০২১ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ২২-০৭-২০২৫",
+    "page": 550
+  },
+  {
+    "id": "toc_738",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩০. বীমাকারীর রাজস্ব হিসাব, লাভ-ক্ষতির হিসাব ও স্থিতিপত্র প্রবিধানমালা, ২০২৫",
+    "subtitle": "প্রকাশের তারিখঃ ২৮-০৮-২০২৫",
+    "page": 551
+  },
+  {
+    "id": "toc_739",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩১. বীমা কোম্পানি (মুখ্য নির্বাহী কর্মকর্তা নিয়োগ ও অপসারণ) প্রবিধানমালা, ২০১২ এর সংশোধন প্রজ্ঞাপন",
+    "subtitle": "প্রকাশের তারিখঃ ২৮-১২-২০২৫",
+    "page": 553
+  },
+  {
+    "id": "toc_740",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩২. বীমা জরিপকারী এবং ক্ষতি নির্ধারকের কর্তব্য, দায়িত্ব ও আচরণবিধি প্রবিধানমালা, ২০২৫",
+    "subtitle": "প্রকাশের তারিখঃ ০১-০১-২০২৬",
+    "page": 557
+  },
+  {
+    "id": "toc_741",
+    "part": "প্রবিধানমালা",
+    "level": 0,
+    "parentId": null,
+    "title": "৩৩. বীমাকারীর উপদেষ্টা নিয়োগ (যোগ্যতা ও অভিজ্ঞতা) প্রবিধানমালা, ২০২৬",
+    "subtitle": "প্রকাশের তারিখঃ ২৫-০১-২০২৬",
+    "page": 560
+  },
+  {
+    "id": "toc_742",
+    "part": "নির্ঘণ্ট",
+    "level": 0,
+    "parentId": null,
+    "title": "নির্ঘণ্ট (Indexing)",
+    "subtitle": "পৃষ্ঠা ৫৬৪ থেকে ৫৭২",
+    "page": 564
+  }
+]

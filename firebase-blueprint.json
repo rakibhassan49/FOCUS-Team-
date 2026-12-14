@@ -1,0 +1,479 @@
+{
+  "entities": {
+    "AdminMarker": {
+      "title": "AdminMarker",
+      "description": "Marks an authorized administrator UID.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "createdAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "FOCUS agent/manager profile, hierarchy, activation status, and targets.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "designation": { "type": "string", "enum": ["FA", "UM", "BM", "AM"] },
+        "branch": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "memberIdNumber": { "type": "string" },
+        "about": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "leaderCode": { "type": "string" },
+        "joinedLeaderCode": { "type": "string" },
+        "uplineUid": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "directLeaders": { "type": "array" },
+        "isActive": { "type": "boolean" },
+        "joiningDateBdt": { "type": "string" },
+        "customTargets": { "type": "object" },
+        "activeChallenge": { "type": "object" },
+        "challengeStats": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "name", "designation", "email", "leaderCode", "isActive", "createdAt", "updatedAt"]
+    },
+    "LeaderCodeMapping": {
+      "title": "LeaderCodeMapping",
+      "description": "Lookup record mapping a unique leaderCode to an active upline leader.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string" },
+        "leaderUid": { "type": "string" },
+        "leaderName": { "type": "string" },
+        "leaderDesignation": { "type": "string" },
+        "leaderPhone": { "type": "string" },
+        "branch": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["code", "leaderUid", "leaderName", "leaderDesignation", "createdAt"]
+    },
+    "Prospect": {
+      "title": "Prospect",
+      "description": "Insurance prospect/lead/customer/team member with BDT follow-up schedule and CBS conversion metrics.",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "ownerName": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "namePrimary": { "type": "string" },
+        "nameSecondary": { "type": "string" },
+        "phones": { "type": "array" },
+        "normalizedPhones": { "type": "array" },
+        "occupation": { "type": "string" },
+        "status": { "type": "string", "enum": ["LEAD", "PLAN_SHOWN", "PROPOSAL_COMPLETE", "CUSTOMER", "TEAM_MEMBER"] },
+        "age": { "type": "integer" },
+        "followUpDateBdt": { "type": "string" },
+        "reminderIntervalDays": { "type": "integer" },
+        "address": { "type": "string" },
+        "visitType": { "type": "string" },
+        "visitTypeOther": { "type": "string" },
+        "visitArea": { "type": "string" },
+        "meetingPlace": { "type": "string" },
+        "lastComment": { "type": "string" },
+        "lastCallAtBdt": { "type": "string" },
+        "lastCallDateBdt": { "type": "string" },
+        "lastCallEpochMs": { "type": "integer" },
+        "lastCommentDateBdt": { "type": "string" },
+        "planShownCount": { "type": "integer" },
+        "proposalCompletedCount": { "type": "integer" },
+        "policyNumber": { "type": "string" },
+        "policyHolderName": { "type": "string" },
+        "policyName": { "type": "string" },
+        "policyPremium": { "type": "number" },
+        "premiumMode": { "type": "string" },
+        "policyTermYears": { "type": "integer" },
+        "policyHolderDobBdt": { "type": "string" },
+        "nomineeName": { "type": "string" },
+        "nomineeRelation": { "type": "string" },
+        "nomineeDobBdt": { "type": "string" },
+        "commissionEarned": { "type": "number" },
+        "convertedDateBdt": { "type": "string" },
+        "createdDateBdt": { "type": "string" },
+        "createdMonthKey": { "type": "string" },
+        "lastUpdatedByUid": { "type": "string" },
+        "lastUpdatedByName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "ownerName", "namePrimary", "phones", "normalizedPhones", "status", "createdDateBdt", "createdAt", "updatedAt"]
+    },
+    "ProspectHistoryEvent": {
+      "title": "ProspectHistoryEvent",
+      "description": "Immutable audit event on a prospect including actor attribution.",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "actorUid": { "type": "string" },
+        "actorName": { "type": "string" },
+        "actorRole": { "type": "string" },
+        "eventType": { "type": "string" },
+        "description": { "type": "string" },
+        "createdAtBdt": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "actorUid", "actorName", "eventType", "description", "createdAtBdt", "createdAt"]
+    },
+    "PhoneRegistryEntry": {
+      "title": "PhoneRegistryEntry",
+      "description": "Global normalized Bangladeshi mobile number registry for cross-user duplicate detection.",
+      "type": "object",
+      "properties": {
+        "normalizedPhone": { "type": "string" },
+        "ownerUid": { "type": "string" },
+        "ownerName": { "type": "string" },
+        "prospectId": { "type": "string" },
+        "createdDateBdt": { "type": "string" },
+        "status": { "type": "string", "enum": ["LEAD", "CUSTOMER", "TEAM_MEMBER"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["normalizedPhone", "ownerUid", "ownerName", "prospectId", "createdDateBdt", "status", "updatedAt"]
+    },
+    "AttendanceRecord": {
+      "title": "AttendanceRecord",
+      "description": "Daily BDT check-in/check-out accumulated work sessions.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "dateBdt": { "type": "string" },
+        "monthKey": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "sessions": { "type": "array" },
+        "isCheckedIn": { "type": "boolean" },
+        "activeCheckInMs": { "type": "integer" },
+        "totalMinutes": { "type": "integer" },
+        "firstCheckInTimeBdt": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "dateBdt", "isCheckedIn", "totalMinutes", "updatedAt"]
+    },
+    "ActivityLog": {
+      "title": "ActivityLog",
+      "description": "Daily call and activity log for team & personal dashboard metrics.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string" },
+        "prospectOwnerUid": { "type": "string" },
+        "prospectId": { "type": "string" },
+        "ancestorUids": { "type": "array" },
+        "type": { "type": "string", "enum": ["CALL", "INVITE", "TRAINING", "BOOK_READING"] },
+        "dateBdt": { "type": "string" },
+        "minutes": { "type": "integer" },
+        "note": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "type", "dateBdt", "createdAt"]
+    },
+    "NotificationItem": {
+      "title": "NotificationItem",
+      "description": "In-app notification for messages, attendance nudges, and target updates.",
+      "type": "object",
+      "properties": {
+        "recipientUid": { "type": "string" },
+        "senderUid": { "type": "string" },
+        "senderName": { "type": "string" },
+        "type": { "type": "string" },
+        "title": { "type": "string" },
+        "body": { "type": "string" },
+        "targetRoute": { "type": "string" },
+        "targetId": { "type": "string" },
+        "isRead": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["recipientUid", "senderUid", "type", "title", "body", "isRead", "createdAt"]
+    },
+    "ChatThread": {
+      "title": "ChatThread",
+      "description": "Direct real-time chat thread between two team members.",
+      "type": "object",
+      "properties": {
+        "participantUids": { "type": "array" },
+        "lastMessage": { "type": "string" },
+        "lastSenderUid": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["participantUids", "lastMessage", "lastSenderUid", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Real-time chat message with SENT, DELIVERED, READ status ticks.",
+      "type": "object",
+      "properties": {
+        "senderUid": { "type": "string" },
+        "recipientUid": { "type": "string" },
+        "participantUids": { "type": "array" },
+        "text": { "type": "string" },
+        "status": { "type": "string", "enum": ["SENT", "DELIVERED", "READ"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["senderUid", "recipientUid", "participantUids", "text", "status", "createdAt"]
+    },
+    "InventoryStock": {
+      "title": "InventoryStock",
+      "description": "Stock item with optional serial number list, price, and custom fields.",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "name": { "type": "string" },
+        "serialNumbers": { "type": "array" },
+        "remainingSerials": { "type": "array" },
+        "totalQuantity": { "type": "integer" },
+        "remainingQuantity": { "type": "integer" },
+        "unitPrice": { "type": "number" },
+        "extraFieldLabel": { "type": "string" },
+        "extraFieldValue": { "type": "string" },
+        "extraFields": { "type": "array" },
+        "createdAtBdt": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "name", "totalQuantity", "remainingQuantity", "unitPrice", "createdAtBdt", "createdAt", "updatedAt"]
+    },
+    "InventoryDistribution": {
+      "title": "InventoryDistribution",
+      "description": "Distributed inventory file record with remaining balance tracking.",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "stockId": { "type": "string" },
+        "itemName": { "type": "string" },
+        "recipientUid": { "type": "string" },
+        "recipientName": { "type": "string" },
+        "serialNumbers": { "type": "array" },
+        "quantity": { "type": "integer" },
+        "unitPrice": { "type": "number" },
+        "totalAmount": { "type": "number" },
+        "paidAmount": { "type": "number" },
+        "remainingAmount": { "type": "number" },
+        "extraFieldLabel": { "type": "string" },
+        "extraFieldValue": { "type": "string" },
+        "extraFields": { "type": "array" },
+        "distributedAtBdt": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "stockId", "itemName", "recipientUid", "recipientName", "quantity", "totalAmount", "paidAmount", "remainingAmount", "distributedAtBdt", "createdAt", "updatedAt"]
+    },
+    "InventoryPayment": {
+      "title": "InventoryPayment",
+      "description": "Payment transaction allocated across recipient files by lowest remaining balance first.",
+      "type": "object",
+      "properties": {
+        "ownerUid": { "type": "string" },
+        "recipientUid": { "type": "string" },
+        "recipientName": { "type": "string" },
+        "amountPaid": { "type": "number" },
+        "allocations": { "type": "array" },
+        "paidAtBdt": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerUid", "recipientUid", "recipientName", "amountPaid", "paidAtBdt", "createdAt"]
+    },
+    "SchoolTip": {
+      "title": "SchoolTip",
+      "description": "Sales & field coaching tip managed by Admin with optional BDT scheduled publish date.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "details": { "type": "string" },
+        "createdByUid": { "type": "string" },
+        "publishDateBdt": { "type": "string" },
+        "isPublished": { "type": "boolean" },
+        "publishedAtMs": { "type": "integer" },
+        "publishedAtBdt": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "details", "createdByUid", "createdAt"]
+    },
+    "SchoolTipReadReceipt": {
+      "title": "SchoolTipReadReceipt",
+      "description": "Notification-triggered view receipt recorded when a user taps a coaching tip notification.",
+      "type": "object",
+      "properties": {
+        "tipId": { "type": "string" },
+        "uid": { "type": "string" },
+        "userName": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "seenAtBdt": { "type": "string" },
+        "seenAtMs": { "type": "integer" }
+      },
+      "required": ["tipId", "uid", "userName", "seenAtBdt", "seenAtMs"]
+    },
+    "SchoolBook": {
+      "title": "SchoolBook",
+      "description": "Educational book with chapters managed by Admin.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "author": { "type": "string" },
+        "coverUrl": { "type": "string" },
+        "description": { "type": "string" },
+        "chapters": { "type": "array" },
+        "createdByUid": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "author", "description", "chapters", "createdByUid", "createdAt", "updatedAt"]
+    },
+    "AppSettings": {
+      "title": "AppSettings",
+      "description": "Global application settings including configurable business cycle dates, OTA updates, and mandatory update flags.",
+      "type": "object",
+      "properties": {
+        "cycleEndDay": { "type": "integer" },
+        "currentCycleStartDateBdt": { "type": "string" },
+        "currentCycleEndDateBdt": { "type": "string" },
+        "cycleHistory": { "type": "array" },
+        "latestVersionCode": { "type": "integer" },
+        "latestVersionName": { "type": "string" },
+        "previousVersionCode": { "type": "integer" },
+        "previousVersionName": { "type": "string" },
+        "updateUrl": { "type": "string" },
+        "releaseNotes": { "type": "string" },
+        "liveNoticeBanner": { "type": "string" },
+        "mandatoryUpdate": { "type": "boolean" },
+        "updateAnnouncedAtMs": { "type": "integer" },
+        "updateReleaseNonce": { "type": "integer" },
+        "configSyncVersion": { "type": "integer" },
+        "updatedByUid": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["cycleEndDay", "updatedByUid", "updatedAt"]
+    },
+    "UserDirectoryEntry": {
+      "title": "UserDirectoryEntry",
+      "description": "Signed-in user directory metadata for team meeting invitations and Admin directory lookup.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "designation": { "type": "string", "enum": ["FA", "UM", "BM", "AM"] },
+        "branch": { "type": "string" },
+        "leaderCode": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "isActive": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "name", "designation", "leaderCode", "isActive", "updatedAt"]
+    },
+    "TeamMeeting": {
+      "title": "TeamMeeting",
+      "description": "Scheduled meeting or training session with audience targeting and participant join tracking.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "meetingType": { "type": "string", "enum": ["MEETING", "TRAINING"] },
+        "description": { "type": "string" },
+        "dateBdt": { "type": "string" },
+        "timeBdt": { "type": "string" },
+        "startTime24": { "type": "string" },
+        "placeOrLink": { "type": "string" },
+        "audienceType": { "type": "string", "enum": ["MY_TEAM", "TEAM_AND_LEADERS", "ALL_USERS", "SELECTED"] },
+        "organizerUid": { "type": "string" },
+        "organizerName": { "type": "string" },
+        "organizerDesignation": { "type": "string", "enum": ["FA", "UM", "BM", "AM"] },
+        "invitedUids": { "type": "array" },
+        "participantUids": { "type": "array" },
+        "joinedUids": { "type": "array" },
+        "joinedNames": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "meetingType", "dateBdt", "timeBdt", "audienceType", "organizerUid", "organizerName", "participantUids", "joinedUids", "joinedNames", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminMarker" },
+      "description": "Authorized admin markers."
+    },
+    "/users/{uid}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Agent and team leader profiles."
+    },
+    "/leader_codes/{code}": {
+      "schema": { "$ref": "#/entities/LeaderCodeMapping" },
+      "description": "Unique leader code lookup documents."
+    },
+    "/prospects/{prospectId}": {
+      "schema": { "$ref": "#/entities/Prospect" },
+      "description": "Prospects owned by agents and visible to upline chain."
+    },
+    "/prospects/{prospectId}/history/{eventId}": {
+      "schema": { "$ref": "#/entities/ProspectHistoryEvent" },
+      "description": "Append-only history audit trail for each prospect."
+    },
+    "/phone_registry/{normalizedPhone}": {
+      "schema": { "$ref": "#/entities/PhoneRegistryEntry" },
+      "description": "Normalized mobile number uniqueness registry."
+    },
+    "/attendance/{attendanceId}": {
+      "schema": { "$ref": "#/entities/AttendanceRecord" },
+      "description": "Daily BDT attendance check-in/check-out records."
+    },
+    "/activity_logs/{logId}": {
+      "schema": { "$ref": "#/entities/ActivityLog" },
+      "description": "Daily call, invite, training, and reading logs."
+    },
+    "/notifications/{notifId}": {
+      "schema": { "$ref": "#/entities/NotificationItem" },
+      "description": "User-scoped notifications."
+    },
+    "/chats/{threadId}": {
+      "schema": { "$ref": "#/entities/ChatThread" },
+      "description": "Direct messaging threads."
+    },
+    "/chats/{threadId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Messages inside a thread with read receipts."
+    },
+    "/inventory_stock/{stockId}": {
+      "schema": { "$ref": "#/entities/InventoryStock" },
+      "description": "User inventory stock items."
+    },
+    "/inventory_distributions/{distId}": {
+      "schema": { "$ref": "#/entities/InventoryDistribution" },
+      "description": "Inventory distribution records."
+    },
+    "/inventory_payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/InventoryPayment" },
+      "description": "Inventory payment allocation records."
+    },
+    "/school_tips/{tipId}": {
+      "schema": { "$ref": "#/entities/SchoolTip" },
+      "description": "Admin-managed coaching tips."
+    },
+    "/school_tips/{tipId}/reads/{uid}": {
+      "schema": { "$ref": "#/entities/SchoolTipReadReceipt" },
+      "description": "Per-user view receipts when opened from a tip notification."
+    },
+    "/school_books/{bookId}": {
+      "schema": { "$ref": "#/entities/SchoolBook" },
+      "description": "Admin-managed books with chapters."
+    },
+    "/app_config/{configId}": {
+      "schema": { "$ref": "#/entities/AppSettings" },
+      "description": "Global monthly cycle settings."
+    },
+    "/user_directory/{uid}": {
+      "schema": { "$ref": "#/entities/UserDirectoryEntry" },
+      "description": "Signed-in directory entries for meeting/training invites without exposing PII."
+    },
+    "/meetings/{meetingId}": {
+      "schema": { "$ref": "#/entities/TeamMeeting" },
+      "description": "Team meetings and training sessions with real-time participant attendance."
+    }
+  }
+}

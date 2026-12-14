@@ -1,0 +1,733 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Core Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidPhoneKey(phone) {
+      return phone is string && phone.size() == 11 && phone.matches('^01[0-9]{9}$');
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        ('email_verified' in request.auth.token &&
+         request.auth.token.email_verified == true &&
+         'email' in request.auth.token &&
+         request.auth.token.email == 'moshiurrahaman2013@gmail.com')
+      );
+    }
+
+    function isBoundedStringList(lst, maxLen) {
+      return lst is list && lst.size() <= maxLen && (lst.size() == 0 || lst[0] is string);
+    }
+
+    // --- Entity Validation Helpers ---
+    function isValidAdminMarker(data) {
+      return data.keys().hasAll(['uid', 'email', 'createdAt']) &&
+             data.keys().hasOnly(['uid', 'email', 'createdAt']) &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.email is string && data.email.size() > 0 && data.email.size() <= 200 &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidUserProfile(data) {
+      return data.keys().hasAll(['uid', 'name', 'designation', 'email', 'leaderCode', 'isActive', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly([
+               'uid', 'name', 'designation', 'branch', 'email', 'phone', 'memberIdNumber',
+               'about', 'photoUrl', 'leaderCode', 'joinedLeaderCode', 'uplineUid',
+               'ancestorUids', 'directLeaders', 'isActive', 'joiningDateBdt',
+               'customTargets', 'activeChallenge', 'challengeStats', 'createdAt', 'updatedAt'
+             ]) &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+             data.designation in ['FA', 'UM', 'BM', 'AM'] &&
+             data.email is string && data.email.size() <= 200 &&
+             data.leaderCode is string && data.leaderCode.size() >= 4 && data.leaderCode.size() <= 32 &&
+             data.isActive is bool &&
+             (!('branch' in data) || (data.branch is string && data.branch.size() <= 120)) &&
+             (!('phone' in data) || (data.phone is string && data.phone.size() <= 30)) &&
+             (!('memberIdNumber' in data) || (data.memberIdNumber is string && data.memberIdNumber.size() <= 60)) &&
+             (!('about' in data) || (data.about is string && data.about.size() <= 1000)) &&
+             (!('photoUrl' in data) || (data.photoUrl is string && data.photoUrl.size() <= 100000)) &&
+             (!('joinedLeaderCode' in data) || (data.joinedLeaderCode is string && data.joinedLeaderCode.size() <= 32)) &&
+             (!('uplineUid' in data) || (data.uplineUid is string && data.uplineUid.size() <= 128)) &&
+             (!('joiningDateBdt' in data) || (data.joiningDateBdt is string && data.joiningDateBdt.size() <= 20)) &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             (!('directLeaders' in data) || (data.directLeaders is list && data.directLeaders.size() <= 3)) &&
+             (!('customTargets' in data) || data.customTargets is map) &&
+             (!('activeChallenge' in data) || data.activeChallenge is map) &&
+             (!('challengeStats' in data) || data.challengeStats is map) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidLeaderCode(data) {
+      return data.keys().hasAll(['code', 'leaderUid', 'leaderName', 'leaderDesignation', 'createdAt']) &&
+             data.keys().hasOnly(['code', 'leaderUid', 'leaderName', 'leaderDesignation', 'leaderPhone', 'branch', 'ancestorUids', 'createdAt']) &&
+             data.code is string && data.code.size() >= 4 && data.code.size() <= 32 &&
+             data.leaderUid is string && data.leaderUid.size() > 0 && data.leaderUid.size() <= 128 &&
+             data.leaderName is string && data.leaderName.size() >= 1 && data.leaderName.size() <= 120 &&
+             data.leaderDesignation in ['FA', 'UM', 'BM', 'AM'] &&
+             (!('leaderPhone' in data) || (data.leaderPhone is string && data.leaderPhone.size() <= 30)) &&
+             (!('branch' in data) || (data.branch is string && data.branch.size() <= 120)) &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidProspect(data) {
+      return data.keys().hasAll(['ownerUid', 'ownerName', 'namePrimary', 'phones', 'normalizedPhones', 'status', 'createdDateBdt', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly([
+               'ownerUid', 'ownerName', 'ancestorUids', 'namePrimary', 'nameSecondary',
+               'phones', 'normalizedPhones', 'occupation', 'occupationDetail', 'status', 'age',
+               'followUpDateBdt', 'reminderIntervalDays', 'address', 'visitType',
+               'visitTypeOther', 'visitArea', 'meetingPlace', 'lastComment',
+               'lastCallAtBdt', 'lastCallDateBdt', 'lastCallEpochMs', 'lastCommentDateBdt',
+               'planShownCount', 'proposalCompletedCount',
+               'policyNumber', 'policyHolderName', 'policyName', 'policyPremium', 'premiumMode',
+               'policyTermYears', 'policyHolderDobBdt', 'nomineeName', 'nomineeRelation', 'nomineeDobBdt',
+               'commissionEarned', 'convertedDateBdt', 'createdDateBdt', 'createdMonthKey',
+               'lastUpdatedByUid', 'lastUpdatedByName', 'createdAt', 'updatedAt'
+             ]) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.ownerName is string && data.ownerName.size() >= 1 && data.ownerName.size() <= 120 &&
+             data.namePrimary is string && data.namePrimary.size() >= 1 && data.namePrimary.size() <= 120 &&
+             (!('nameSecondary' in data) || (data.nameSecondary is string && data.nameSecondary.size() <= 120)) &&
+             isBoundedStringList(data.phones, 5) && data.phones.size() >= 1 &&
+             isBoundedStringList(data.normalizedPhones, 5) && data.normalizedPhones.size() >= 1 &&
+             data.status in ['LEAD', 'PLAN_SHOWN', 'PROPOSAL_COMPLETE', 'CUSTOMER', 'TEAM_MEMBER'] &&
+             data.createdDateBdt is string && data.createdDateBdt.size() == 10 &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             (!('occupation' in data) || (data.occupation is string && data.occupation.size() <= 60)) &&
+             (!('occupationDetail' in data) || (data.occupationDetail is string && data.occupationDetail.size() <= 150)) &&
+             (!('age' in data) || (data.age is int && data.age >= 0 && data.age <= 120)) &&
+             (!('followUpDateBdt' in data) || (data.followUpDateBdt is string && data.followUpDateBdt.size() <= 20)) &&
+             (!('reminderIntervalDays' in data) || (data.reminderIntervalDays is int && data.reminderIntervalDays >= 0 && data.reminderIntervalDays <= 365)) &&
+             (!('address' in data) || (data.address is string && data.address.size() <= 300)) &&
+             (!('visitType' in data) || (data.visitType is string && data.visitType.size() <= 60)) &&
+             (!('visitTypeOther' in data) || (data.visitTypeOther is string && data.visitTypeOther.size() <= 120)) &&
+             (!('visitArea' in data) || (data.visitArea is string && data.visitArea.size() <= 80)) &&
+             (!('meetingPlace' in data) || (data.meetingPlace is string && data.meetingPlace.size() <= 120)) &&
+             (!('lastComment' in data) || (data.lastComment is string && data.lastComment.size() <= 500)) &&
+             (!('lastCallAtBdt' in data) || (data.lastCallAtBdt is string && data.lastCallAtBdt.size() <= 40)) &&
+             (!('lastCallDateBdt' in data) || (data.lastCallDateBdt is string && data.lastCallDateBdt.size() <= 20)) &&
+             (!('lastCallEpochMs' in data) || data.lastCallEpochMs is int) &&
+             (!('lastCommentDateBdt' in data) || (data.lastCommentDateBdt is string && data.lastCommentDateBdt.size() <= 20)) &&
+             (!('planShownCount' in data) || (data.planShownCount is int && data.planShownCount >= 0)) &&
+             (!('proposalCompletedCount' in data) || (data.proposalCompletedCount is int && data.proposalCompletedCount >= 0)) &&
+             (!('policyNumber' in data) || (data.policyNumber is string && data.policyNumber.size() <= 80)) &&
+             (!('policyHolderName' in data) || (data.policyHolderName is string && data.policyHolderName.size() <= 120)) &&
+             (!('policyName' in data) || (data.policyName is string && data.policyName.size() <= 120)) &&
+             (!('policyPremium' in data) || (data.policyPremium is number && data.policyPremium >= 0)) &&
+             (!('premiumMode' in data) || (data.premiumMode is string && data.premiumMode.size() <= 40)) &&
+             (!('policyTermYears' in data) || (data.policyTermYears is int && data.policyTermYears >= 0 && data.policyTermYears <= 100)) &&
+             (!('policyHolderDobBdt' in data) || (data.policyHolderDobBdt is string && data.policyHolderDobBdt.size() <= 25)) &&
+             (!('nomineeName' in data) || (data.nomineeName is string && data.nomineeName.size() <= 120)) &&
+             (!('nomineeRelation' in data) || (data.nomineeRelation is string && data.nomineeRelation.size() <= 60)) &&
+             (!('nomineeDobBdt' in data) || (data.nomineeDobBdt is string && data.nomineeDobBdt.size() <= 25)) &&
+             (!('commissionEarned' in data) || (data.commissionEarned is number && data.commissionEarned >= 0)) &&
+             (!('convertedDateBdt' in data) || (data.convertedDateBdt is string && data.convertedDateBdt.size() <= 20)) &&
+             (!('createdMonthKey' in data) || (data.createdMonthKey is string && data.createdMonthKey.size() <= 10)) &&
+             (!('lastUpdatedByUid' in data) || (data.lastUpdatedByUid is string && data.lastUpdatedByUid.size() <= 128)) &&
+             (!('lastUpdatedByName' in data) || (data.lastUpdatedByName is string && data.lastUpdatedByName.size() <= 120)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidHistoryEvent(data) {
+      return data.keys().hasAll(['ownerUid', 'actorUid', 'actorName', 'eventType', 'description', 'createdAtBdt', 'createdAt']) &&
+             data.keys().hasOnly(['ownerUid', 'ancestorUids', 'actorUid', 'actorName', 'actorRole', 'eventType', 'description', 'createdAtBdt', 'createdAt']) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.actorUid is string && data.actorUid.size() > 0 && data.actorUid.size() <= 128 &&
+             data.actorName is string && data.actorName.size() >= 1 && data.actorName.size() <= 120 &&
+             (!('actorRole' in data) || (data.actorRole is string && data.actorRole.size() <= 40)) &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             data.eventType is string && data.eventType.size() >= 1 && data.eventType.size() <= 40 &&
+             data.description is string && data.description.size() >= 1 && data.description.size() <= 600 &&
+             data.createdAtBdt is string && data.createdAtBdt.size() <= 40 &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidPhoneRegistry(data) {
+      return data.keys().hasAll(['normalizedPhone', 'ownerUid', 'ownerName', 'prospectId', 'createdDateBdt', 'status', 'updatedAt']) &&
+             data.keys().hasOnly(['normalizedPhone', 'ownerUid', 'ownerName', 'prospectId', 'createdDateBdt', 'status', 'updatedAt']) &&
+             isValidPhoneKey(data.normalizedPhone) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.ownerName is string && data.ownerName.size() >= 1 && data.ownerName.size() <= 120 &&
+             data.prospectId is string && data.prospectId.size() > 0 && data.prospectId.size() <= 128 &&
+             data.createdDateBdt is string && data.createdDateBdt.size() == 10 &&
+             data.status in ['LEAD', 'PLAN_SHOWN', 'PROPOSAL_COMPLETE', 'CUSTOMER', 'TEAM_MEMBER'] &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidAttendance(data) {
+      return data.keys().hasAll(['uid', 'dateBdt', 'isCheckedIn', 'totalMinutes', 'updatedAt']) &&
+             data.keys().hasOnly(['uid', 'dateBdt', 'monthKey', 'ancestorUids', 'sessions', 'isCheckedIn', 'activeCheckInMs', 'totalMinutes', 'firstCheckInTimeBdt', 'updatedAt']) &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.dateBdt is string && data.dateBdt.size() == 10 &&
+             (!('monthKey' in data) || (data.monthKey is string && data.monthKey.size() <= 10)) &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             (!('sessions' in data) || (data.sessions is list && data.sessions.size() <= 100)) &&
+             data.isCheckedIn is bool &&
+             (!('activeCheckInMs' in data) || data.activeCheckInMs is int) &&
+             data.totalMinutes is int && data.totalMinutes >= 0 &&
+             (!('firstCheckInTimeBdt' in data) || (data.firstCheckInTimeBdt is string && data.firstCheckInTimeBdt.size() <= 20)) &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidActivityLog(data) {
+      return data.keys().hasAll(['actorUid', 'type', 'dateBdt', 'createdAt']) &&
+             data.keys().hasOnly(['actorUid', 'prospectOwnerUid', 'prospectId', 'ancestorUids', 'type', 'dateBdt', 'minutes', 'note', 'createdAt']) &&
+             data.actorUid is string && data.actorUid.size() > 0 && data.actorUid.size() <= 128 &&
+             (!('prospectOwnerUid' in data) || (data.prospectOwnerUid is string && data.prospectOwnerUid.size() <= 128)) &&
+             (!('prospectId' in data) || (data.prospectId is string && data.prospectId.size() <= 128)) &&
+             (!('ancestorUids' in data) || isBoundedStringList(data.ancestorUids, 10)) &&
+             data.type in ['CALL', 'INVITE', 'TRAINING', 'BOOK_READING', 'PLAN_SHOWN', 'PROPOSAL_COMPLETE'] &&
+             data.dateBdt is string && data.dateBdt.size() == 10 &&
+             (!('minutes' in data) || (data.minutes is int && data.minutes >= 0 && data.minutes <= 1440)) &&
+             (!('note' in data) || (data.note is string && data.note.size() <= 300)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidNotification(data) {
+      return data.keys().hasAll(['recipientUid', 'senderUid', 'type', 'title', 'body', 'isRead', 'createdAt']) &&
+             data.keys().hasOnly(['recipientUid', 'senderUid', 'senderName', 'type', 'title', 'body', 'targetRoute', 'targetId', 'isRead', 'createdAt']) &&
+             data.recipientUid is string && data.recipientUid.size() > 0 && data.recipientUid.size() <= 128 &&
+             data.senderUid is string && data.senderUid.size() > 0 && data.senderUid.size() <= 128 &&
+             (!('senderName' in data) || (data.senderName is string && data.senderName.size() <= 120)) &&
+             data.type is string && data.type.size() <= 40 &&
+             data.title is string && data.title.size() <= 150 &&
+             data.body is string && data.body.size() <= 500 &&
+             (!('targetRoute' in data) || (data.targetRoute is string && data.targetRoute.size() <= 80)) &&
+             (!('targetId' in data) || (data.targetId is string && data.targetId.size() <= 128)) &&
+             data.isRead is bool &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidChatThread(data) {
+      return data.keys().hasAll(['participantUids', 'lastMessage', 'lastSenderUid', 'updatedAt']) &&
+             data.keys().hasOnly(['participantUids', 'lastMessage', 'lastSenderUid', 'updatedAt']) &&
+             isBoundedStringList(data.participantUids, 2) && data.participantUids.size() == 2 &&
+             data.lastMessage is string && data.lastMessage.size() <= 1000 &&
+             data.lastSenderUid is string && data.lastSenderUid.size() > 0 && data.lastSenderUid.size() <= 128 &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidChatMessage(data) {
+      return data.keys().hasAll(['senderUid', 'recipientUid', 'participantUids', 'text', 'status', 'createdAt']) &&
+             data.keys().hasOnly(['senderUid', 'recipientUid', 'participantUids', 'text', 'status', 'createdAt']) &&
+             data.senderUid is string && data.senderUid.size() > 0 && data.senderUid.size() <= 128 &&
+             data.recipientUid is string && data.recipientUid.size() > 0 && data.recipientUid.size() <= 128 &&
+             isBoundedStringList(data.participantUids, 2) && data.participantUids.size() == 2 &&
+             data.text is string && data.text.size() >= 1 && data.text.size() <= 2000 &&
+             data.status in ['SENT', 'DELIVERED', 'READ'] &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidInventoryStock(data) {
+      return data.keys().hasAll(['ownerUid', 'name', 'totalQuantity', 'remainingQuantity', 'unitPrice', 'createdAtBdt', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly(['ownerUid', 'name', 'serialNumbers', 'remainingSerials', 'totalQuantity', 'remainingQuantity', 'unitPrice', 'extraFieldLabel', 'extraFieldValue', 'extraFields', 'createdAtBdt', 'createdAt', 'updatedAt']) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+             (!('serialNumbers' in data) || isBoundedStringList(data.serialNumbers, 500)) &&
+             (!('remainingSerials' in data) || isBoundedStringList(data.remainingSerials, 500)) &&
+             data.totalQuantity is int && data.totalQuantity >= 0 &&
+             data.remainingQuantity is int && data.remainingQuantity >= 0 &&
+             data.unitPrice is number && data.unitPrice >= 0 &&
+             (!('extraFieldLabel' in data) || (data.extraFieldLabel is string && data.extraFieldLabel.size() <= 120)) &&
+             (!('extraFieldValue' in data) || (data.extraFieldValue is string && data.extraFieldValue.size() <= 240)) &&
+             (!('extraFields' in data) || (data.extraFields is list && data.extraFields.size() <= 20)) &&
+             data.createdAtBdt is string && data.createdAtBdt.size() <= 40 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidInventoryDistribution(data) {
+      return data.keys().hasAll(['ownerUid', 'stockId', 'itemName', 'recipientUid', 'recipientName', 'quantity', 'totalAmount', 'paidAmount', 'remainingAmount', 'distributedAtBdt', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly(['ownerUid', 'stockId', 'itemName', 'recipientUid', 'recipientName', 'serialNumbers', 'quantity', 'unitPrice', 'totalAmount', 'paidAmount', 'remainingAmount', 'extraFieldLabel', 'extraFieldValue', 'extraFields', 'distributedAtBdt', 'createdAt', 'updatedAt']) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.stockId is string && data.stockId.size() > 0 && data.stockId.size() <= 128 &&
+             data.itemName is string && data.itemName.size() >= 1 && data.itemName.size() <= 120 &&
+             data.recipientUid is string && data.recipientUid.size() > 0 && data.recipientUid.size() <= 128 &&
+             data.recipientName is string && data.recipientName.size() >= 1 && data.recipientName.size() <= 120 &&
+             (!('serialNumbers' in data) || isBoundedStringList(data.serialNumbers, 500)) &&
+             data.quantity is int && data.quantity >= 1 &&
+             (!('unitPrice' in data) || (data.unitPrice is number && data.unitPrice >= 0)) &&
+             data.totalAmount is number && data.totalAmount >= 0 &&
+             data.paidAmount is number && data.paidAmount >= 0 &&
+             data.remainingAmount is number && data.remainingAmount >= 0 &&
+             (!('extraFieldLabel' in data) || (data.extraFieldLabel is string && data.extraFieldLabel.size() <= 120)) &&
+             (!('extraFieldValue' in data) || (data.extraFieldValue is string && data.extraFieldValue.size() <= 240)) &&
+             (!('extraFields' in data) || (data.extraFields is list && data.extraFields.size() <= 20)) &&
+             data.distributedAtBdt is string && data.distributedAtBdt.size() <= 40 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidInventoryPayment(data) {
+      return data.keys().hasAll(['ownerUid', 'recipientUid', 'recipientName', 'amountPaid', 'paidAtBdt', 'createdAt']) &&
+             data.keys().hasOnly(['ownerUid', 'recipientUid', 'recipientName', 'amountPaid', 'allocations', 'paidAtBdt', 'createdAt']) &&
+             data.ownerUid is string && data.ownerUid.size() > 0 && data.ownerUid.size() <= 128 &&
+             data.recipientUid is string && data.recipientUid.size() > 0 && data.recipientUid.size() <= 128 &&
+             data.recipientName is string && data.recipientName.size() >= 1 && data.recipientName.size() <= 120 &&
+             data.amountPaid is number && data.amountPaid > 0 &&
+             (!('allocations' in data) || (data.allocations is list && data.allocations.size() <= 100)) &&
+             data.paidAtBdt is string && data.paidAtBdt.size() <= 40 &&
+             data.createdAt is timestamp && data.createdAt <= request.time;
+    }
+
+    function isValidSchoolTip(data) {
+      return data.keys().hasAll(['title', 'details', 'createdByUid', 'createdAt']) &&
+             data.keys().hasOnly([
+               'title', 'details', 'createdByUid', 'publishDateBdt',
+               'isPublished', 'publishedAtMs', 'publishedAtBdt',
+               'staggerPerUser', 'userDeliveryDates', 'notifiedUids',
+               'createdAt', 'updatedAt'
+             ]) &&
+             data.title is string && data.title.size() >= 1 && data.title.size() <= 160 &&
+             data.details is string && data.details.size() >= 1 && data.details.size() <= 4000 &&
+             data.createdByUid is string && data.createdByUid.size() > 0 && data.createdByUid.size() <= 128 &&
+             (!('publishDateBdt' in data) || (data.publishDateBdt is string && data.publishDateBdt.size() <= 20)) &&
+             (!('isPublished' in data) || data.isPublished is bool) &&
+             (!('publishedAtMs' in data) || data.publishedAtMs is int) &&
+             (!('publishedAtBdt' in data) || (data.publishedAtBdt is string && data.publishedAtBdt.size() <= 40)) &&
+             (!('staggerPerUser' in data) || data.staggerPerUser is bool) &&
+             (!('userDeliveryDates' in data) || (data.userDeliveryDates is map && data.userDeliveryDates.size() <= 500)) &&
+             (!('notifiedUids' in data) || isBoundedStringList(data.notifiedUids, 500)) &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             (!('updatedAt' in data) || (data.updatedAt is timestamp && data.updatedAt <= request.time));
+    }
+
+    function isValidSchoolTipReadReceipt(data) {
+      return data.keys().hasAll(['tipId', 'uid', 'userName', 'seenAtBdt', 'seenAtMs']) &&
+             data.keys().hasOnly(['tipId', 'uid', 'userName', 'email', 'phone', 'seenAtBdt', 'seenAtMs']) &&
+             data.tipId is string && data.tipId.size() > 0 && data.tipId.size() <= 128 &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.userName is string && data.userName.size() >= 1 && data.userName.size() <= 120 &&
+             (!('email' in data) || (data.email is string && data.email.size() <= 200)) &&
+             (!('phone' in data) || (data.phone is string && data.phone.size() <= 40)) &&
+             data.seenAtBdt is string && data.seenAtBdt.size() <= 60 &&
+             data.seenAtMs is int && data.seenAtMs >= 0;
+    }
+
+    function isValidSchoolBook(data) {
+      return data.keys().hasAll(['title', 'author', 'description', 'chapters', 'createdByUid', 'createdAt', 'updatedAt']) &&
+             data.keys().hasOnly(['title', 'author', 'coverUrl', 'description', 'chapters', 'createdByUid', 'createdAt', 'updatedAt']) &&
+             data.title is string && data.title.size() >= 1 && data.title.size() <= 160 &&
+             data.author is string && data.author.size() >= 1 && data.author.size() <= 120 &&
+             (!('coverUrl' in data) || (data.coverUrl is string && data.coverUrl.size() <= 1000)) &&
+             data.description is string && data.description.size() <= 2000 &&
+             data.chapters is list && data.chapters.size() <= 100 &&
+             data.createdByUid is string && data.createdByUid.size() > 0 && data.createdByUid.size() <= 128 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidAppSettings(data) {
+      return data.keys().hasAll(['cycleEndDay', 'updatedByUid', 'updatedAt']) &&
+             data.keys().hasOnly([
+               'cycleEndDay', 'currentCycleStartDateBdt', 'currentCycleEndDateBdt', 'cycleHistory',
+               'latestVersionCode', 'latestVersionName', 'previousVersionCode', 'previousVersionName',
+               'updateUrl', 'releaseNotes', 'liveNoticeBanner',
+               'mandatoryUpdate', 'updateAnnouncedAtMs', 'updateReleaseNonce',
+               'configSyncVersion', 'updatedByUid', 'updatedAt'
+             ]) &&
+             data.cycleEndDay is int && data.cycleEndDay >= 1 && data.cycleEndDay <= 28 &&
+             (!('currentCycleStartDateBdt' in data) || (data.currentCycleStartDateBdt is string && data.currentCycleStartDateBdt.size() <= 20)) &&
+             (!('currentCycleEndDateBdt' in data) || (data.currentCycleEndDateBdt is string && data.currentCycleEndDateBdt.size() <= 20)) &&
+             (!('cycleHistory' in data) || (data.cycleHistory is list && data.cycleHistory.size() <= 60)) &&
+             (!('latestVersionCode' in data) || (data.latestVersionCode is int && data.latestVersionCode >= 1)) &&
+             (!('latestVersionName' in data) || (data.latestVersionName is string && data.latestVersionName.size() <= 40)) &&
+             (!('previousVersionCode' in data) || (data.previousVersionCode is int && data.previousVersionCode >= 0)) &&
+             (!('previousVersionName' in data) || (data.previousVersionName is string && data.previousVersionName.size() <= 40)) &&
+             (!('updateUrl' in data) || (data.updateUrl is string && data.updateUrl.size() <= 500)) &&
+             (!('releaseNotes' in data) || (data.releaseNotes is string && data.releaseNotes.size() <= 1000)) &&
+             (!('liveNoticeBanner' in data) || (data.liveNoticeBanner is string && data.liveNoticeBanner.size() <= 300)) &&
+             (!('mandatoryUpdate' in data) || data.mandatoryUpdate is bool) &&
+             (!('updateAnnouncedAtMs' in data) || (data.updateAnnouncedAtMs is int && data.updateAnnouncedAtMs >= 0)) &&
+             (!('updateReleaseNonce' in data) || (data.updateReleaseNonce is int && data.updateReleaseNonce >= 0)) &&
+             (!('configSyncVersion' in data) || (data.configSyncVersion is int && data.configSyncVersion >= 0)) &&
+             data.updatedByUid is string && data.updatedByUid.size() > 0 && data.updatedByUid.size() <= 128 &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidUserDirectoryEntry(data) {
+      return data.keys().hasAll(['uid', 'name', 'designation', 'leaderCode', 'isActive', 'updatedAt']) &&
+             data.keys().hasOnly([
+               'uid', 'name', 'designation', 'branch', 'leaderCode',
+               'email', 'phone', 'photoUrl', 'isActive', 'updatedAt'
+             ]) &&
+             data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128 &&
+             data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+             data.designation in ['FA', 'UM', 'BM', 'AM'] &&
+             (!('branch' in data) || (data.branch is string && data.branch.size() <= 120)) &&
+             data.leaderCode is string && data.leaderCode.size() >= 4 && data.leaderCode.size() <= 32 &&
+             (!('email' in data) || (data.email is string && data.email.size() <= 200)) &&
+             (!('phone' in data) || (data.phone is string && data.phone.size() <= 40)) &&
+             (!('photoUrl' in data) || (data.photoUrl is string && data.photoUrl.size() <= 100000)) &&
+             data.isActive is bool &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    function isValidTeamMeeting(data) {
+      return data.keys().hasAll([
+               'title', 'meetingType', 'dateBdt', 'timeBdt',
+               'audienceType', 'organizerUid', 'organizerName',
+               'participantUids', 'joinedUids', 'joinedNames',
+               'createdAt', 'updatedAt'
+             ]) &&
+             data.keys().hasOnly([
+               'title', 'meetingType', 'description', 'dateBdt', 'timeBdt', 'startTime24',
+               'placeOrLink', 'audienceType', 'organizerUid', 'organizerName', 'organizerDesignation',
+               'invitedUids', 'participantUids', 'joinedUids', 'joinedNames',
+               'createdAt', 'updatedAt'
+             ]) &&
+             data.title is string && data.title.size() >= 1 && data.title.size() <= 160 &&
+             data.meetingType in ['MEETING', 'TRAINING'] &&
+             (!('description' in data) || (data.description is string && data.description.size() <= 1000)) &&
+             data.dateBdt is string && data.dateBdt.size() == 10 &&
+             data.timeBdt is string && data.timeBdt.size() >= 1 && data.timeBdt.size() <= 40 &&
+             (!('startTime24' in data) || (data.startTime24 is string && data.startTime24.size() <= 10)) &&
+             (!('placeOrLink' in data) || (data.placeOrLink is string && data.placeOrLink.size() <= 300)) &&
+             data.audienceType in ['MY_TEAM', 'TEAM_AND_LEADERS', 'ALL_USERS', 'SELECTED'] &&
+             data.organizerUid is string && data.organizerUid.size() > 0 && data.organizerUid.size() <= 128 &&
+             data.organizerName is string && data.organizerName.size() >= 1 && data.organizerName.size() <= 120 &&
+             (!('organizerDesignation' in data) || data.organizerDesignation in ['FA', 'UM', 'BM', 'AM']) &&
+             (!('invitedUids' in data) || (data.invitedUids is list && data.invitedUids.size() <= 500)) &&
+             data.participantUids is list && data.participantUids.size() >= 1 && data.participantUids.size() <= 500 &&
+             data.joinedUids is list && data.joinedUids.size() <= 500 &&
+             data.joinedNames is list && data.joinedNames.size() <= 500 &&
+             data.createdAt is timestamp && data.createdAt <= request.time &&
+             data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    // --- Collection Rules ---
+
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && isSignedIn() && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update, delete: if isValidId(uid) && isAdmin() && isValidAdminMarker(incoming());
+    }
+
+    match /users/{uid} {
+      allow get: if isValidId(uid) && isSignedIn() && (
+        isAdmin() ||
+        request.auth.uid == uid ||
+        (resource != null && request.auth.uid in existing().ancestorUids) ||
+        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+         uid in get(/databases/$(database)/documents/users/$(request.auth.uid)).data.ancestorUids)
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.uid == request.auth.uid || request.auth.uid in resource.data.ancestorUids || resource.data.uplineUid == request.auth.uid
+      );
+      allow create: if isValidId(uid) && isSignedIn() &&
+                       request.auth.uid == uid &&
+                       incoming().uid == request.auth.uid &&
+                       isValidUserProfile(incoming());
+      allow update: if isValidId(uid) && isSignedIn() &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt && (
+                         isAdmin() ||
+                         (
+                           (!existing().leaderCode.matches('^[0-9]{5,}$') || incoming().leaderCode == existing().leaderCode) && (
+                             (request.auth.uid == uid) ||
+                             (request.auth.uid in existing().ancestorUids &&
+                              incoming().diff(existing()).affectedKeys().hasOnly(['customTargets', 'activeChallenge', 'challengeStats', 'updatedAt']))
+                           )
+                         )
+                       );
+      allow delete: if isValidId(uid) && isAdmin();
+    }
+
+    match /leader_codes/{code} {
+      allow get: if isValidId(code) && isSignedIn();
+      allow list: if false;
+      allow create: if isValidId(code) && isSignedIn() &&
+                       incoming().leaderUid == request.auth.uid &&
+                       isValidLeaderCode(incoming());
+      allow update: if isValidId(code) && isSignedIn() &&
+                       existing().leaderUid == request.auth.uid &&
+                       incoming().leaderUid == existing().leaderUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidLeaderCode(incoming());
+      allow delete: if isValidId(code) && isSignedIn() && (isAdmin() || existing().leaderUid == request.auth.uid);
+    }
+
+    match /prospects/{prospectId} {
+      allow get: if isValidId(prospectId) && isSignedIn() && (
+        isAdmin() || existing().ownerUid == request.auth.uid || request.auth.uid in existing().ancestorUids
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.ownerUid == request.auth.uid || request.auth.uid in resource.data.ancestorUids
+      );
+      allow create: if isValidId(prospectId) && isSignedIn() &&
+                       incoming().ownerUid == request.auth.uid &&
+                       isValidProspect(incoming());
+      allow update: if isValidId(prospectId) && isSignedIn() &&
+                       isValidProspect(incoming()) &&
+                       incoming().ownerUid == existing().ownerUid &&
+                       incoming().createdAt == existing().createdAt && (
+                         isAdmin() ||
+                         existing().ownerUid == request.auth.uid ||
+                         request.auth.uid in existing().ancestorUids
+                       );
+      allow delete: if isValidId(prospectId) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+
+      match /history/{eventId} {
+        allow get: if isValidId(prospectId) && isValidId(eventId) && isSignedIn() && (
+          isAdmin() || existing().ownerUid == request.auth.uid || request.auth.uid in existing().ancestorUids
+        );
+        allow list: if isSignedIn() && (
+          isAdmin() || resource.data.ownerUid == request.auth.uid || request.auth.uid in resource.data.ancestorUids
+        );
+        allow create: if isValidId(prospectId) && isValidId(eventId) && isSignedIn() &&
+                         incoming().actorUid == request.auth.uid &&
+                         isValidHistoryEvent(incoming()) && (
+                           isAdmin() ||
+                           incoming().ownerUid == request.auth.uid ||
+                           request.auth.uid in incoming().ancestorUids
+                         );
+        allow update: if false;
+        allow delete: if isValidId(prospectId) && isValidId(eventId) && isAdmin();
+      }
+    }
+
+    match /phone_registry/{normalizedPhone} {
+      allow get: if isValidPhoneKey(normalizedPhone) && isSignedIn();
+      allow list: if false;
+      allow create: if isValidPhoneKey(normalizedPhone) && isSignedIn() &&
+                       incoming().ownerUid == request.auth.uid &&
+                       isValidPhoneRegistry(incoming());
+      allow update: if isValidPhoneKey(normalizedPhone) && isSignedIn() &&
+                       isValidPhoneRegistry(incoming()) &&
+                       incoming().ownerUid == existing().ownerUid && (
+                         isAdmin() ||
+                         existing().ownerUid == request.auth.uid ||
+                         (exists(/databases/$(database)/documents/prospects/$(existing().prospectId)) &&
+                          request.auth.uid in get(/databases/$(database)/documents/prospects/$(existing().prospectId)).data.ancestorUids)
+                       );
+      allow delete: if isValidPhoneKey(normalizedPhone) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+    }
+
+    match /attendance/{attendanceId} {
+      allow get: if isValidId(attendanceId) && isSignedIn() && (
+        (resource == null && attendanceId.matches('^' + request.auth.uid + '_[0-9]{4}-[0-9]{2}-[0-9]{2}$')) ||
+        isAdmin() ||
+        (resource != null && (existing().uid == request.auth.uid || request.auth.uid in existing().ancestorUids))
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.uid == request.auth.uid || request.auth.uid in resource.data.ancestorUids
+      );
+      allow create: if isValidId(attendanceId) && isSignedIn() &&
+                       incoming().uid == request.auth.uid &&
+                       isValidAttendance(incoming());
+      allow update: if isValidId(attendanceId) && isSignedIn() &&
+                       existing().uid == request.auth.uid &&
+                       incoming().uid == existing().uid &&
+                       isValidAttendance(incoming());
+      allow delete: if isValidId(attendanceId) && isAdmin();
+    }
+
+    match /activity_logs/{logId} {
+      allow get: if isValidId(logId) && isSignedIn() && (
+        isAdmin() || existing().actorUid == request.auth.uid || existing().prospectOwnerUid == request.auth.uid || request.auth.uid in existing().ancestorUids
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.actorUid == request.auth.uid || resource.data.prospectOwnerUid == request.auth.uid || request.auth.uid in resource.data.ancestorUids
+      );
+      allow create: if isValidId(logId) && isSignedIn() &&
+                       incoming().actorUid == request.auth.uid &&
+                       isValidActivityLog(incoming());
+      allow update: if false;
+      allow delete: if isValidId(logId) && isAdmin();
+    }
+
+    match /notifications/{notifId} {
+      allow get: if isValidId(notifId) && isSignedIn() && (isAdmin() || existing().recipientUid == request.auth.uid);
+      allow list: if isSignedIn() && (isAdmin() || resource.data.recipientUid == request.auth.uid);
+      allow create: if isValidId(notifId) && isSignedIn() &&
+                       incoming().senderUid == request.auth.uid &&
+                       isValidNotification(incoming());
+      allow update: if isValidId(notifId) && isSignedIn() &&
+                       existing().recipientUid == request.auth.uid &&
+                       incoming().recipientUid == existing().recipientUid &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['isRead']) &&
+                       isValidNotification(incoming());
+      allow delete: if isValidId(notifId) && isSignedIn() && (isAdmin() || existing().recipientUid == request.auth.uid);
+    }
+
+    match /chats/{threadId} {
+      allow get: if isValidId(threadId) && isSignedIn() && request.auth.uid in existing().participantUids;
+      allow list: if isSignedIn() && request.auth.uid in resource.data.participantUids;
+      allow create: if isValidId(threadId) && isSignedIn() &&
+                       request.auth.uid in incoming().participantUids &&
+                       isValidChatThread(incoming());
+      allow update: if isValidId(threadId) && isSignedIn() &&
+                       request.auth.uid in existing().participantUids &&
+                       incoming().participantUids == existing().participantUids &&
+                       isValidChatThread(incoming());
+      allow delete: if false;
+
+      match /messages/{messageId} {
+        allow get: if isValidId(threadId) && isValidId(messageId) && isSignedIn() && request.auth.uid in existing().participantUids;
+        allow list: if isSignedIn() && request.auth.uid in resource.data.participantUids;
+        allow create: if isValidId(threadId) && isValidId(messageId) && isSignedIn() &&
+                         incoming().senderUid == request.auth.uid &&
+                         request.auth.uid in incoming().participantUids &&
+                         isValidChatMessage(incoming());
+        allow update: if isValidId(threadId) && isValidId(messageId) && isSignedIn() &&
+                         request.auth.uid in existing().participantUids &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['status']) &&
+                         isValidChatMessage(incoming());
+        allow delete: if false;
+      }
+    }
+
+    match /inventory_stock/{stockId} {
+      allow get: if isValidId(stockId) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+      allow list: if isSignedIn() && (isAdmin() || resource.data.ownerUid == request.auth.uid);
+      allow create: if isValidId(stockId) && isSignedIn() &&
+                       incoming().ownerUid == request.auth.uid &&
+                       isValidInventoryStock(incoming());
+      allow update: if isValidId(stockId) && isSignedIn() &&
+                       existing().ownerUid == request.auth.uid &&
+                       incoming().ownerUid == existing().ownerUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidInventoryStock(incoming());
+      allow delete: if isValidId(stockId) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+    }
+
+    match /inventory_distributions/{distId} {
+      allow get: if isValidId(distId) && isSignedIn() && (
+        isAdmin() || existing().ownerUid == request.auth.uid || existing().recipientUid == request.auth.uid
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.ownerUid == request.auth.uid || resource.data.recipientUid == request.auth.uid
+      );
+      allow create: if isValidId(distId) && isSignedIn() &&
+                       incoming().ownerUid == request.auth.uid &&
+                       isValidInventoryDistribution(incoming());
+      allow update: if isValidId(distId) && isSignedIn() &&
+                       existing().ownerUid == request.auth.uid &&
+                       incoming().ownerUid == existing().ownerUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidInventoryDistribution(incoming());
+      allow delete: if isValidId(distId) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+    }
+
+    match /inventory_payments/{paymentId} {
+      allow get: if isValidId(paymentId) && isSignedIn() && (
+        isAdmin() || existing().ownerUid == request.auth.uid || existing().recipientUid == request.auth.uid
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() || resource.data.ownerUid == request.auth.uid || resource.data.recipientUid == request.auth.uid
+      );
+      allow create: if isValidId(paymentId) && isSignedIn() &&
+                       incoming().ownerUid == request.auth.uid &&
+                       isValidInventoryPayment(incoming());
+      allow update: if isValidId(paymentId) && isSignedIn() &&
+                       existing().ownerUid == request.auth.uid &&
+                       incoming().ownerUid == existing().ownerUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidInventoryPayment(incoming());
+      allow delete: if isValidId(paymentId) && isSignedIn() && (isAdmin() || existing().ownerUid == request.auth.uid);
+    }
+
+    match /school_tips/{tipId} {
+      allow get, list: if isSignedIn();
+      allow create, update: if isValidId(tipId) && isAdmin() && isValidSchoolTip(incoming());
+      allow delete: if isValidId(tipId) && isAdmin();
+
+      match /reads/{uid} {
+        allow get: if isValidId(tipId) && isValidId(uid) && isSignedIn() && (isAdmin() || request.auth.uid == uid);
+        allow list: if isValidId(tipId) && isAdmin();
+        allow create, update: if isValidId(tipId) && isValidId(uid) && isSignedIn() &&
+                                 request.auth.uid == uid &&
+                                 incoming().uid == request.auth.uid &&
+                                 incoming().tipId == tipId &&
+                                 isValidSchoolTipReadReceipt(incoming());
+        allow delete: if isValidId(tipId) && isValidId(uid) && isAdmin();
+      }
+    }
+
+    match /school_books/{bookId} {
+      allow get, list: if isSignedIn();
+      allow create, update: if isValidId(bookId) && isAdmin() && isValidSchoolBook(incoming());
+      allow delete: if isValidId(bookId) && isAdmin();
+    }
+
+    match /app_config/leader_code_counter {
+      allow get: if isSignedIn();
+      allow create, update: if isSignedIn() &&
+                               incoming().keys().hasOnly(['nextCode']) &&
+                               incoming().nextCode is int &&
+                               incoming().nextCode >= 10000;
+      allow delete: if false;
+    }
+
+    match /app_config/{configId} {
+      allow get, list: if isSignedIn();
+      allow create, update: if configId != 'leader_code_counter' && isValidId(configId) && isAdmin() && isValidAppSettings(incoming());
+      allow delete: if false;
+    }
+
+    match /user_directory/{uid} {
+      allow get, list: if isSignedIn();
+      allow create, update: if isValidId(uid) && isSignedIn() &&
+                               request.auth.uid == uid &&
+                               incoming().uid == request.auth.uid &&
+                               isValidUserDirectoryEntry(incoming());
+      allow delete: if isValidId(uid) && isAdmin();
+    }
+
+    match /meetings/{meetingId} {
+      allow get: if isValidId(meetingId) && isSignedIn() && (
+        isAdmin() ||
+        existing().audienceType == 'ALL_USERS' ||
+        existing().organizerUid == request.auth.uid ||
+        request.auth.uid in existing().participantUids
+      );
+      allow list: if isSignedIn() && (
+        isAdmin() ||
+        resource.data.audienceType == 'ALL_USERS' ||
+        resource.data.organizerUid == request.auth.uid ||
+        request.auth.uid in resource.data.participantUids
+      );
+      allow create: if isValidId(meetingId) && isSignedIn() &&
+                       incoming().organizerUid == request.auth.uid &&
+                       request.auth.uid in incoming().participantUids &&
+                       isValidTeamMeeting(incoming());
+      allow update: if isValidId(meetingId) && isSignedIn() &&
+                       incoming().organizerUid == existing().organizerUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       isValidTeamMeeting(incoming()) && (
+                         isAdmin() ||
+                         existing().organizerUid == request.auth.uid ||
+                         ((existing().audienceType == 'ALL_USERS' || request.auth.uid in existing().participantUids) &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['joinedUids', 'joinedNames', 'updatedAt']))
+                       );
+      allow delete: if isValidId(meetingId) && isSignedIn() && (isAdmin() || existing().organizerUid == request.auth.uid);
+    }
+  }
+}

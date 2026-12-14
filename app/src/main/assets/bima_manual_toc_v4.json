@@ -1,0 +1,1642 @@
+[
+  {
+    "id": "v4_toc_1",
+    "volumeId": "v4",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "বীমা ম্যানুয়াল (চতুর্থ খন্ড) — প্রচ্ছদ",
+    "subtitle": "প্রথম সংস্করণঃ ২০২৫ • বীমা উন্নয়ন ও নিয়ন্ত্রণ কর্তৃপক্ষ",
+    "page": 1
+  },
+  {
+    "id": "v4_toc_2",
+    "volumeId": "v4",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "প্রথম সংস্করণের ভূমিকা",
+    "subtitle": "তারিখঃ ৩১-১২-২০২৫ • চেয়ারম্যান, IDRA",
+    "page": 2
+  },
+  {
+    "id": "v4_toc_3",
+    "volumeId": "v4",
+    "part": "প্রারম্ভিক",
+    "level": 0,
+    "parentId": null,
+    "title": "মূল সূচীপত্র (বইয়ের শুরু)",
+    "subtitle": "পৃষ্ঠা ৩ থেকে ৯",
+    "page": 3
+  },
+  {
+    "id": "v4_toc_4",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 0,
+    "parentId": null,
+    "title": "মোটর সার্কুলার সমূহ (১৯৭৪–২০১০)",
+    "subtitle": "মোটর বীমা ও ট্যারিফ সংক্রান্ত ৮০+ সার্কুলার (পৃষ্ঠা ১১–১৪৭)",
+    "page": 11
+  },
+  {
+    "id": "v4_toc_5",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_4",
+    "title": "১৯৯০–২০১০ সালের মোটর সার্কুলার",
+    "subtitle": "",
+    "page": 11
+  },
+  {
+    "id": "v4_toc_6",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১৭/২০১০ (বাংলাদেশ মোটর ট্যারিফ) (২৮-১১-২০১০)",
+    "subtitle": "",
+    "page": 11
+  },
+  {
+    "id": "v4_toc_7",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১৬/২০১০ (Vehicles insured comprehensively) (১৩-০১-২০১০)",
+    "subtitle": "",
+    "page": 13
+  },
+  {
+    "id": "v4_toc_8",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১৫/২০০৯ (Vehicles comprehensive policy) (০১-১১-২০০৯)",
+    "subtitle": "",
+    "page": 15
+  },
+  {
+    "id": "v4_toc_9",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১৪/২০০৯ (Commercial Vehicles comprehensive policy) (০১-১১-২০০৯)",
+    "subtitle": "",
+    "page": 17
+  },
+  {
+    "id": "v4_toc_10",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১৩/২০০৮ (Motor Traders Road Risk Policy) (১৫-১১-২০০৮)",
+    "subtitle": "",
+    "page": 19
+  },
+  {
+    "id": "v4_toc_11",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১২/২০০৭ (Private Vehicle Policies) (১১-০৯-২০০৭)",
+    "subtitle": "",
+    "page": 21
+  },
+  {
+    "id": "v4_toc_12",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১১/২০০৪ (Motor Tariff/Policy) (০৯-১১-২০০৪)",
+    "subtitle": "",
+    "page": 22
+  },
+  {
+    "id": "v4_toc_13",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -১০/২০০৩ (Motor Trade Policy) (২৭-০৯-২০০৩)",
+    "subtitle": "",
+    "page": 24
+  },
+  {
+    "id": "v4_toc_14",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "এম আই এস সি-৮০/২০০৬ (Comprehensive Motor Insurance Policy) (০৩-১১-২০০৬)",
+    "subtitle": "",
+    "page": 26
+  },
+  {
+    "id": "v4_toc_15",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৯/২০০২ (Motor Tariff) (১৫-০৩-২০০৩)",
+    "subtitle": "",
+    "page": 28
+  },
+  {
+    "id": "v4_toc_16",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৮/২০০২ (Motor Tariff) (১৮-১১-২০০২)",
+    "subtitle": "",
+    "page": 30
+  },
+  {
+    "id": "v4_toc_17",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৭/২০০২ (Liability Insurance Cover) (২৩-০৩-২০০২)",
+    "subtitle": "",
+    "page": 32
+  },
+  {
+    "id": "v4_toc_18",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৬/২০০১ (Motor Cycle/Scooter) (১০-০১-২০০১)",
+    "subtitle": "",
+    "page": 34
+  },
+  {
+    "id": "v4_toc_19",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৫/৯৮ (Motor Tariff) (১২-১১-১৯৯৮)",
+    "subtitle": "",
+    "page": 36
+  },
+  {
+    "id": "v4_toc_20",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৪/৯৮ (Tariff) (১৬-০৩-১৯৯৮)",
+    "subtitle": "",
+    "page": 38
+  },
+  {
+    "id": "v4_toc_21",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০৩/৯৭ (Motor Tariff) (১৫-১২-১৯৯৭)",
+    "subtitle": "",
+    "page": 39
+  },
+  {
+    "id": "v4_toc_22",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০২/৯৭ (Motor Tariff) (৩০-০৪-১৯৯৭)",
+    "subtitle": "",
+    "page": 40
+  },
+  {
+    "id": "v4_toc_23",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_5",
+    "title": "মোটর -০১/৯১ (Motor Tariff) (০২-০৯-১৯৯১)",
+    "subtitle": "",
+    "page": 43
+  },
+  {
+    "id": "v4_toc_24",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_4",
+    "title": "১৯৮১–১৯৮৯ সালের মোটর সার্কুলার",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "v4_toc_25",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৬৩/৮৯ (Regarding Missing) (১৩-০৯-১৯৮৯)",
+    "subtitle": "",
+    "page": 49
+  },
+  {
+    "id": "v4_toc_26",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৬২/৮৮ (Fitness Certificate) (০২-০১-১৯৮৮)",
+    "subtitle": "",
+    "page": 50
+  },
+  {
+    "id": "v4_toc_27",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৬৯/৮৭ (Fitness Certificate) (২৭-১২-১৯৮৭)",
+    "subtitle": "",
+    "page": 51
+  },
+  {
+    "id": "v4_toc_28",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৬০/৮৭ (Tariff) (২৬-১১-১৯৮৭)",
+    "subtitle": "",
+    "page": 52
+  },
+  {
+    "id": "v4_toc_29",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৯/৮৭ (Tariff) (০৮-০৯-১৯৮৭)",
+    "subtitle": "",
+    "page": 53
+  },
+  {
+    "id": "v4_toc_30",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৮/৮৭ (Vehicle Details) (২০-০৫-১৯৮৭)",
+    "subtitle": "",
+    "page": 54
+  },
+  {
+    "id": "v4_toc_31",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৭/৮৭ (Fitness Certificate)",
+    "subtitle": "",
+    "page": 55
+  },
+  {
+    "id": "v4_toc_32",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৬/৮৭ (Motor Certificate) (০৬-০৫-১৯৮৭)",
+    "subtitle": "",
+    "page": 56
+  },
+  {
+    "id": "v4_toc_33",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৫/৮৬ (Private Car & Motor Cycle) (১২-০৯-১৯৮৬)",
+    "subtitle": "",
+    "page": 57
+  },
+  {
+    "id": "v4_toc_34",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৪/৮৬ (Commercial Vehicle) (৩১-০৮-১৯৮৬)",
+    "subtitle": "",
+    "page": 60
+  },
+  {
+    "id": "v4_toc_35",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫৩/৮৬ (Comprehensive Cover) (০৬-০৫-১৯৮৬)",
+    "subtitle": "",
+    "page": 62
+  },
+  {
+    "id": "v4_toc_36",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫২/৮৬ (Private Car Premium Allowance) (০৫-০৫-১৯৮৬)",
+    "subtitle": "",
+    "page": 67
+  },
+  {
+    "id": "v4_toc_37",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫১/৮৬ (Commercial Vehicle) (২৯-০৪-১৯৮৬)",
+    "subtitle": "",
+    "page": 69
+  },
+  {
+    "id": "v4_toc_38",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৫০/৮৬ (Comprehensive Cover) (১৯-০৪-১৯৮৬)",
+    "subtitle": "",
+    "page": 72
+  },
+  {
+    "id": "v4_toc_39",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৯/৮৬ (Private Car Policy) (১০-০২-১৯৮৬)",
+    "subtitle": "",
+    "page": 73
+  },
+  {
+    "id": "v4_toc_40",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৮/৮৬ (Private Car, Commercial Vehicle & Motor Cycle) (১৫-০৭-১৯৮৬)",
+    "subtitle": "",
+    "page": 74
+  },
+  {
+    "id": "v4_toc_41",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৭/৮৫ (Motor Cycle Tariff) (১৭-১২-১৯৮৫)",
+    "subtitle": "",
+    "page": 75
+  },
+  {
+    "id": "v4_toc_42",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৬/৮৫ (Bill of Entry, Fitness Certificates) (০৭-১০-১৯৮৫)",
+    "subtitle": "",
+    "page": 76
+  },
+  {
+    "id": "v4_toc_43",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৫/৮৫ (Premium for Private Cars) (২-১০-১৯৮৫)",
+    "subtitle": "",
+    "page": 77
+  },
+  {
+    "id": "v4_toc_44",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৪/৮৫ (Commercial Vehicle, Private Car & Motor Cycle) (০৮-০৯-১৯৮৫)",
+    "subtitle": "",
+    "page": 80
+  },
+  {
+    "id": "v4_toc_45",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪১/৮৪ (Comprehensive Vehicle Tariff) (২৫-০৩-১৯৮৪)",
+    "subtitle": "",
+    "page": 81
+  },
+  {
+    "id": "v4_toc_46",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪০/৮৪ (Reconditioned Vehicles) (০২-০১-১৯৮৪)",
+    "subtitle": "",
+    "page": 83
+  },
+  {
+    "id": "v4_toc_47",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৯/৮৩ (Motor Certificate) (১২-১১-১৯৮৩)",
+    "subtitle": "",
+    "page": 84
+  },
+  {
+    "id": "v4_toc_48",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৭/৮৩ (Commercial Vehicle & Private Car Tariff) (১০-১০-১৯৮৩)",
+    "subtitle": "",
+    "page": 86
+  },
+  {
+    "id": "v4_toc_49",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৬/৮৩ (Motor Vehicle Insurance Requirement & Premium) (২৪-০৫-১৯৮৩)",
+    "subtitle": "",
+    "page": 87
+  },
+  {
+    "id": "v4_toc_50",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৫/৮৩ (Liability of Insurance Under Motor Vehicle) (০৫-০৫-১৯৮৩)",
+    "subtitle": "",
+    "page": 88
+  },
+  {
+    "id": "v4_toc_51",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪৩/৮৫ (Commercial Vehicle) (২৪-০২-১৯৮৫)",
+    "subtitle": "",
+    "page": 91
+  },
+  {
+    "id": "v4_toc_52",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৪২/৮৪ (Motor Policy Henceforth) (১১-১১-১৯৮৪)",
+    "subtitle": "",
+    "page": 92
+  },
+  {
+    "id": "v4_toc_53",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৮/৮৩ (Insurance Under Motor Vehicle) (১২-১০-১৯৮৩)",
+    "subtitle": "",
+    "page": 94
+  },
+  {
+    "id": "v4_toc_54",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৪/৮৩ (Liability of Insurance Under Motor Vehicle) (০৪-০৪-১৯৮৩)",
+    "subtitle": "",
+    "page": 95
+  },
+  {
+    "id": "v4_toc_55",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩৩/৮৩ (Liability of Insurance Under Motor Vehicle) (২৮-০৩-১৯৮৩)",
+    "subtitle": "",
+    "page": 96
+  },
+  {
+    "id": "v4_toc_56",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩২/৮৩ (Insurance Under Motor Cycle) (০৯-০৩-১৯৮৩)",
+    "subtitle": "",
+    "page": 100
+  },
+  {
+    "id": "v4_toc_57",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩১/৮২ (Commercial Vehicle) (১৮-১১-১৯৮২)",
+    "subtitle": "",
+    "page": 101
+  },
+  {
+    "id": "v4_toc_58",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩১/৮২ (Commercial Vehicle - সংযোজন) (১৮-১১-১৯৮২)",
+    "subtitle": "",
+    "page": 105
+  },
+  {
+    "id": "v4_toc_59",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-৩০/৮১ (Private Car & Motor Cycle Liability) (০৭-০৯-১৯৮১)",
+    "subtitle": "",
+    "page": 108
+  },
+  {
+    "id": "v4_toc_60",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_24",
+    "title": "মোটর -আর-২৯/৮১ (Private Car Comprehensive) (০৭-০৭-১৯৮১)",
+    "subtitle": "",
+    "page": 109
+  },
+  {
+    "id": "v4_toc_61",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_4",
+    "title": "১৯৭৪–১৯৮০ সালের মোটর সার্কুলার",
+    "subtitle": "",
+    "page": 112
+  },
+  {
+    "id": "v4_toc_62",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -২৭/৮০ (Comprehensive Cover) (২৯-৯-১৯৮০)",
+    "subtitle": "",
+    "page": 112
+  },
+  {
+    "id": "v4_toc_63",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -২৬/৮০ (Comprehensive Cover) (০২-০৮-১৯৮০)",
+    "subtitle": "",
+    "page": 113
+  },
+  {
+    "id": "v4_toc_64",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -২৫/৮০ (Comprehensive Vehicle) (১৮-০৮-১৯৮০)",
+    "subtitle": "",
+    "page": 115
+  },
+  {
+    "id": "v4_toc_65",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -আর-২৪/৮০ (Commercial Vehicle) (২৫-০৭-১৯৮০)",
+    "subtitle": "",
+    "page": 116
+  },
+  {
+    "id": "v4_toc_66",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -আর-২৩/৮০ (Comprehensive Cover) (২১-০৪-১৯৮০)",
+    "subtitle": "",
+    "page": 117
+  },
+  {
+    "id": "v4_toc_67",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -আর-২২/১৯৮০ (Motor Tariff) (১১-০৪-১৯৮০)",
+    "subtitle": "",
+    "page": 118
+  },
+  {
+    "id": "v4_toc_68",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -আর-২১/১৯৭৯ (Commercial Vehicle) (১২-১২-১৯৭৯)",
+    "subtitle": "",
+    "page": 119
+  },
+  {
+    "id": "v4_toc_69",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -আর-১৫/৭৮ (Comprehensive Cover) (১০-০২-১৯৭৮)",
+    "subtitle": "",
+    "page": 123
+  },
+  {
+    "id": "v4_toc_70",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৬/৭৫ (Comprehensive Cover) (২৬-০৭-১৯৭৫)",
+    "subtitle": "",
+    "page": 125
+  },
+  {
+    "id": "v4_toc_71",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১৪/৭৭ (Insurance Cover) (২৪-০৯-১৯৭৭)",
+    "subtitle": "",
+    "page": 126
+  },
+  {
+    "id": "v4_toc_72",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১৩/৭৬ (Motor Tariff) (২১-০৫-১৯৭৬)",
+    "subtitle": "",
+    "page": 129
+  },
+  {
+    "id": "v4_toc_73",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১২/৭৬ (Commercial Vehicle) (০৫-০৫-১৯৭৬)",
+    "subtitle": "",
+    "page": 130
+  },
+  {
+    "id": "v4_toc_74",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১১/৭৬ (Endorsement of Tariff) (২২-০৪-১৯৭৬)",
+    "subtitle": "",
+    "page": 133
+  },
+  {
+    "id": "v4_toc_75",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১০/৭৬ (Foreign Embassies in Bangladesh) (২১-০৪-১৯৭৬)",
+    "subtitle": "",
+    "page": 135
+  },
+  {
+    "id": "v4_toc_76",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৯/৭৬ (Private Car & Commercial Vehicle) (০৯-০৪-১৯৭৬)",
+    "subtitle": "",
+    "page": 136
+  },
+  {
+    "id": "v4_toc_77",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৮/৭৬ (Payment Of Premium) (০২-০৪-১৯৭৬)",
+    "subtitle": "",
+    "page": 137
+  },
+  {
+    "id": "v4_toc_78",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৭/৭৬ (Comprehensive Cover) (১৫-০৩-১৯৭৬)",
+    "subtitle": "",
+    "page": 138
+  },
+  {
+    "id": "v4_toc_79",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৬/৭৫ (Comprehensive Cover) (১৮-০৭-১৯৭৫)",
+    "subtitle": "",
+    "page": 139
+  },
+  {
+    "id": "v4_toc_80",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৫/৭৫ (Comprehensive Cover) (১৭-০৭-১৯৭৫)",
+    "subtitle": "",
+    "page": 140
+  },
+  {
+    "id": "v4_toc_81",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৫/৭৫ (Premium C.V Tariff) (২৬-১২-১৯৭৫)",
+    "subtitle": "",
+    "page": 141
+  },
+  {
+    "id": "v4_toc_82",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৩/৭৫ (Current market value insurance) (২৩-০৬-১৯৭৫)",
+    "subtitle": "",
+    "page": 143
+  },
+  {
+    "id": "v4_toc_83",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -৪/৭৫ (Motor Tariff) (২৩-০৬-১৯৭৫)",
+    "subtitle": "",
+    "page": 145
+  },
+  {
+    "id": "v4_toc_84",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -২/৭৫ (Commercial Vehicle) (১৯-০৩-১৯৭৫)",
+    "subtitle": "",
+    "page": 146
+  },
+  {
+    "id": "v4_toc_85",
+    "volumeId": "v4",
+    "part": "মোটর সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_61",
+    "title": "মোটর -১/৭৪ (Commercial Vehicle) (২১-০৮-১৯৭৪)",
+    "subtitle": "",
+    "page": 147
+  },
+  {
+    "id": "v4_toc_86",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 0,
+    "parentId": null,
+    "title": "এমআইএসসি, বিবিধ ও এস.বি.সি সার্কুলার (১৯৭৩–১৯৯৯)",
+    "subtitle": "ভ্রমণ, স্বাস্থ্য, সম্পত্তি, বুর্গলারি ও স্ট্যাম্প ডিউটি সংক্রান্ত সার্কুলার (পৃষ্ঠা ১৪৮–৩১৯)",
+    "page": 148
+  },
+  {
+    "id": "v4_toc_87",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_86",
+    "title": "১৯৯০–১৯৯৯ সালের এমআইএসসি ও বিবিধ সার্কুলার",
+    "subtitle": "",
+    "page": 148
+  },
+  {
+    "id": "v4_toc_88",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১৭/৯৯ (General insurers non-ISD Fax Machine) (১৯-০৫-১৯৯৯)",
+    "subtitle": "",
+    "page": 148
+  },
+  {
+    "id": "v4_toc_89",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১৬/৯৯ (Reduction in Premium rate of Dread Disease Insurance Policy) (০৭-০৩-১৯৯৯)",
+    "subtitle": "",
+    "page": 150
+  },
+  {
+    "id": "v4_toc_90",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১৫/৯৯ (Y2K Endorsements) (১৮-০২-১৯৯৯)",
+    "subtitle": "",
+    "page": 152
+  },
+  {
+    "id": "v4_toc_91",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৬/৯৭ (Overseas Mediclaim and Dread Disease Insurance Schemes) (৩০-০৪-১৯৯৭)",
+    "subtitle": "",
+    "page": 193
+  },
+  {
+    "id": "v4_toc_92",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৫/৯৭ (Burglary Insurance) (২৯-০৪-১৯৯৭)",
+    "subtitle": "",
+    "page": 195
+  },
+  {
+    "id": "v4_toc_93",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১৪/৯৮ (Millennium Exclusion Clauses) (২৭-১২-১৯৯৮)",
+    "subtitle": "",
+    "page": 199
+  },
+  {
+    "id": "v4_toc_94",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১৩/৯৮ (Premium Rate of Burglary Insurance) (৩০-০৯-১৯৯৮)",
+    "subtitle": "",
+    "page": 200
+  },
+  {
+    "id": "v4_toc_95",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১২/৯৮ (Personal Accident Policy Against Premium) (২৯-০৯-১৯৯৮)",
+    "subtitle": "",
+    "page": 201
+  },
+  {
+    "id": "v4_toc_96",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১১/৯৭ (Telephone Number Related) (৩১-১২-১৯৯৭)",
+    "subtitle": "",
+    "page": 202
+  },
+  {
+    "id": "v4_toc_97",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-১০/৯৭ (Special/new rate) (১৪-১২-১৯৯৭)",
+    "subtitle": "",
+    "page": 203
+  },
+  {
+    "id": "v4_toc_98",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৯/৯৭ (Review the Rate, Terms & Conditions for Peoples Personal Accident Policy) (১৮-০৯-১৯৯৭)",
+    "subtitle": "",
+    "page": 204
+  },
+  {
+    "id": "v4_toc_99",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৮/৯৭ (Quote Rates in the Tariff) (২৭-০৮-১৯৯৭)",
+    "subtitle": "",
+    "page": 205
+  },
+  {
+    "id": "v4_toc_100",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৭/৯৭ (Age Group wise premium rate for Dread Disease Insurance) (৩১-০৮-১৯৯৭)",
+    "subtitle": "",
+    "page": 206
+  },
+  {
+    "id": "v4_toc_101",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৪/৯৭ (New insurance Schemes) (০৬-০৩-১৯৯৭)",
+    "subtitle": "",
+    "page": 207
+  },
+  {
+    "id": "v4_toc_102",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এমআইএসসি-০৩/৯৬ (Proposal for P.A. Policy beyond the age) (০৫-০৮-১৯৯৬)",
+    "subtitle": "",
+    "page": 209
+  },
+  {
+    "id": "v4_toc_103",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "সাবীক/বিবিধ-০২/৯৫ (Stamp ACT) (২০-১১-১৯৯৫)",
+    "subtitle": "",
+    "page": 210
+  },
+  {
+    "id": "v4_toc_104",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "এসবিসি/এমআইএসসি-০১/৯৩ (Insurance Stamp Duty) (০৭-০৭-১৯৯৩)",
+    "subtitle": "",
+    "page": 212
+  },
+  {
+    "id": "v4_toc_105",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "DOS Insurance Relating to Fish/Shrimps/Froglegs (০৫-০৮-১৯৯০)",
+    "subtitle": "",
+    "page": 220
+  },
+  {
+    "id": "v4_toc_106",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "বিবিধ/৪২/৯০ (Public Property Insurance related) (০৪-০৪-১৯৯০)",
+    "subtitle": "",
+    "page": 222
+  },
+  {
+    "id": "v4_toc_107",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_87",
+    "title": "বিবিধ/৪১/৯০ (The Insurance Amendment Act) (১২-০৩-১৯৯০)",
+    "subtitle": "",
+    "page": 224
+  },
+  {
+    "id": "v4_toc_108",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_86",
+    "title": "১৯৮০–১৯৮৮ সালের বিবিধ সার্কুলার",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "v4_toc_109",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "মিসলেনিয়াস/আর-৪০/৮৮ (Burglary and House Breaking) (০৮-১০-১৯৮৮)",
+    "subtitle": "",
+    "page": 229
+  },
+  {
+    "id": "v4_toc_110",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "মিসলেনিয়াস/আর-৩৯/৮৭ (Shrimp farming insurance) (২৪-১২-১৯৮৭)",
+    "subtitle": "",
+    "page": 231
+  },
+  {
+    "id": "v4_toc_111",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "৩৭/১০ (Cash in Transit Insurance) (২৪-০৭-১৯৭৩)",
+    "subtitle": "",
+    "page": 232
+  },
+  {
+    "id": "v4_toc_112",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩৮/৮৭ (Short period cover in respect of cash in-transit) (০৪-০৭-১৯৮৭)",
+    "subtitle": "",
+    "page": 233
+  },
+  {
+    "id": "v4_toc_113",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "মিসলেনিয়াস/আর-৩৭/৮৭ (Public or Product Liability) (২১-০৫-১৯৮৭)",
+    "subtitle": "",
+    "page": 234
+  },
+  {
+    "id": "v4_toc_114",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩৬/৮৬ (World except U.S.A. & Canada) (২৮-১২-১৯৮৬)",
+    "subtitle": "",
+    "page": 235
+  },
+  {
+    "id": "v4_toc_115",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩৫/৮৬ (Comprehensive Travel insurance policy) (২১-১০-১৯৮৬)",
+    "subtitle": "",
+    "page": 236
+  },
+  {
+    "id": "v4_toc_116",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এফ-২৬/৮০ (Accordance with the Reinsurance arrangements presently) (২২-০৯-১৯৮০)",
+    "subtitle": "",
+    "page": 241
+  },
+  {
+    "id": "v4_toc_117",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩৪/৮৬ (Condition no. 5 of standard Burglary policy form) (১৭-০৬-১৯৮৬)",
+    "subtitle": "",
+    "page": 243
+  },
+  {
+    "id": "v4_toc_118",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩৩/৮৫ (The Schedule of Personal Accident Policy) (১৯-১০-১৯৮৫)",
+    "subtitle": "",
+    "page": 245
+  },
+  {
+    "id": "v4_toc_119",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩২/৮৪ (The Personal Accident Air Travel Policy) (০৭-১০-১৯৮৪)",
+    "subtitle": "",
+    "page": 247
+  },
+  {
+    "id": "v4_toc_120",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-৩১/৮২ (New and renewal policies and existing policies) (১৪-১১-১৯৮২)",
+    "subtitle": "",
+    "page": 248
+  },
+  {
+    "id": "v4_toc_121",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "মটর/আর-৩০/৮১ (Premium in respect of all non-tariff businesses) (০৭-০৯-১৯৮১)",
+    "subtitle": "",
+    "page": 253
+  },
+  {
+    "id": "v4_toc_122",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "আন্ডাররাইটিং সার্কুলার নং: এমআইএসসি/আর-৩০/৮১ (This Corporation as a Service Organization) (০৭-০৭-১৯৮১)",
+    "subtitle": "",
+    "page": 254
+  },
+  {
+    "id": "v4_toc_123",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৯/৮১ (Stamp Duty) (২০-০৬-১৯৮১)",
+    "subtitle": "",
+    "page": 255
+  },
+  {
+    "id": "v4_toc_124",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৮/৮১ (Workmen Compensation) (৩০-০৪-১৯৮১)",
+    "subtitle": "",
+    "page": 257
+  },
+  {
+    "id": "v4_toc_125",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৭/৮১ (Stamp Duty) (৩০-০৪-১৯৮১)",
+    "subtitle": "",
+    "page": 258
+  },
+  {
+    "id": "v4_toc_126",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৬/৮১ (Workmen Compensation Act) (২২-০১-১৯৮০)",
+    "subtitle": "",
+    "page": 261
+  },
+  {
+    "id": "v4_toc_127",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "সাবীক/সমন্বয়/৭৮/০৩ (Bonus system on sales) (২৯-০৮-১৯৭৮)",
+    "subtitle": "",
+    "page": 262
+  },
+  {
+    "id": "v4_toc_128",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৫/৮১ (Minimum premium insurance policy) (১৭-০১-১৯৮১)",
+    "subtitle": "",
+    "page": 266
+  },
+  {
+    "id": "v4_toc_129",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/রেটিং-২৪/৮০ (Stamp Duty) (১৫-১২-১৯৮০)",
+    "subtitle": "",
+    "page": 268
+  },
+  {
+    "id": "v4_toc_130",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এফ-২৬/৮০ (Reinsurance arrangements) (২০-০৯-১৯৮০)",
+    "subtitle": "",
+    "page": 270
+  },
+  {
+    "id": "v4_toc_131",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২৩/৮০ (Business premises) (২৫-১১-১৯৮০)",
+    "subtitle": "",
+    "page": 272
+  },
+  {
+    "id": "v4_toc_132",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "বিবিধ-আর/২২/৮০ (Yearly target of insurance) (৩০-০৫-১৯৮০)",
+    "subtitle": "",
+    "page": 273
+  },
+  {
+    "id": "v4_toc_133",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "বিবিধ-আর/২১/৮০ (Bonus announcement) (০১-০৪-১৯৮০)",
+    "subtitle": "",
+    "page": 275
+  },
+  {
+    "id": "v4_toc_134",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-২০/৮০ (Rectification of Armed Guards Clause under Burglary insurance) (০১-০৪-১৯৮০)",
+    "subtitle": "",
+    "page": 276
+  },
+  {
+    "id": "v4_toc_135",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "বিবিধ-আর-১৯/৮০ (P.P.A. insurance Indemnity rules) (২৫-০৩-১৯৮০)",
+    "subtitle": "",
+    "page": 277
+  },
+  {
+    "id": "v4_toc_136",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_108",
+    "title": "এমআইএসসি/আর-১৮/৮০ (People's personal insurance) (৩০-০১-১৯৮০)",
+    "subtitle": "",
+    "page": 278
+  },
+  {
+    "id": "v4_toc_137",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 1,
+    "parentId": "v4_toc_86",
+    "title": "১৯৭৩–১৯৭৯ সালের বিবিধ ও রেটিং সার্কুলার",
+    "subtitle": "",
+    "page": 280
+  },
+  {
+    "id": "v4_toc_138",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ-১৬/৭৯ (P.P.A. Insurance) (২৩-১০-১৯৭৯)",
+    "subtitle": "",
+    "page": 280
+  },
+  {
+    "id": "v4_toc_139",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ/জনতা বীমা/৯ (Related for new people's personal accident proposal form) (১৫-১০-১৯৭৯)",
+    "subtitle": "",
+    "page": 281
+  },
+  {
+    "id": "v4_toc_140",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/আর-১৫/৭৯ (The People's personal Accident insurance policy) (১৮-০৫-১৯৭৯)",
+    "subtitle": "",
+    "page": 282
+  },
+  {
+    "id": "v4_toc_141",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ/রেটিং/১৪/৭৯ (Insurance Stamp) (২০-০৪-১৯৭৯)",
+    "subtitle": "",
+    "page": 283
+  },
+  {
+    "id": "v4_toc_142",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-১৩/৭৯ (Modification of People's personal Accident proposal form) (০২-০৩-১৯৭৯)",
+    "subtitle": "",
+    "page": 286
+  },
+  {
+    "id": "v4_toc_143",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ/রেটিং/১২/৭৮ (Premium related) (২০-০৯-১৯৭৮)",
+    "subtitle": "",
+    "page": 287
+  },
+  {
+    "id": "v4_toc_144",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/রেটিং/১১/৭৮ (Monthly performance report of people's personal Accident insurance) (১৫-০৩-১৯৭৮)",
+    "subtitle": "",
+    "page": 288
+  },
+  {
+    "id": "v4_toc_145",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ/রেটিং/৯/৭৭ (Air travel personal insurance policy related) (২৪-০১-১৯৭৭)",
+    "subtitle": "",
+    "page": 293
+  },
+  {
+    "id": "v4_toc_146",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-৮/৭৭ (Underwriting limit of personal Accident Air travel insurance) (০৫-০১-১৯৭৭)",
+    "subtitle": "",
+    "page": 296
+  },
+  {
+    "id": "v4_toc_147",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/৭/৭৬ (Limit of liability under cash in Transit policy) (২৭-১০-১৯৭৬)",
+    "subtitle": "",
+    "page": 297
+  },
+  {
+    "id": "v4_toc_148",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/৬/৭৬ (Short period cover in respect of cash-in-transit, burglary & PA) (০৮-১০-১৯৭৬)",
+    "subtitle": "",
+    "page": 298
+  },
+  {
+    "id": "v4_toc_149",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ/রেটিং/৫/৭৬ (Personal Accident insurance) (২৪-০২-১৯৭৬)",
+    "subtitle": "",
+    "page": 299
+  },
+  {
+    "id": "v4_toc_150",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "১০/৭৩ (Minimum premium insurance) (১৯-১২-১৯৭৩)",
+    "subtitle": "",
+    "page": 300
+  },
+  {
+    "id": "v4_toc_151",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ-৪/৭৫ (SBC tower) (০৫-০৮-১৯৭৫)",
+    "subtitle": "",
+    "page": 301
+  },
+  {
+    "id": "v4_toc_152",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বিবিধ-৩/৭৫ (Fire insurance related) (০৬-০৮-১৯৭৫)",
+    "subtitle": "",
+    "page": 302
+  },
+  {
+    "id": "v4_toc_153",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বুর্গলারই-২/৭৫ (Meaning of Armed Chowkidars) (১৫-০১-১৯৭৫)",
+    "subtitle": "",
+    "page": 303
+  },
+  {
+    "id": "v4_toc_154",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "বুর্গলারই-১/৭৫ (Standard Burglary policy premium related) (১১-০১-১৯৭৫)",
+    "subtitle": "",
+    "page": 304
+  },
+  {
+    "id": "v4_toc_155",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "৫/৭৪ (Proportionate premium related) (১৬-০১-১৯৭৪)",
+    "subtitle": "",
+    "page": 306
+  },
+  {
+    "id": "v4_toc_156",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-৪/৭৪ (Attachment of Armed Guard with risk of cash-in-transit) (২১-০৮-১৯৭৪)",
+    "subtitle": "",
+    "page": 307
+  },
+  {
+    "id": "v4_toc_157",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-৩/৭৪ (Cash on counter insurance cover against Burglary) (১৩-০৫-১৯৭৪)",
+    "subtitle": "",
+    "page": 308
+  },
+  {
+    "id": "v4_toc_158",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-২/৭৪ (Cash on counter insurance cover for clients other than banks) (১০-০৪-১৯৭৪)",
+    "subtitle": "",
+    "page": 309
+  },
+  {
+    "id": "v4_toc_159",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি-১/৭৪ (Pedal cycle insurance) (২৬-০২-১৯৭৪)",
+    "subtitle": "",
+    "page": 310
+  },
+  {
+    "id": "v4_toc_160",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/আর-২০/৮০ (Rectification of Armed Guards clause under Burglary Insurance) (০১-০৪-১৯৮০)",
+    "subtitle": "",
+    "page": 314
+  },
+  {
+    "id": "v4_toc_161",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/আর-২৩/৮০ (Premium rate) (২৫-১১-১৯৮০)",
+    "subtitle": "",
+    "page": 315
+  },
+  {
+    "id": "v4_toc_162",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/আর-২/৭৩ (Limit of cover in respect of fidelity guarantee insurance) (১৫-১২-১৯৭৩)",
+    "subtitle": "",
+    "page": 318
+  },
+  {
+    "id": "v4_toc_163",
+    "volumeId": "v4",
+    "part": "বিবিধ সার্কুলার",
+    "level": 2,
+    "parentId": "v4_toc_137",
+    "title": "এমআইএসসি/আর-১/৭৩ (Personal Accident Insurance Cover for Motor Vehicle Drivers) (১০-১২-১৯৭৩)",
+    "subtitle": "",
+    "page": 319
+  },
+  {
+    "id": "v4_toc_164",
+    "volumeId": "v4",
+    "part": "নির্ঘণ্ট",
+    "level": 0,
+    "parentId": null,
+    "title": "নির্ঘণ্ট (বর্ণানুক্রমিক বিষয়সূচি)",
+    "subtitle": "পৃষ্ঠা ৩২৩ থেকে ৩২৬",
+    "page": 323
+  }
+]

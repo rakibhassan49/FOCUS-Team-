@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FOCUS</string>
+    <string name="sign_in_google">Google দিয়ে সাইন ইন করুন</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_add_prospect">যুক্ত করুন</string>
+    <string name="nav_profile">প্রোফাইল</string>
+    <string name="nav_team">টিম</string>
+    <string name="nav_dashboard">ড্যাশবোর্ড</string>
+    <string name="nav_messages">মেসেজ</string>
+    <string name="nav_calculator">ক্যালকুলেটর</string>
+    <string name="nav_policy_search">পলিসি অনুসন্ধান</string>
+    <string name="nav_inventory">ইনভেন্টরি</string>
+    <string name="nav_school">স্কুল</string>
+    <string name="nav_news">গার্ডিয়ান নিউজ</string>
+    <string name="nav_admin">অ্যাডভান্স (এডমিন)</string>
+    <string name="widget_name">FOCUS ক্লাসিক (স্বচ্ছ ও বোল্ড)</string>
+    <string name="widget_description">ব্যাকগ্রাউন্ডবিহীন বোল্ড স্ট্যাটাস, আজকের কাজ এবং চেক-ইন বাটন</string>
+    <string name="widget_compact_name">FOCUS কম্প্যাক্ট মিনি</string>
+    <string name="widget_compact_description">হালকা ১-সারির স্বচ্ছ চেক-ইন ও প্রস্পেক্ট টার্গেট উইজেড</string>
+    <string name="widget_challenge_name">FOCUS চ্যালেঞ্জ ও টার্গেট</string>
+    <string name="widget_challenge_description">বোল্ড চ্যালেঞ্জ প্রগতি, প্রস্পেক্ট বার এবং চেক-ইন/চেক-আউট</string>
+</resources>
